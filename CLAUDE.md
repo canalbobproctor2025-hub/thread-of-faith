@@ -29,3 +29,5 @@ no estilo da página @tracodefe9 (https://www.instagram.com/tracodefe9/). Versõ
 - App da Meta reutilizado do Airfryer ("Airfryer Todo Dia Publicador"); FB_APP_ID/FB_APP_SECRET no `.env`.
 - Tokens só no `.env` (o usuário cola). Nunca imprimir nem pedir token no chat.
 - Repo público: canalbobproctor2025-hub/thread-of-faith. Conta configurada: @threadoffaith_79 (token de Página, não expira, no .env).
+- Envio na nuvem é por `video_url` (link público do Release): nesta conta o upload direto (rupload) recusou arquivos ≥ ~9 MB
+  com ProcessingFailedError (3 MB passou). O repo precisa continuar público e o nome do arquivo no Release = NN-nome.mp4.

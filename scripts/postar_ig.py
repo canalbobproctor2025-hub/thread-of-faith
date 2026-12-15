@@ -140,19 +140,19 @@ def preparar(chave, mp4, capa):
     destino.parent.mkdir(parents=True, exist_ok=True)
     tmp = destino.with_name(destino.stem + ".tmp.mp4")  # nunca escrever no arquivo que outro processo usa
     cod = ["-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "4500k", "-bufsize", "9000k",
-           "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart"]
+           "-pix_fmt", "yuv420p", "-color_range", "tv", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart"]
     if capa:
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(mp4),
                "-loop", "1", "-framerate", "30", "-t", str(CAPA_S), "-i", str(capa),
                "-f", "lavfi", "-t", str(CAPA_S), "-i", "anullsrc=r=48000:cl=stereo",
                "-filter_complex",
-               "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[v0];"
-               "[1:v]scale=1080:1920,setsar=1,format=yuv420p[v1];"
+               "[0:v]fps=30,scale=1080:1920:out_range=tv,setsar=1,format=yuv420p[v0];"
+               "[1:v]scale=1080:1920:out_range=tv,setsar=1,format=yuv420p[v1];"
                "[0:a]aformat=sample_rates=48000:channel_layouts=stereo[a0];"
                "[v0][a0][v1][2:a]concat=n=2:v=1:a=1[v][a]",
                "-map", "[v]", "-map", "[a]", *cod, str(tmp)]
     else:
-        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf", "scale=1080:1920,setsar=1", *cod, str(tmp)]
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-vf", "scale=1080:1920:out_range=tv,setsar=1,format=yuv420p", *cod, str(tmp)]
     subprocess.run(cmd, check=True, creationflags=SEM_JANELA)
     if tmp.stat().st_size > LIMITE_UPLOAD:
         tmp.unlink()
@@ -163,7 +163,10 @@ def preparar(chave, mp4, capa):
 
 def erro_api(r):
     try:
-        e = r.json().get("error", {})
+        corpo = r.json()
+        e = corpo.get("error")
+        if not isinstance(e, dict) or not e.get("message"):  # o rupload responde em debug_info
+            return f"HTTP {r.status_code}: {json.dumps(corpo)[:400]}"
         return f"HTTP {r.status_code}: {e.get('message')} (code {e.get('code')}, subcode {e.get('error_subcode')})"
     except Exception:
         return f"HTTP {r.status_code}: {r.text[:300]}"
@@ -199,6 +202,12 @@ class Api:
         if not r.ok:
             raise RuntimeError("upload do vídeo falhou: " + erro_api(r))
         return resp["id"]
+
+    def criar_container_url(self, url, legenda, thumb_ms):
+        """O Instagram baixa o vídeo do link público (Release do GitHub). Evita o ProcessingFailedError do rupload."""
+        extra = {"thumb_offset": str(thumb_ms)} if thumb_ms else {}
+        return self.post(f"{self.ig}/media", media_type="REELS", video_url=url,
+                         caption=legenda, share_to_feed="true", **extra)["id"]
 
     def esperar(self, container, limite_s=900):
         inicio = time.time()
@@ -346,8 +355,15 @@ def postar():
         container = item.get("container")
         if not container or time.time() - item.get("container_em", 0) > 20 * 3600:
             log(f"{chave}: enviando vídeo...")
-            arq, thumb = preparar(chave, mp4, capa)
-            container = api.criar_container(arq, legenda, thumb)
+            repo = os.environ.get("GITHUB_REPOSITORY")
+            if NUVEM and repo:
+                lote, nome = chave.split("/")
+                container = api.criar_container_url(
+                    f"https://github.com/{repo}/releases/download/{lote}/{nome}.mp4", legenda,
+                    ler_json(MANIFESTO)[chave].get("thumb_ms"))
+            else:
+                arq, thumb = preparar(chave, mp4, capa)
+                container = api.criar_container(arq, legenda, thumb)
             item.update(status="enviado", container=container, container_em=time.time())
             reg[chave] = item
             salvar_json(REGISTRO, reg)
