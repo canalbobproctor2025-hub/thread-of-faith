@@ -1,7 +1,7 @@
 # Páginas bíblicas (inspiradas em @tracodefe9)
 
 ## Inglês (página atual desta pasta) — ESCOLHIDO: Thread of Faith
-1. ✅ **Thread of Faith** — @threadoffaith.daily
+1. ✅ **Thread of Faith** — @threadoffaith_79
 2. **Daily Bread Verses** — @dailybread.verses
 3. **Faith Line** — @faithline.daily
 

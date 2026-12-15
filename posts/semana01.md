@@ -21,7 +21,7 @@ If you believe it, type Amen.
 **Legenda:**
 You are not alone in this. 🙏 Isaiah 41:10
 Type "Amen" if you receive this today.
-Follow @threadoffaith.daily for a daily word from God.
+Follow @threadoffaith_79 for a daily word from God.
 
 **Hashtags:** #bibleverse #isaiah4110 #faith #christian #godisgood #jesus #dailydevotional #fearnot
 

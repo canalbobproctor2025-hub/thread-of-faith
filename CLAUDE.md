@@ -1,6 +1,6 @@
 # Thread of Faith
 
-Instagram **Thread of Faith** **@threadoffaith9** (conta criada em 2026-12-14, ligada à Página do Facebook): página de conteúdo bíblico em **inglês**,
+Instagram **Thread of Faith** **@threadoffaith_79** (ligada à Página do Facebook "Thread Of Faith"; a @threadoffaith9 também existe, mas NÃO é a usada, decisão do usuário em 2026-12-15): página de conteúdo bíblico em **inglês**,
 no estilo da página @tracodefe9 (https://www.instagram.com/tracodefe9/). Versões em espanhol e francês virão depois, em pastas próprias.
 
 ## Regras fixas
@@ -28,6 +28,4 @@ no estilo da página @tracodefe9 (https://www.instagram.com/tracodefe9/). Versõ
 - Horários (Brasília): 10:00, 14:00, 17:00, 21:00, 23:00 = 8h, 12h, 15h, 19h, 21h em Nova York (público dos EUA).
 - App da Meta reutilizado do Airfryer ("Airfryer Todo Dia Publicador"); FB_APP_ID/FB_APP_SECRET no `.env`.
 - Tokens só no `.env` (o usuário cola). Nunca imprimir nem pedir token no chat.
-- Repo público: canalbobproctor2025-hub/thread-of-faith (criado 2026-12-15). Workflows DESABILITADOS até a conta certa estar configurada
-  (a Página "Thread Of Faith" estava ligada a @threadoffaith_79, e não a @threadoffaith9). Para ligar: `configurar <usuario>` → segredos
-  IG_USER_ID/IG_TOKEN → `gh workflow enable` dos dois → verificar/simular → `gh workflow run relogio.yml`.
+- Repo público: canalbobproctor2025-hub/thread-of-faith. Conta configurada: @threadoffaith_79 (token de Página, não expira, no .env).
