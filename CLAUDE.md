@@ -28,3 +28,6 @@ no estilo da página @tracodefe9 (https://www.instagram.com/tracodefe9/). Versõ
 - Horários (Brasília): 10:00, 14:00, 17:00, 21:00, 23:00 = 8h, 12h, 15h, 19h, 21h em Nova York (público dos EUA).
 - App da Meta reutilizado do Airfryer ("Airfryer Todo Dia Publicador"); FB_APP_ID/FB_APP_SECRET no `.env`.
 - Tokens só no `.env` (o usuário cola). Nunca imprimir nem pedir token no chat.
+- Repo público: canalbobproctor2025-hub/thread-of-faith (criado 2026-12-15). Workflows DESABILITADOS até a conta certa estar configurada
+  (a Página "Thread Of Faith" estava ligada a @threadoffaith_79, e não a @threadoffaith9). Para ligar: `configurar <usuario>` → segredos
+  IG_USER_ID/IG_TOKEN → `gh workflow enable` dos dois → verificar/simular → `gh workflow run relogio.yml`.
