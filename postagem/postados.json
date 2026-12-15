@@ -1,7 +1,11 @@
 {
  "lote01/01-david-goliath": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "status": "falhou",
+  "container": "17872351254695289",
+  "container_em": 1797355805.5867255,
+  "link": "https://www.instagram.com/reel/Dg-kdtuBD7_/",
+  "media_id": "18126188096057286",
+  "publicado_em": "2026-12-15T14:31:57",
+  "status": "publicado",
   "tentativas": 1
  }
 }
