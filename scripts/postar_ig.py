@@ -312,6 +312,8 @@ HORARIOS = os.environ.get("HORARIOS", "08:00,11:30,14:00,18:00,21:00").split(","
 def agendado():
     """Chamado pelos disparos agendados. O GitHub atrasa ou pula disparos, então o robô recupera:
     posta se hoje saíram menos posts do que horários já passados, com no mínimo 50 min entre posts."""
+    if not pendentes(ler_json(REGISTRO)):
+        return print("Em dia: fila vazia, nada para postar.")
     agora = datetime.now()
     hoje = agora.strftime("%Y-%m-%d")
     devidos = sum(1 for h in HORARIOS if agora.strftime("%H:%M") >= h)
