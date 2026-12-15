@@ -1,0 +1,1054 @@
+{
+  "titulo": [
+    "The battle",
+    "is the Lord's."
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "cenas": [
+    {
+      "fala": "A giant stands in the valley, and a whole army is shaking with fear.",
+      "ref": "1 Samuel 17:3-4",
+      "fundo": "noite",
+      "atores": [
+        {
+          "tipo": "golias",
+          "x": 790,
+          "escala": 0.78,
+          "anim": "respira"
+        },
+        {
+          "tipo": "multidao",
+          "x": 270,
+          "y": 1500,
+          "escala": 0.42,
+          "qtd": 8,
+          "capacete": true,
+          "anim": "tremer"
+        }
+      ]
+    },
+    {
+      "fala": "His name is Goliath. Over nine feet tall, covered in bronze.",
+      "ref": "1 Samuel 17:4-5",
+      "fundo": "tarde",
+      "zoom": 1.12,
+      "atores": [
+        {
+          "tipo": "golias",
+          "x": 540,
+          "escala": 0.72,
+          "anim": "respira"
+        }
+      ]
+    },
+    {
+      "fala": "For forty days he mocks the people of God, and no one dares to face him.",
+      "ref": "1 Samuel 17:10-16",
+      "fundo": "noite",
+      "atores": [
+        {
+          "tipo": "golias",
+          "x": 800,
+          "escala": 0.55,
+          "pose": "grita"
+        },
+        {
+          "tipo": "multidao",
+          "x": 300,
+          "y": 1500,
+          "escala": 0.6,
+          "qtd": 6,
+          "capacete": true,
+          "olhar": 1,
+          "anim": "tremer"
+        }
+      ]
+    },
+    {
+      "fala": "Then a young shepherd arrives, bringing bread to his brothers. His name is David.",
+      "ref": "1 Samuel 17:17-20",
+      "fundo": "dia",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.0,
+          "anim": "entrar",
+          "item": "pao"
+        }
+      ]
+    },
+    {
+      "fala": "He hears the giant and asks: who is this, that he should defy the armies of the living God?",
+      "ref": "1 Samuel 17:26",
+      "fundo": "dia",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 330,
+          "escala": 0.95,
+          "pose": "aponta",
+          "olhar": 1
+        },
+        {
+          "tipo": "golias",
+          "x": 860,
+          "escala": 0.4,
+          "opacidade": 0.55
+        }
+      ]
+    },
+    {
+      "fala": "King Saul gives him his armor. But it is too heavy, so David takes it off.",
+      "ref": "1 Samuel 17:38-39",
+      "fundo": "tarde",
+      "atores": [
+        {
+          "tipo": "saul",
+          "x": 300,
+          "escala": 0.85,
+          "pose": "aponta",
+          "olhar": 1
+        },
+        {
+          "tipo": "davi",
+          "x": 780,
+          "escala": 0.85,
+          "olhar": -1
+        }
+      ],
+      "icones": [
+        {
+          "tipo": "armadura",
+          "x": 780,
+          "y": 600,
+          "riscar": true
+        }
+      ]
+    },
+    {
+      "fala": "He picks five smooth stones from the brook and takes his sling.",
+      "ref": "1 Samuel 17:40",
+      "fundo": "dia",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.0,
+          "pose": "funda"
+        }
+      ],
+      "icones": [
+        {
+          "tipo": "pedras",
+          "x": 300,
+          "y": 620
+        },
+        {
+          "tipo": "funda",
+          "x": 780,
+          "y": 620
+        }
+      ]
+    },
+    {
+      "fala": "Goliath looks at the boy and laughs.",
+      "ref": "1 Samuel 17:42-44",
+      "fundo": "tarde",
+      "atores": [
+        {
+          "tipo": "golias",
+          "x": 740,
+          "escala": 0.65,
+          "pose": "ri"
+        },
+        {
+          "tipo": "davi",
+          "x": 250,
+          "escala": 0.5,
+          "olhar": 1
+        }
+      ]
+    },
+    {
+      "fala": "But David says: you come to me with a sword, but I come to you in the name of the Lord.",
+      "ref": "1 Samuel 17:45",
+      "fundo": "aurora",
+      "zoom": 1.1,
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.1,
+          "pose": "aponta",
+          "olhar": 1,
+          "brilho": true
+        }
+      ],
+      "icones": [
+        {
+          "tipo": "espada",
+          "x": 840,
+          "y": 600,
+          "riscar": true
+        }
+      ]
+    },
+    {
+      "fala": "The battle is the Lord's.",
+      "ref": "1 Samuel 17:47",
+      "fundo": "aurora",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.05,
+          "pose": "ceu",
+          "olhosFechados": true,
+          "brilho": true
+        }
+      ]
+    },
+    {
+      "fala": "He runs toward the giant. One stone. And the giant falls.",
+      "ref": "1 Samuel 17:48-49",
+      "fundo": "dia",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 220,
+          "escala": 0.6,
+          "pose": "funda",
+          "olhar": 1
+        },
+        {
+          "tipo": "golias",
+          "x": 800,
+          "escala": 0.62,
+          "anim": "cair"
+        }
+      ],
+      "pedra": {
+        "de": [
+          300,
+          1150
+        ],
+        "ate": [
+          800,
+          900
+        ]
+      }
+    },
+    {
+      "fala": "David was not bigger. He was not stronger. He just knew who was with him.",
+      "ref": "1 Samuel 17:37",
+      "fundo": "tarde",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.05,
+          "pose": "ceu",
+          "brilho": true
+        }
+      ],
+      "icones": [
+        {
+          "tipo": "coracao",
+          "x": 540,
+          "y": 600
+        }
+      ]
+    },
+    {
+      "fala": "Whatever giant you are facing today, it is not bigger than your God.",
+      "ref": "Romans 8:31",
+      "fundo": "aurora",
+      "atores": [
+        {
+          "tipo": "golias",
+          "x": 780,
+          "escala": 0.7,
+          "sombra": true
+        },
+        {
+          "tipo": "pessoa",
+          "x": 320,
+          "escala": 0.85,
+          "olhar": 1,
+          "brilho": true
+        }
+      ]
+    },
+    {
+      "fala": "If you believe it, comment: the battle is the Lord's.",
+      "ref": "1 Samuel 17:47",
+      "fundo": "tarde",
+      "atores": [
+        {
+          "tipo": "davi",
+          "x": 540,
+          "escala": 1.05,
+          "pose": "ceu",
+          "brilho": true
+        }
+      ]
+    }
+  ],
+  "audio": "audio/001-david-goliath.mp3",
+  "palavras": [
+    [
+      "A",
+      0.0
+    ],
+    [
+      "giant",
+      0.163
+    ],
+    [
+      "stands",
+      0.544
+    ],
+    [
+      "in",
+      0.979
+    ],
+    [
+      "the",
+      1.196
+    ],
+    [
+      "valley,",
+      1.468
+    ],
+    [
+      "and",
+      1.957
+    ],
+    [
+      "a",
+      2.229
+    ],
+    [
+      "whole",
+      2.45
+    ],
+    [
+      "army",
+      2.899
+    ],
+    [
+      "is",
+      3.285
+    ],
+    [
+      "shaking",
+      3.541
+    ],
+    [
+      "with",
+      4.119
+    ],
+    [
+      "fear.",
+      4.504
+    ],
+    [
+      "His",
+      4.954
+    ],
+    [
+      "name",
+      5.275
+    ],
+    [
+      "is",
+      5.694
+    ],
+    [
+      "Goliath.",
+      5.924
+    ],
+    [
+      "Over",
+      6.501
+    ],
+    [
+      "nine",
+      6.846
+    ],
+    [
+      "feet",
+      7.192
+    ],
+    [
+      "tall,",
+      7.538
+    ],
+    [
+      "covered",
+      7.941
+    ],
+    [
+      "in",
+      8.46
+    ],
+    [
+      "bronze.",
+      8.748
+    ],
+    [
+      "For",
+      9.326
+    ],
+    [
+      "forty",
+      9.648
+    ],
+    [
+      "days",
+      10.097
+    ],
+    [
+      "he",
+      10.483
+    ],
+    [
+      "mocks",
+      10.74
+    ],
+    [
+      "the",
+      11.19
+    ],
+    [
+      "people",
+      11.511
+    ],
+    [
+      "of",
+      12.059
+    ],
+    [
+      "God,",
+      12.282
+    ],
+    [
+      "and",
+      12.617
+    ],
+    [
+      "no",
+      12.896
+    ],
+    [
+      "one",
+      13.119
+    ],
+    [
+      "dares",
+      13.398
+    ],
+    [
+      "to",
+      13.789
+    ],
+    [
+      "face",
+      14.012
+    ],
+    [
+      "him.",
+      14.381
+    ],
+    [
+      "Then",
+      14.798
+    ],
+    [
+      "a",
+      15.215
+    ],
+    [
+      "young",
+      15.423
+    ],
+    [
+      "shepherd",
+      15.909
+    ],
+    [
+      "arrives,",
+      16.604
+    ],
+    [
+      "bringing",
+      17.299
+    ],
+    [
+      "bread",
+      17.994
+    ],
+    [
+      "to",
+      18.538
+    ],
+    [
+      "his",
+      18.849
+    ],
+    [
+      "brothers.",
+      19.239
+    ],
+    [
+      "His",
+      20.095
+    ],
+    [
+      "name",
+      20.485
+    ],
+    [
+      "is",
+      20.952
+    ],
+    [
+      "David.",
+      21.264
+    ],
+    [
+      "He",
+      21.887
+    ],
+    [
+      "hears",
+      22.279
+    ],
+    [
+      "the",
+      22.723
+    ],
+    [
+      "giant",
+      23.041
+    ],
+    [
+      "and",
+      23.485
+    ],
+    [
+      "asks:",
+      23.803
+    ],
+    [
+      "who",
+      24.247
+    ],
+    [
+      "is",
+      24.565
+    ],
+    [
+      "this,",
+      24.819
+    ],
+    [
+      "that",
+      25.379
+    ],
+    [
+      "he",
+      25.618
+    ],
+    [
+      "should",
+      25.778
+    ],
+    [
+      "defy",
+      26.097
+    ],
+    [
+      "the",
+      26.336
+    ],
+    [
+      "armies",
+      26.535
+    ],
+    [
+      "of",
+      26.854
+    ],
+    [
+      "the",
+      27.014
+    ],
+    [
+      "living",
+      27.283
+    ],
+    [
+      "God?",
+      27.863
+    ],
+    [
+      "King",
+      28.298
+    ],
+    [
+      "Saul",
+      28.733
+    ],
+    [
+      "gives",
+      29.168
+    ],
+    [
+      "him",
+      29.676
+    ],
+    [
+      "his",
+      30.038
+    ],
+    [
+      "armor.",
+      30.401
+    ],
+    [
+      "But",
+      31.306
+    ],
+    [
+      "it",
+      31.566
+    ],
+    [
+      "is",
+      31.774
+    ],
+    [
+      "too",
+      31.982
+    ],
+    [
+      "heavy,",
+      32.242
+    ],
+    [
+      "so",
+      32.657
+    ],
+    [
+      "David",
+      32.865
+    ],
+    [
+      "takes",
+      33.229
+    ],
+    [
+      "it",
+      33.651
+    ],
+    [
+      "off.",
+      33.924
+    ],
+    [
+      "He",
+      34.333
+    ],
+    [
+      "picks",
+      34.606
+    ],
+    [
+      "five",
+      35.084
+    ],
+    [
+      "smooth",
+      35.493
+    ],
+    [
+      "stones",
+      36.039
+    ],
+    [
+      "from",
+      36.585
+    ],
+    [
+      "the",
+      37.052
+    ],
+    [
+      "brook",
+      37.361
+    ],
+    [
+      "and",
+      37.794
+    ],
+    [
+      "takes",
+      38.103
+    ],
+    [
+      "his",
+      38.536
+    ],
+    [
+      "sling.",
+      38.845
+    ],
+    [
+      "Goliath",
+      39.34
+    ],
+    [
+      "looks",
+      39.896
+    ],
+    [
+      "at",
+      40.376
+    ],
+    [
+      "the",
+      40.631
+    ],
+    [
+      "boy",
+      40.949
+    ],
+    [
+      "and",
+      41.267
+    ],
+    [
+      "laughs.",
+      41.585
+    ],
+    [
+      "But",
+      42.158
+    ],
+    [
+      "David",
+      42.476
+    ],
+    [
+      "says:",
+      42.922
+    ],
+    [
+      "you",
+      43.542
+    ],
+    [
+      "come",
+      43.855
+    ],
+    [
+      "to",
+      44.23
+    ],
+    [
+      "me",
+      44.48
+    ],
+    [
+      "with",
+      44.731
+    ],
+    [
+      "a",
+      45.106
+    ],
+    [
+      "sword,",
+      45.294
+    ],
+    [
+      "but",
+      45.794
+    ],
+    [
+      "I",
+      46.177
+    ],
+    [
+      "come",
+      46.323
+    ],
+    [
+      "to",
+      46.615
+    ],
+    [
+      "you",
+      46.809
+    ],
+    [
+      "in",
+      47.053
+    ],
+    [
+      "the",
+      47.247
+    ],
+    [
+      "name",
+      47.491
+    ],
+    [
+      "of",
+      47.782
+    ],
+    [
+      "the",
+      48.058
+    ],
+    [
+      "Lord.",
+      48.483
+    ],
+    [
+      "The",
+      49.078
+    ],
+    [
+      "battle",
+      49.503
+    ],
+    [
+      "is",
+      50.184
+    ],
+    [
+      "the",
+      50.524
+    ],
+    [
+      "Lord's.",
+      50.949
+    ],
+    [
+      "He",
+      51.714
+    ],
+    [
+      "runs",
+      52.124
+    ],
+    [
+      "toward",
+      52.472
+    ],
+    [
+      "the",
+      52.937
+    ],
+    [
+      "giant.",
+      53.227
+    ],
+    [
+      "One",
+      53.691
+    ],
+    [
+      "stone.",
+      53.981
+    ],
+    [
+      "And",
+      54.446
+    ],
+    [
+      "the",
+      54.736
+    ],
+    [
+      "giant",
+      55.096
+    ],
+    [
+      "falls.",
+      55.579
+    ],
+    [
+      "David",
+      56.131
+    ],
+    [
+      "was",
+      56.614
+    ],
+    [
+      "not",
+      56.959
+    ],
+    [
+      "bigger.",
+      57.304
+    ],
+    [
+      "He",
+      57.925
+    ],
+    [
+      "was",
+      58.201
+    ],
+    [
+      "not",
+      58.616
+    ],
+    [
+      "stronger.",
+      58.851
+    ],
+    [
+      "He",
+      59.367
+    ],
+    [
+      "just",
+      59.554
+    ],
+    [
+      "knew",
+      59.836
+    ],
+    [
+      "who",
+      60.117
+    ],
+    [
+      "was",
+      60.352
+    ],
+    [
+      "with",
+      60.587
+    ],
+    [
+      "him.",
+      60.926
+    ],
+    [
+      "Whatever",
+      61.429
+    ],
+    [
+      "giant",
+      62.268
+    ],
+    [
+      "you",
+      62.856
+    ],
+    [
+      "are",
+      63.275
+    ],
+    [
+      "facing",
+      63.695
+    ],
+    [
+      "today,",
+      64.366
+    ],
+    [
+      "it",
+      65.037
+    ],
+    [
+      "is",
+      65.431
+    ],
+    [
+      "not",
+      65.695
+    ],
+    [
+      "bigger",
+      66.025
+    ],
+    [
+      "than",
+      66.552
+    ],
+    [
+      "your",
+      66.948
+    ],
+    [
+      "God.",
+      67.344
+    ],
+    [
+      "If",
+      67.739
+    ],
+    [
+      "you",
+      68.003
+    ],
+    [
+      "believe",
+      68.403
+    ],
+    [
+      "it,",
+      68.994
+    ],
+    [
+      "comment:",
+      69.322
+    ],
+    [
+      "the",
+      69.979
+    ],
+    [
+      "battle",
+      70.307
+    ],
+    [
+      "is",
+      70.832
+    ],
+    [
+      "the",
+      71.095
+    ],
+    [
+      "Lord's.",
+      71.423
+    ]
+  ],
+  "inicios": [
+    0.0,
+    4.804,
+    9.176,
+    14.648,
+    21.737,
+    28.148,
+    34.183,
+    39.19,
+    42.008,
+    48.928,
+    51.564,
+    55.981,
+    61.279,
+    67.589
+  ],
+  "fim": 73.814
+}
