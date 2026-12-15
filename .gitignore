@@ -5,3 +5,4 @@ public/audio/
 postagem/fila/
 postagem/envio/
 *.bruto.mp4
+__pycache__/
