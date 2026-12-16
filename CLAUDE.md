@@ -23,6 +23,15 @@ no estilo da página @tracodefe9 (https://www.instagram.com/tracodefe9/). Versõ
 - `python scripts/render.py historias/<x>.json` → `out/<x>.mp4`. Trilha: `python scripts/musica.py <semente>` (original).
 - Código: `src/Historia.tsx` (vídeo, legenda), `src/Personagens.tsx` (davi, golias, saul, pessoa, soldado, multidão), `src/Fundo.tsx`.
 
+## Lotes de Reels curtos (formato atual, desde 2026-12-16)
+- 50 Reels de 25–39 s com **1 único áudio** do Dark Planner (1 da cota). Tudo em `scripts/lote.py` (docstring explica o formato):
+  escrever `historias/<lote>/_fonte.txt` → `montar` → `gerar` → `cortar` → `conferir_lote.py` (Whisper confere cada corte) →
+  `folha` (olhar as cenas) → `render` (~2,5 min por Reel) → `fila` → `postar_ig.py nuvem` → commit + push.
+- Ordem de postagem: `historias/<lote>/_ordem_postagem.txt` (5 por linha = 1 dia).
+- Código: `src/Reel.tsx`, `src/Objetos.tsx`, `src/Cenario.tsx`, `src/Personagens.tsx`, `src/tipos.ts`.
+- Temas já usados: ver os nomes em `historias/lote02/` (não repetir no próximo lote).
+- **Conteúdo pronto até 2026-12-25** (lote02, previsão com 5 por dia a partir de 16/12). Fazer o lote03 antes disso.
+
 ## Postagem automática (skill instagram-nuvem)
 - `scripts/postar_ig.py` + `scripts/relogio.py`, workflows em `.github/workflows/` (relogio.yml e postar.yml).
 - Horários (Brasília): 10:00, 14:00, 17:00, 21:00, 23:00 = 8h, 12h, 15h, 19h, 21h em Nova York (público dos EUA).
