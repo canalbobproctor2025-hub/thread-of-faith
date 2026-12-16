@@ -1,0 +1,500 @@
+{
+ "nome": "loaves-fish",
+ "titulo": [
+  "It was one",
+  "kid's lunch."
+ ],
+ "legenda": "Little is much in his hands. 🐟 John 6\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #loavesandfishes #miracle #jesus",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "dia",
+   "ref": "John 6:9",
+   "fala": "Five thousand men were fed with one little boy's lunch.",
+   "els": [
+    {
+     "t": "menino",
+     "x": 480.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "paes",
+     "x": 800.0,
+     "e": 1.4,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "John 6:5",
+   "fala": "The crowd was hungry, and there was no food for miles.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 180.0,
+     "e": 0.75,
+     "fl": []
+    },
+    {
+     "t": "mulher",
+     "x": 360.0,
+     "e": 0.75,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "mulher2",
+     "x": 720.0,
+     "e": 0.75,
+     "fl": []
+    },
+    {
+     "t": "jovem",
+     "x": 900.0,
+     "e": 0.75,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "John 6:9",
+   "fala": "Andrew said, there is a lad here, with five loaves and two fishes. But what are they among so many?",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 300.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    },
+    {
+     "t": "menino",
+     "x": 620.0,
+     "e": 1.3,
+     "fl": []
+    },
+    {
+     "t": "paes",
+     "x": 860.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "John 6:11",
+   "fala": "Jesus took it, and gave thanks.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    },
+    {
+     "t": "paes",
+     "x": 850.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "John 6:13",
+   "fala": "Everyone ate until they were full. And there were twelve baskets left over.",
+   "els": [
+    {
+     "t": "paes",
+     "x": 220.0,
+     "e": 1.1,
+     "fl": [],
+     "y": 1300.0
+    },
+    {
+     "t": "paes",
+     "x": 860.0,
+     "e": 1.1,
+     "fl": [],
+     "y": 1300.0
+    },
+    {
+     "t": "paes",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 640.0,
+     "txt": "12 BASKETS"
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 6:11",
+   "fala": "The boy did not have enough. He just gave what he had. What is in your hands today?",
+   "els": [
+    {
+     "t": "menino",
+     "x": 400.0,
+     "e": 1.3,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 700.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/loaves-fish.mp3",
+ "palavras": [
+  [
+   "Five",
+   0.132
+  ],
+  [
+   "thousand",
+   0.399
+  ],
+  [
+   "men",
+   0.846
+  ],
+  [
+   "were",
+   1.069
+  ],
+  [
+   "fed",
+   1.337
+  ],
+  [
+   "with",
+   1.56
+  ],
+  [
+   "one",
+   1.827
+  ],
+  [
+   "little",
+   2.051
+  ],
+  [
+   "boy's",
+   2.442
+  ],
+  [
+   "lunch.",
+   2.924
+  ],
+  [
+   "The",
+   3.894
+  ],
+  [
+   "crowd",
+   4.139
+  ],
+  [
+   "was",
+   4.483
+  ],
+  [
+   "hungry,",
+   4.729
+  ],
+  [
+   "and",
+   5.287
+  ],
+  [
+   "there",
+   5.542
+  ],
+  [
+   "was",
+   5.9
+  ],
+  [
+   "no",
+   6.155
+  ],
+  [
+   "food",
+   6.36
+  ],
+  [
+   "for",
+   6.666
+  ],
+  [
+   "miles.",
+   6.922
+  ],
+  [
+   "Andrew",
+   7.76
+  ],
+  [
+   "said,",
+   8.255
+  ],
+  [
+   "there",
+   8.84
+  ],
+  [
+   "is",
+   9.146
+  ],
+  [
+   "a",
+   9.321
+  ],
+  [
+   "lad",
+   9.452
+  ],
+  [
+   "here,",
+   9.671
+  ],
+  [
+   "with",
+   10.012
+  ],
+  [
+   "five",
+   10.36
+  ],
+  [
+   "loaves",
+   10.708
+  ],
+  [
+   "and",
+   11.173
+  ],
+  [
+   "two",
+   11.463
+  ],
+  [
+   "fishes.",
+   11.753
+  ],
+  [
+   "But",
+   12.555
+  ],
+  [
+   "what",
+   12.826
+  ],
+  [
+   "are",
+   13.152
+  ],
+  [
+   "they",
+   13.423
+  ],
+  [
+   "among",
+   13.749
+  ],
+  [
+   "so",
+   14.129
+  ],
+  [
+   "many?",
+   14.346
+  ],
+  [
+   "Jesus",
+   15.153
+  ],
+  [
+   "took",
+   15.491
+  ],
+  [
+   "it,",
+   15.782
+  ],
+  [
+   "and",
+   16.105
+  ],
+  [
+   "gave",
+   16.436
+  ],
+  [
+   "thanks.",
+   16.833
+  ],
+  [
+   "Everyone",
+   17.87
+  ],
+  [
+   "ate",
+   18.447
+  ],
+  [
+   "until",
+   18.736
+  ],
+  [
+   "they",
+   19.14
+  ],
+  [
+   "were",
+   19.487
+  ],
+  [
+   "full.",
+   19.833
+  ],
+  [
+   "And",
+   20.517
+  ],
+  [
+   "there",
+   20.792
+  ],
+  [
+   "were",
+   21.178
+  ],
+  [
+   "twelve",
+   21.509
+  ],
+  [
+   "baskets",
+   21.95
+  ],
+  [
+   "left",
+   22.447
+  ],
+  [
+   "over.",
+   22.778
+  ],
+  [
+   "The",
+   23.591
+  ],
+  [
+   "boy",
+   23.821
+  ],
+  [
+   "did",
+   24.052
+  ],
+  [
+   "not",
+   24.282
+  ],
+  [
+   "have",
+   24.513
+  ],
+  [
+   "enough.",
+   24.79
+  ],
+  [
+   "He",
+   25.449
+  ],
+  [
+   "just",
+   25.662
+  ],
+  [
+   "gave",
+   25.982
+  ],
+  [
+   "what",
+   26.302
+  ],
+  [
+   "he",
+   26.621
+  ],
+  [
+   "had.",
+   26.835
+  ],
+  [
+   "What",
+   27.48
+  ],
+  [
+   "is",
+   27.84
+  ],
+  [
+   "in",
+   28.08
+  ],
+  [
+   "your",
+   28.32
+  ],
+  [
+   "hands",
+   28.681
+  ],
+  [
+   "today?",
+   29.101
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.744,
+  7.61,
+  15.003,
+  17.72,
+  23.441
+ ],
+ "fim": 30.535
+}

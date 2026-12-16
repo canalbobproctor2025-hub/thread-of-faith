@@ -1,0 +1,410 @@
+{
+ "nome": "lazarus",
+ "titulo": [
+  "Dead for",
+  "four days."
+ ],
+ "legenda": "Jesus was late on purpose. John 11 🪦\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #lazarus #miracle #jesus",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "tarde",
+   "ref": "John 11:17",
+   "fala": "He had been dead for four days when Jesus arrived.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 620.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "jesus",
+     "x": 210.0,
+     "e": 0.95,
+     "fl": [
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 11:21",
+   "fala": "His sister cried, Lord, if you had been here, my brother would not have died.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 360.0,
+     "e": 1.05,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 720.0,
+     "e": 1.1,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 11:35",
+   "fala": "And Jesus wept.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.35,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 11:39",
+   "fala": "Then he said, take away the stone.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 230.0,
+     "e": 1.0,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    },
+    {
+     "t": "tumulo",
+     "x": 680.0,
+     "e": 1.0,
+     "fl": [
+      "abre"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 11:43",
+   "fala": "He cried with a loud voice. Lazarus, come forth.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "aberto"
+     ]
+    },
+    {
+     "t": "lazaro",
+     "x": 400.0,
+     "e": 1.0,
+     "fl": [
+      "luz",
+      "surge"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 11:44",
+   "fala": "And the dead man walked out. He is never late. What you have buried, he can still call by name.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 350.0,
+     "e": 1.1,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "lazaro",
+     "x": 720.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/lazarus.mp3",
+ "palavras": [
+  [
+   "He",
+   0.037
+  ],
+  [
+   "had",
+   0.197
+  ],
+  [
+   "been",
+   0.398
+  ],
+  [
+   "dead",
+   0.638
+  ],
+  [
+   "for",
+   0.879
+  ],
+  [
+   "four",
+   1.08
+  ],
+  [
+   "days",
+   1.32
+  ],
+  [
+   "when",
+   1.561
+  ],
+  [
+   "Jesus",
+   1.871
+  ],
+  [
+   "arrived.",
+   2.396
+  ],
+  [
+   "His",
+   3.59
+  ],
+  [
+   "sister",
+   3.902
+  ],
+  [
+   "cried,",
+   4.402
+  ],
+  [
+   "Lord,",
+   5.076
+  ],
+  [
+   "if",
+   5.668
+  ],
+  [
+   "you",
+   5.909
+  ],
+  [
+   "had",
+   6.21
+  ],
+  [
+   "been",
+   6.511
+  ],
+  [
+   "here,",
+   6.872
+  ],
+  [
+   "my",
+   7.503
+  ],
+  [
+   "brother",
+   7.721
+  ],
+  [
+   "would",
+   8.214
+  ],
+  [
+   "not",
+   8.596
+  ],
+  [
+   "have",
+   8.87
+  ],
+  [
+   "died.",
+   9.198
+  ],
+  [
+   "And",
+   10.016
+  ],
+  [
+   "Jesus",
+   10.431
+  ],
+  [
+   "wept.",
+   11.013
+  ],
+  [
+   "Then",
+   12.028
+  ],
+  [
+   "he",
+   12.339
+  ],
+  [
+   "said,",
+   12.546
+  ],
+  [
+   "take",
+   13.352
+  ],
+  [
+   "away",
+   13.803
+  ],
+  [
+   "the",
+   14.254
+  ],
+  [
+   "stone.",
+   14.63
+  ],
+  [
+   "He",
+   15.659
+  ],
+  [
+   "cried",
+   15.888
+  ],
+  [
+   "with",
+   16.29
+  ],
+  [
+   "a",
+   16.634
+  ],
+  [
+   "loud",
+   16.806
+  ],
+  [
+   "voice.",
+   17.15
+  ],
+  [
+   "Lazarus,",
+   17.888
+  ],
+  [
+   "come",
+   18.852
+  ],
+  [
+   "forth.",
+   19.334
+  ],
+  [
+   "And",
+   20.413
+  ],
+  [
+   "the",
+   20.63
+  ],
+  [
+   "dead",
+   20.847
+  ],
+  [
+   "man",
+   21.108
+  ],
+  [
+   "walked",
+   21.325
+  ],
+  [
+   "out.",
+   21.673
+  ],
+  [
+   "He",
+   22.375
+  ],
+  [
+   "is",
+   22.624
+  ],
+  [
+   "never",
+   22.873
+  ],
+  [
+   "late.",
+   23.309
+  ],
+  [
+   "What",
+   23.989
+  ],
+  [
+   "you",
+   24.265
+  ],
+  [
+   "have",
+   24.495
+  ],
+  [
+   "buried,",
+   24.771
+  ],
+  [
+   "he",
+   25.463
+  ],
+  [
+   "can",
+   25.7
+  ],
+  [
+   "still",
+   25.998
+  ],
+  [
+   "call",
+   26.414
+  ],
+  [
+   "by",
+   26.771
+  ],
+  [
+   "name.",
+   27.008
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.44,
+  9.866,
+  11.878,
+  15.509,
+  20.263
+ ],
+ "fim": 28.385
+}

@@ -1,0 +1,472 @@
+{
+ "nome": "cain-abel",
+ "titulo": [
+  "The first murder",
+  "in the Bible."
+ ],
+ "legenda": "It started with jealousy between two brothers. Genesis 4 📖\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #cainandabel #genesis #biblestory",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "tarde",
+   "ref": "Genesis 4:8",
+   "fala": "The first murder in history was between two brothers.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 350.0,
+     "e": 1.05,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 740.0,
+     "e": 1.35,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 4:2",
+   "fala": "Cain worked the ground. Abel kept the sheep.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 300.0,
+     "e": 0.95,
+     "fl": []
+    },
+    {
+     "t": "pastorzinho",
+     "x": 640.0,
+     "e": 1.3,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 860.0,
+     "e": 1.1,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 4:4",
+   "fala": "Both brought an offering to God. He accepted Abel's, but not Cain's.",
+   "els": [
+    {
+     "t": "altar",
+     "x": 270.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "altar",
+     "x": 800.0,
+     "e": 1.1,
+     "fl": [
+      "frio"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 440.0,
+     "e": 1.1,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 930.0,
+     "e": 0.75,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Genesis 4:7",
+   "fala": "God warned Cain. Sin is waiting at your door, but you must rule over it.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": []
+    },
+    {
+     "t": "serpente",
+     "x": 840.0,
+     "e": 0.9,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Genesis 4:8",
+   "fala": "Cain did not listen. In the field, he rose up against his brother.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "sombra",
+      "cresce",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Genesis 4:9",
+   "fala": "Then God asked, where is Abel, thy brother? Jealousy starts small. Rule over it today, before it rules you.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "nuvem",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [
+      "luz"
+     ],
+     "y": 520.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/cain-abel.mp3",
+ "palavras": [
+  [
+   "The",
+   0.043
+  ],
+  [
+   "first",
+   0.287
+  ],
+  [
+   "murder",
+   0.63
+  ],
+  [
+   "in",
+   1.021
+  ],
+  [
+   "history",
+   1.217
+  ],
+  [
+   "was",
+   1.657
+  ],
+  [
+   "between",
+   1.901
+  ],
+  [
+   "two",
+   2.341
+  ],
+  [
+   "brothers.",
+   2.655
+  ],
+  [
+   "Cain",
+   3.909
+  ],
+  [
+   "worked",
+   4.193
+  ],
+  [
+   "the",
+   4.571
+  ],
+  [
+   "ground.",
+   4.807
+  ],
+  [
+   "Abel",
+   5.743
+  ],
+  [
+   "kept",
+   6.128
+  ],
+  [
+   "the",
+   6.512
+  ],
+  [
+   "sheep.",
+   6.833
+  ],
+  [
+   "Both",
+   7.775
+  ],
+  [
+   "brought",
+   8.041
+  ],
+  [
+   "an",
+   8.44
+  ],
+  [
+   "offering",
+   8.618
+  ],
+  [
+   "to",
+   9.061
+  ],
+  [
+   "God.",
+   9.239
+  ],
+  [
+   "He",
+   9.714
+  ],
+  [
+   "accepted",
+   9.91
+  ],
+  [
+   "Abel's,",
+   10.399
+  ],
+  [
+   "but",
+   10.875
+  ],
+  [
+   "not",
+   11.232
+  ],
+  [
+   "Cain's.",
+   11.59
+  ],
+  [
+   "God",
+   12.66
+  ],
+  [
+   "warned",
+   12.965
+  ],
+  [
+   "Cain.",
+   13.452
+  ],
+  [
+   "Sin",
+   14.483
+  ],
+  [
+   "is",
+   14.753
+  ],
+  [
+   "waiting",
+   14.969
+  ],
+  [
+   "at",
+   15.456
+  ],
+  [
+   "your",
+   15.672
+  ],
+  [
+   "door,",
+   15.997
+  ],
+  [
+   "but",
+   16.654
+  ],
+  [
+   "you",
+   16.928
+  ],
+  [
+   "must",
+   17.203
+  ],
+  [
+   "rule",
+   17.532
+  ],
+  [
+   "over",
+   17.861
+  ],
+  [
+   "it.",
+   18.191
+  ],
+  [
+   "Cain",
+   18.903
+  ],
+  [
+   "did",
+   19.184
+  ],
+  [
+   "not",
+   19.419
+  ],
+  [
+   "listen.",
+   19.654
+  ],
+  [
+   "In",
+   20.517
+  ],
+  [
+   "the",
+   20.719
+  ],
+  [
+   "field,",
+   20.972
+  ],
+  [
+   "he",
+   21.411
+  ],
+  [
+   "rose",
+   21.616
+  ],
+  [
+   "up",
+   21.924
+  ],
+  [
+   "against",
+   22.129
+  ],
+  [
+   "his",
+   22.591
+  ],
+  [
+   "brother.",
+   22.848
+  ],
+  [
+   "Then",
+   23.788
+  ],
+  [
+   "God",
+   24.103
+  ],
+  [
+   "asked,",
+   24.366
+  ],
+  [
+   "where",
+   24.903
+  ],
+  [
+   "is",
+   25.219
+  ],
+  [
+   "Abel,",
+   25.399
+  ],
+  [
+   "thy",
+   25.831
+  ],
+  [
+   "brother?",
+   26.09
+  ],
+  [
+   "Jealousy",
+   27.05
+  ],
+  [
+   "starts",
+   27.671
+  ],
+  [
+   "small.",
+   28.167
+  ],
+  [
+   "Rule",
+   29.105
+  ],
+  [
+   "over",
+   29.43
+  ],
+  [
+   "it",
+   29.755
+  ],
+  [
+   "today,",
+   29.972
+  ],
+  [
+   "before",
+   30.615
+  ],
+  [
+   "it",
+   31.09
+  ],
+  [
+   "rules",
+   31.328
+  ],
+  [
+   "you.",
+   31.744
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.759,
+  7.625,
+  12.51,
+  18.753,
+  23.638
+ ],
+ "fim": 33.031
+}

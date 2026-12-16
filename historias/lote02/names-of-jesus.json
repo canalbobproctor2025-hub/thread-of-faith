@@ -1,0 +1,430 @@
+{
+ "nome": "names-of-jesus",
+ "titulo": [
+  "He has",
+  "four names."
+ ],
+ "legenda": "Which one do you need today? Comment below 👇 Isaiah 9:6\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #isaiah96 #nameofjesus #christmas",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Isaiah 9:6",
+   "fala": "For unto us a child is born. And his name has four parts.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Isaiah 9:6",
+   "fala": "Wonderful, Counsellor. For when you do not know what to do.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 600.0,
+     "txt": "COUNSELLOR"
+    },
+    {
+     "t": "pessoa",
+     "x": 360.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "jesus",
+     "x": 710.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Isaiah 9:6",
+   "fala": "The mighty God. For when the battle is too big.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 520.0,
+     "txt": "MIGHTY GOD"
+    },
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Isaiah 9:6",
+   "fala": "The everlasting Father. For when you feel abandoned.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 0.68,
+     "fl": [],
+     "y": 560.0,
+     "txt": "EVERLASTING FATHER"
+    },
+    {
+     "t": "menino",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "jesus",
+     "x": 660.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "mar",
+   "ref": "Isaiah 9:6",
+   "fala": "The Prince of Peace. For when your mind will not stop.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 0.85,
+     "fl": [],
+     "y": 600.0,
+     "txt": "PRINCE OF PEACE"
+    },
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "reza",
+      "luz"
+     ],
+     "y": 1480.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Isaiah 9:6",
+   "fala": "Which name do you need tonight? Tell me in the comments.",
+   "els": [
+    {
+     "t": "coroa",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 520.0
+    },
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/names-of-jesus.mp3",
+ "palavras": [
+  [
+   "For",
+   0.084
+  ],
+  [
+   "unto",
+   0.334
+  ],
+  [
+   "us",
+   0.634
+  ],
+  [
+   "a",
+   0.834
+  ],
+  [
+   "child",
+   0.984
+  ],
+  [
+   "is",
+   1.334
+  ],
+  [
+   "born.",
+   1.534
+  ],
+  [
+   "And",
+   2.034
+  ],
+  [
+   "his",
+   2.266
+  ],
+  [
+   "name",
+   2.498
+  ],
+  [
+   "has",
+   2.777
+  ],
+  [
+   "four",
+   3.009
+  ],
+  [
+   "parts.",
+   3.288
+  ],
+  [
+   "Wonderful,",
+   4.081
+  ],
+  [
+   "Counsellor.",
+   4.87
+  ],
+  [
+   "For",
+   5.997
+  ],
+  [
+   "when",
+   6.188
+  ],
+  [
+   "you",
+   6.417
+  ],
+  [
+   "do",
+   6.608
+  ],
+  [
+   "not",
+   6.761
+  ],
+  [
+   "know",
+   6.952
+  ],
+  [
+   "what",
+   7.182
+  ],
+  [
+   "to",
+   7.411
+  ],
+  [
+   "do.",
+   7.657
+  ],
+  [
+   "The",
+   8.731
+  ],
+  [
+   "mighty",
+   9.012
+  ],
+  [
+   "God.",
+   9.462
+  ],
+  [
+   "For",
+   10.043
+  ],
+  [
+   "when",
+   10.285
+  ],
+  [
+   "the",
+   10.577
+  ],
+  [
+   "battle",
+   10.819
+  ],
+  [
+   "is",
+   11.207
+  ],
+  [
+   "too",
+   11.401
+  ],
+  [
+   "big.",
+   11.644
+  ],
+  [
+   "The",
+   12.362
+  ],
+  [
+   "everlasting",
+   12.676
+  ],
+  [
+   "Father.",
+   13.492
+  ],
+  [
+   "For",
+   14.568
+  ],
+  [
+   "when",
+   14.933
+  ],
+  [
+   "you",
+   15.372
+  ],
+  [
+   "feel",
+   15.737
+  ],
+  [
+   "abandoned.",
+   16.175
+  ],
+  [
+   "The",
+   17.482
+  ],
+  [
+   "Prince",
+   17.742
+  ],
+  [
+   "of",
+   18.158
+  ],
+  [
+   "Peace.",
+   18.366
+  ],
+  [
+   "For",
+   19.223
+  ],
+  [
+   "when",
+   19.503
+  ],
+  [
+   "your",
+   19.84
+  ],
+  [
+   "mind",
+   20.176
+  ],
+  [
+   "will",
+   20.513
+  ],
+  [
+   "not",
+   20.849
+  ],
+  [
+   "stop.",
+   21.129
+  ],
+  [
+   "Which",
+   21.949
+  ],
+  [
+   "name",
+   22.236
+  ],
+  [
+   "do",
+   22.481
+  ],
+  [
+   "you",
+   22.645
+  ],
+  [
+   "need",
+   22.85
+  ],
+  [
+   "tonight?",
+   23.095
+  ],
+  [
+   "Tell",
+   23.714
+  ],
+  [
+   "me",
+   24.113
+  ],
+  [
+   "in",
+   24.38
+  ],
+  [
+   "the",
+   24.646
+  ],
+  [
+   "comments.",
+   24.979
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.931,
+  8.581,
+  12.212,
+  17.332,
+  21.799
+ ],
+ "fim": 26.666
+}

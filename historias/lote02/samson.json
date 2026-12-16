@@ -1,0 +1,449 @@
+{
+ "nome": "samson",
+ "titulo": [
+  "His last prayer",
+  "killed thousands."
+ ],
+ "legenda": "He lost his strength, his eyes and his freedom. Not his God. 💪 Judges 16\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #samson #delilah #strength",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Judges 16:28",
+   "fala": "The strongest man alive died with his enemies in one final prayer.",
+   "els": [
+    {
+     "t": "sansao",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": []
+    },
+    {
+     "t": "colunas",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Judges 14:6",
+   "fala": "Samson once killed a lion with his bare hands.",
+   "els": [
+    {
+     "t": "sansao",
+     "x": 360.0,
+     "e": 1.0,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    },
+    {
+     "t": "leao",
+     "x": 790.0,
+     "e": 1.2,
+     "fl": [
+      "bravo",
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Judges 16:17",
+   "fala": "But he gave his secret to the wrong woman. Delilah.",
+   "els": [
+    {
+     "t": "sansao",
+     "x": 340.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "mulher2",
+     "x": 760.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "ri"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Judges 16:21",
+   "fala": "They cut his hair, took his eyes, and chained him like an animal.",
+   "els": [
+    {
+     "t": "sansao",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "dorme"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Judges 16:28",
+   "fala": "Then he prayed. Lord, remember me, and strengthen me, only this once.",
+   "els": [
+    {
+     "t": "sansao",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    },
+    {
+     "t": "colunas",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Judges 16:30",
+   "fala": "He pushed the pillars, and the whole house fell. You may have failed, but God still hears your prayer.",
+   "els": [
+    {
+     "t": "colunas",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "cai"
+     ]
+    },
+    {
+     "t": "sansao",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "abre"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/samson.mp3",
+ "palavras": [
+  [
+   "The",
+   0.052
+  ],
+  [
+   "strongest",
+   0.338
+  ],
+  [
+   "man",
+   0.967
+  ],
+  [
+   "alive",
+   1.253
+  ],
+  [
+   "died",
+   1.653
+  ],
+  [
+   "with",
+   1.996
+  ],
+  [
+   "his",
+   2.34
+  ],
+  [
+   "enemies",
+   2.625
+  ],
+  [
+   "in",
+   3.21
+  ],
+  [
+   "one",
+   3.485
+  ],
+  [
+   "final",
+   3.829
+  ],
+  [
+   "prayer.",
+   4.31
+  ],
+  [
+   "Samson",
+   5.355
+  ],
+  [
+   "once",
+   5.721
+  ],
+  [
+   "killed",
+   5.995
+  ],
+  [
+   "a",
+   6.361
+  ],
+  [
+   "lion",
+   6.498
+  ],
+  [
+   "with",
+   6.772
+  ],
+  [
+   "his",
+   7.046
+  ],
+  [
+   "bare",
+   7.275
+  ],
+  [
+   "hands.",
+   7.607
+  ],
+  [
+   "But",
+   8.908
+  ],
+  [
+   "he",
+   9.123
+  ],
+  [
+   "gave",
+   9.295
+  ],
+  [
+   "his",
+   9.553
+  ],
+  [
+   "secret",
+   9.768
+  ],
+  [
+   "to",
+   10.112
+  ],
+  [
+   "the",
+   10.284
+  ],
+  [
+   "wrong",
+   10.499
+  ],
+  [
+   "woman.",
+   10.882
+  ],
+  [
+   "Delilah.",
+   11.845
+  ],
+  [
+   "They",
+   13.297
+  ],
+  [
+   "cut",
+   13.582
+  ],
+  [
+   "his",
+   13.819
+  ],
+  [
+   "hair,",
+   14.056
+  ],
+  [
+   "took",
+   14.504
+  ],
+  [
+   "his",
+   14.802
+  ],
+  [
+   "eyes,",
+   15.05
+  ],
+  [
+   "and",
+   15.433
+  ],
+  [
+   "chained",
+   15.763
+  ],
+  [
+   "him",
+   16.357
+  ],
+  [
+   "like",
+   16.687
+  ],
+  [
+   "an",
+   17.083
+  ],
+  [
+   "animal.",
+   17.347
+  ],
+  [
+   "Then",
+   18.365
+  ],
+  [
+   "he",
+   18.644
+  ],
+  [
+   "prayed.",
+   18.829
+  ],
+  [
+   "Lord,",
+   19.63
+  ],
+  [
+   "remember",
+   20.397
+  ],
+  [
+   "me,",
+   20.985
+  ],
+  [
+   "and",
+   21.337
+  ],
+  [
+   "strengthen",
+   21.612
+  ],
+  [
+   "me,",
+   22.271
+  ],
+  [
+   "only",
+   23.055
+  ],
+  [
+   "this",
+   23.759
+  ],
+  [
+   "once.",
+   24.464
+  ],
+  [
+   "He",
+   25.706
+  ],
+  [
+   "pushed",
+   25.883
+  ],
+  [
+   "the",
+   26.238
+  ],
+  [
+   "pillars,",
+   26.459
+  ],
+  [
+   "and",
+   26.96
+  ],
+  [
+   "the",
+   27.179
+  ],
+  [
+   "whole",
+   27.398
+  ],
+  [
+   "house",
+   27.705
+  ],
+  [
+   "fell.",
+   28.012
+  ],
+  [
+   "You",
+   28.643
+  ],
+  [
+   "may",
+   28.91
+  ],
+  [
+   "have",
+   29.177
+  ],
+  [
+   "failed,",
+   29.498
+  ],
+  [
+   "but",
+   30.06
+  ],
+  [
+   "God",
+   30.365
+  ],
+  [
+   "still",
+   30.67
+  ],
+  [
+   "hears",
+   31.098
+  ],
+  [
+   "your",
+   31.525
+  ],
+  [
+   "prayer.",
+   31.891
+  ]
+ ],
+ "inicios": [
+  0.0,
+  5.205,
+  8.758,
+  13.147,
+  18.215,
+  25.556
+ ],
+ "fim": 33.383
+}

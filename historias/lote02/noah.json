@@ -1,0 +1,467 @@
+{
+ "nome": "noah",
+ "titulo": [
+  "He built a boat",
+  "with no sea."
+ ],
+ "legenda": "He built it before a single drop fell. 🌈 Genesis 6-9\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #noahsark #noah #obedience",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "dia",
+   "ref": "Genesis 6:14",
+   "fala": "God told one man to build a giant boat, far from any sea.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 300.0,
+     "e": 1.0,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "arca",
+     "x": 680.0,
+     "e": 0.75,
+     "fl": [],
+     "y": 1480.0
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 6:5",
+   "fala": "The world had become violent and evil, but Noah walked with God.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 7:9",
+   "fala": "The animals came to him, two by two.",
+   "els": [
+    {
+     "t": "leao",
+     "x": 230.0,
+     "e": 1.0,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "leao",
+     "x": 480.0,
+     "e": 0.9,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "ovelha",
+     "x": 730.0,
+     "e": 1.0,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "ovelha",
+     "x": 920.0,
+     "e": 0.9,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Genesis 7:16",
+   "fala": "Then the Lord himself shut the door. And the rain came.",
+   "els": [
+    {
+     "t": "arca",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 1400.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "raio",
+     "x": 820.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 480.0
+    }
+   ]
+  },
+  {
+   "fundo": "mar",
+   "ref": "Genesis 8:11",
+   "fala": "Months later, a dove returned with an olive leaf.",
+   "els": [
+    {
+     "t": "arca",
+     "x": 400.0,
+     "e": 0.8,
+     "fl": [],
+     "y": 1400.0
+    },
+    {
+     "t": "pomba",
+     "x": 760.0,
+     "e": 1.1,
+     "fl": [
+      "ramo",
+      "voa"
+     ],
+     "y": 700.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 9:13",
+   "fala": "God put a rainbow in the sky as a promise. Keep building what God told you, even when they laugh.",
+   "els": [
+    {
+     "t": "arcoiris",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "fixo"
+     ],
+     "y": 900.0
+    },
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/noah.mp3",
+ "palavras": [
+  [
+   "God",
+   0.048
+  ],
+  [
+   "told",
+   0.258
+  ],
+  [
+   "one",
+   0.51
+  ],
+  [
+   "man",
+   0.72
+  ],
+  [
+   "to",
+   0.93
+  ],
+  [
+   "build",
+   1.098
+  ],
+  [
+   "a",
+   1.393
+  ],
+  [
+   "giant",
+   1.519
+  ],
+  [
+   "boat,",
+   1.882
+  ],
+  [
+   "far",
+   2.591
+  ],
+  [
+   "from",
+   2.921
+  ],
+  [
+   "any",
+   3.316
+  ],
+  [
+   "sea.",
+   3.646
+  ],
+  [
+   "The",
+   4.463
+  ],
+  [
+   "world",
+   4.71
+  ],
+  [
+   "had",
+   5.057
+  ],
+  [
+   "become",
+   5.304
+  ],
+  [
+   "violent",
+   5.7
+  ],
+  [
+   "and",
+   6.145
+  ],
+  [
+   "evil,",
+   6.392
+  ],
+  [
+   "but",
+   6.855
+  ],
+  [
+   "Noah",
+   7.151
+  ],
+  [
+   "walked",
+   7.506
+  ],
+  [
+   "with",
+   7.979
+  ],
+  [
+   "God.",
+   8.334
+  ],
+  [
+   "The",
+   9.113
+  ],
+  [
+   "animals",
+   9.355
+  ],
+  [
+   "came",
+   9.79
+  ],
+  [
+   "to",
+   10.08
+  ],
+  [
+   "him,",
+   10.274
+  ],
+  [
+   "two",
+   10.68
+  ],
+  [
+   "by",
+   11.055
+  ],
+  [
+   "two.",
+   11.356
+  ],
+  [
+   "Then",
+   12.248
+  ],
+  [
+   "the",
+   12.509
+  ],
+  [
+   "Lord",
+   12.727
+  ],
+  [
+   "himself",
+   12.988
+  ],
+  [
+   "shut",
+   13.38
+  ],
+  [
+   "the",
+   13.641
+  ],
+  [
+   "door.",
+   13.859
+  ],
+  [
+   "And",
+   14.605
+  ],
+  [
+   "the",
+   14.91
+  ],
+  [
+   "rain",
+   15.216
+  ],
+  [
+   "came.",
+   15.582
+  ],
+  [
+   "Months",
+   16.428
+  ],
+  [
+   "later,",
+   16.875
+  ],
+  [
+   "a",
+   17.566
+  ],
+  [
+   "dove",
+   17.736
+  ],
+  [
+   "returned",
+   18.076
+  ],
+  [
+   "with",
+   18.643
+  ],
+  [
+   "an",
+   18.983
+  ],
+  [
+   "olive",
+   19.21
+  ],
+  [
+   "leaf.",
+   19.607
+  ],
+  [
+   "God",
+   20.425
+  ],
+  [
+   "put",
+   20.632
+  ],
+  [
+   "a",
+   20.84
+  ],
+  [
+   "rainbow",
+   20.964
+  ],
+  [
+   "in",
+   21.338
+  ],
+  [
+   "the",
+   21.504
+  ],
+  [
+   "sky",
+   21.711
+  ],
+  [
+   "as",
+   21.919
+  ],
+  [
+   "a",
+   22.143
+  ],
+  [
+   "promise.",
+   22.309
+  ],
+  [
+   "Keep",
+   23.304
+  ],
+  [
+   "building",
+   23.549
+  ],
+  [
+   "what",
+   23.957
+  ],
+  [
+   "God",
+   24.201
+  ],
+  [
+   "told",
+   24.405
+  ],
+  [
+   "you,",
+   24.65
+  ],
+  [
+   "even",
+   24.93
+  ],
+  [
+   "when",
+   25.24
+  ],
+  [
+   "they",
+   25.551
+  ],
+  [
+   "laugh.",
+   25.862
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.313,
+  8.963,
+  12.098,
+  16.278,
+  20.275
+ ],
+ "fim": 27.136
+}

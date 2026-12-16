@@ -1,0 +1,470 @@
+{
+ "nome": "burning-bush",
+ "titulo": [
+  "The fire that",
+  "did not burn."
+ ],
+ "legenda": "God called a man who said no five times. 🔥 Exodus 3\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #moses #burningbush #calling",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 3:2",
+   "fala": "He saw a bush on fire that would not burn up.",
+   "els": [
+    {
+     "t": "sarca",
+     "x": 620.0,
+     "e": 1.3,
+     "fl": []
+    },
+    {
+     "t": "moises",
+     "x": 210.0,
+     "e": 0.85,
+     "fl": [
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 3:1",
+   "fala": "Moses was eighty years old, hiding in the desert with sheep.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 700.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 900.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "cajado",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 3:5",
+   "fala": "Then a voice said, take off your shoes. You are standing on holy ground.",
+   "els": [
+    {
+     "t": "sarca",
+     "x": 540.0,
+     "e": 1.6,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 4:10",
+   "fala": "God said, go to Pharaoh. But Moses said, I cannot speak well. Send someone else.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "abre"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 3:12",
+   "fala": "God answered, certainly I will be with thee.",
+   "els": [
+    {
+     "t": "sarca",
+     "x": 700.0,
+     "e": 1.2,
+     "fl": []
+    },
+    {
+     "t": "moises",
+     "x": 290.0,
+     "e": 1.0,
+     "fl": [
+      "dir",
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Exodus 3:14",
+   "fala": "You think it is too late, and you are not enough. God never asked if you were able. Only if you would go.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/burning-bush.mp3",
+ "palavras": [
+  [
+   "He",
+   0.043
+  ],
+  [
+   "saw",
+   0.225
+  ],
+  [
+   "a",
+   0.451
+  ],
+  [
+   "bush",
+   0.587
+  ],
+  [
+   "on",
+   0.859
+  ],
+  [
+   "fire",
+   1.04
+  ],
+  [
+   "that",
+   1.312
+  ],
+  [
+   "would",
+   1.584
+  ],
+  [
+   "not",
+   1.947
+  ],
+  [
+   "burn",
+   2.252
+  ],
+  [
+   "up.",
+   2.618
+  ],
+  [
+   "Moses",
+   3.361
+  ],
+  [
+   "was",
+   3.795
+  ],
+  [
+   "eighty",
+   4.104
+  ],
+  [
+   "years",
+   4.599
+  ],
+  [
+   "old,",
+   5.033
+  ],
+  [
+   "hiding",
+   5.613
+  ],
+  [
+   "in",
+   5.999
+  ],
+  [
+   "the",
+   6.192
+  ],
+  [
+   "desert",
+   6.433
+  ],
+  [
+   "with",
+   6.819
+  ],
+  [
+   "sheep.",
+   7.108
+  ],
+  [
+   "Then",
+   7.933
+  ],
+  [
+   "a",
+   8.206
+  ],
+  [
+   "voice",
+   8.342
+  ],
+  [
+   "said,",
+   8.66
+  ],
+  [
+   "take",
+   9.152
+  ],
+  [
+   "off",
+   9.484
+  ],
+  [
+   "your",
+   9.76
+  ],
+  [
+   "shoes.",
+   10.092
+  ],
+  [
+   "You",
+   10.58
+  ],
+  [
+   "are",
+   10.961
+  ],
+  [
+   "standing",
+   11.342
+  ],
+  [
+   "on",
+   12.104
+  ],
+  [
+   "holy",
+   12.409
+  ],
+  [
+   "ground.",
+   12.866
+  ],
+  [
+   "God",
+   13.994
+  ],
+  [
+   "said,",
+   14.362
+  ],
+  [
+   "go",
+   15.051
+  ],
+  [
+   "to",
+   15.299
+  ],
+  [
+   "Pharaoh.",
+   15.546
+  ],
+  [
+   "But",
+   16.316
+  ],
+  [
+   "Moses",
+   16.646
+  ],
+  [
+   "said,",
+   17.108
+  ],
+  [
+   "I",
+   18.011
+  ],
+  [
+   "cannot",
+   18.197
+  ],
+  [
+   "speak",
+   18.691
+  ],
+  [
+   "well.",
+   19.123
+  ],
+  [
+   "Send",
+   19.88
+  ],
+  [
+   "someone",
+   20.34
+  ],
+  [
+   "else.",
+   21.028
+  ],
+  [
+   "God",
+   21.988
+  ],
+  [
+   "answered,",
+   22.271
+  ],
+  [
+   "certainly",
+   23.103
+  ],
+  [
+   "I",
+   23.683
+  ],
+  [
+   "will",
+   23.841
+  ],
+  [
+   "be",
+   24.157
+  ],
+  [
+   "with",
+   24.368
+  ],
+  [
+   "thee.",
+   24.684
+  ],
+  [
+   "You",
+   25.489
+  ],
+  [
+   "think",
+   25.678
+  ],
+  [
+   "it",
+   25.942
+  ],
+  [
+   "is",
+   26.093
+  ],
+  [
+   "too",
+   26.244
+  ],
+  [
+   "late,",
+   26.432
+  ],
+  [
+   "and",
+   26.754
+  ],
+  [
+   "you",
+   26.98
+  ],
+  [
+   "are",
+   27.207
+  ],
+  [
+   "not",
+   27.433
+  ],
+  [
+   "enough.",
+   27.659
+  ],
+  [
+   "God",
+   28.577
+  ],
+  [
+   "never",
+   28.852
+  ],
+  [
+   "asked",
+   29.237
+  ],
+  [
+   "if",
+   29.621
+  ],
+  [
+   "you",
+   29.841
+  ],
+  [
+   "were",
+   30.116
+  ],
+  [
+   "able.",
+   30.446
+  ],
+  [
+   "Only",
+   31.34
+  ],
+  [
+   "if",
+   31.64
+  ],
+  [
+   "you",
+   31.839
+  ],
+  [
+   "would",
+   32.089
+  ],
+  [
+   "go.",
+   32.438
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.211,
+  7.783,
+  13.844,
+  21.838,
+  25.339
+ ],
+ "fim": 33.597
+}

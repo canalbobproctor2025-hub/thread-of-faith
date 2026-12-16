@@ -1,0 +1,474 @@
+{
+ "nome": "elisha-army",
+ "titulo": [
+  "Open his eyes,",
+  "Lord."
+ ],
+ "legenda": "You are not seeing the whole picture. 🔥 2 Kings 6\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #elisha #angels #spiritualwarfare",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "aurora",
+   "ref": "2 Kings 6:17",
+   "fala": "There was an invisible army around him, and he did not know it.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "carruagem",
+     "x": 230.0,
+     "e": 0.5,
+     "fl": [
+      "surge"
+     ],
+     "y": 1050.0
+    },
+    {
+     "t": "carruagem",
+     "x": 850.0,
+     "e": 0.5,
+     "fl": [
+      "surge"
+     ],
+     "y": 1050.0
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "2 Kings 6:15",
+   "fala": "One morning, Elisha's servant woke up surrounded by enemy soldiers.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 170.0,
+     "e": 0.85,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 900.0,
+     "e": 0.85,
+     "fl": [
+      "esq"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 730.0,
+     "e": 0.65,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "2 Kings 6:15",
+   "fala": "He panicked. Master, what shall we do?",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 360.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "grita"
+     ]
+    },
+    {
+     "t": "velho",
+     "x": 720.0,
+     "e": 1.05,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "2 Kings 6:16",
+   "fala": "Elisha was calm. They that be with us are more than they that be with them.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "2 Kings 6:17",
+   "fala": "Then he prayed, Lord, open his eyes.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 360.0,
+     "e": 1.1,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    },
+    {
+     "t": "jovem",
+     "x": 720.0,
+     "e": 1.0,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "2 Kings 6:17",
+   "fala": "And the mountain was full of horses and chariots of fire. You are more protected than you think.",
+   "els": [
+    {
+     "t": "carruagem",
+     "x": 280.0,
+     "e": 0.75,
+     "fl": [
+      "voa"
+     ],
+     "y": 900.0
+    },
+    {
+     "t": "carruagem",
+     "x": 780.0,
+     "e": 0.75,
+     "fl": [
+      "voa"
+     ],
+     "y": 1150.0
+    },
+    {
+     "t": "carruagem",
+     "x": 330.0,
+     "e": 0.75,
+     "fl": [
+      "voa"
+     ],
+     "y": 1450.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/elisha-army.mp3",
+ "palavras": [
+  [
+   "There",
+   0.068
+  ],
+  [
+   "was",
+   0.4
+  ],
+  [
+   "an",
+   0.637
+  ],
+  [
+   "invisible",
+   0.826
+  ],
+  [
+   "army",
+   1.348
+  ],
+  [
+   "around",
+   1.633
+  ],
+  [
+   "him,",
+   2.012
+  ],
+  [
+   "and",
+   2.471
+  ],
+  [
+   "he",
+   2.72
+  ],
+  [
+   "did",
+   2.92
+  ],
+  [
+   "not",
+   3.17
+  ],
+  [
+   "know",
+   3.419
+  ],
+  [
+   "it.",
+   3.719
+  ],
+  [
+   "One",
+   4.404
+  ],
+  [
+   "morning,",
+   4.624
+  ],
+  [
+   "Elisha's",
+   5.449
+  ],
+  [
+   "servant",
+   6.013
+  ],
+  [
+   "woke",
+   6.52
+  ],
+  [
+   "up",
+   6.859
+  ],
+  [
+   "surrounded",
+   7.084
+  ],
+  [
+   "by",
+   7.761
+  ],
+  [
+   "enemy",
+   7.987
+  ],
+  [
+   "soldiers.",
+   8.381
+  ],
+  [
+   "He",
+   9.42
+  ],
+  [
+   "panicked.",
+   9.649
+  ],
+  [
+   "Master,",
+   10.72
+  ],
+  [
+   "what",
+   11.754
+  ],
+  [
+   "shall",
+   12.194
+  ],
+  [
+   "we",
+   12.707
+  ],
+  [
+   "do?",
+   13.0
+  ],
+  [
+   "Elisha",
+   13.809
+  ],
+  [
+   "was",
+   14.357
+  ],
+  [
+   "calm.",
+   14.699
+  ],
+  [
+   "They",
+   15.992
+  ],
+  [
+   "that",
+   16.337
+  ],
+  [
+   "be",
+   16.682
+  ],
+  [
+   "with",
+   16.912
+  ],
+  [
+   "us",
+   17.257
+  ],
+  [
+   "are",
+   17.487
+  ],
+  [
+   "more",
+   17.775
+  ],
+  [
+   "than",
+   18.12
+  ],
+  [
+   "they",
+   18.511
+  ],
+  [
+   "that",
+   18.835
+  ],
+  [
+   "be",
+   19.159
+  ],
+  [
+   "with",
+   19.375
+  ],
+  [
+   "them.",
+   19.699
+  ],
+  [
+   "Then",
+   20.497
+  ],
+  [
+   "he",
+   20.772
+  ],
+  [
+   "prayed,",
+   20.955
+  ],
+  [
+   "Lord,",
+   21.519
+  ],
+  [
+   "open",
+   22.03
+  ],
+  [
+   "his",
+   22.463
+  ],
+  [
+   "eyes.",
+   22.824
+  ],
+  [
+   "And",
+   23.762
+  ],
+  [
+   "the",
+   23.95
+  ],
+  [
+   "mountain",
+   24.139
+  ],
+  [
+   "was",
+   24.516
+  ],
+  [
+   "full",
+   24.705
+  ],
+  [
+   "of",
+   24.931
+  ],
+  [
+   "horses",
+   25.082
+  ],
+  [
+   "and",
+   25.384
+  ],
+  [
+   "chariots",
+   25.643
+  ],
+  [
+   "of",
+   26.223
+  ],
+  [
+   "fire.",
+   26.455
+  ],
+  [
+   "You",
+   27.466
+  ],
+  [
+   "are",
+   27.724
+  ],
+  [
+   "more",
+   27.983
+  ],
+  [
+   "protected",
+   28.294
+  ],
+  [
+   "than",
+   28.863
+  ],
+  [
+   "you",
+   29.173
+  ],
+  [
+   "think.",
+   29.432
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.254,
+  9.27,
+  13.659,
+  20.347,
+  23.612
+ ],
+ "fim": 30.791
+}

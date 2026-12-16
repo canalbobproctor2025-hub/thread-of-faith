@@ -1,0 +1,414 @@
+{
+ "nome": "joseph-dream",
+ "titulo": [
+  "He almost",
+  "left her."
+ ],
+ "legenda": "Joseph had every reason to walk away. Matthew 1 💛\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #josephandmary #christmasstory #trustgod",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:19",
+   "fala": "Joseph almost left Mary.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 320.0,
+     "e": 1.1,
+     "fl": [
+      "esq"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 780.0,
+     "e": 0.95,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:18",
+   "fala": "She was pregnant, and he knew the child was not his.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:19",
+   "fala": "He was a good man, so he planned to leave quietly, without shaming her.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "anda",
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:20",
+   "fala": "But that night, an angel came to him in a dream.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 820.0,
+     "e": 0.95,
+     "fl": [
+      "deita",
+      "dorme"
+     ],
+     "y": 1450.0
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "abre",
+      "luz",
+      "voa"
+     ],
+     "y": 1200.0
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Matthew 1:21",
+   "fala": "Fear not. Her son will save his people from their sins.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Matthew 1:24",
+   "fala": "Joseph woke up and obeyed. No questions. Sometimes faith is staying when it would be easier to leave.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 700.0,
+     "e": 1.05,
+     "fl": []
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/joseph-dream.mp3",
+ "palavras": [
+  [
+   "Joseph",
+   0.07
+  ],
+  [
+   "almost",
+   0.608
+  ],
+  [
+   "left",
+   1.146
+  ],
+  [
+   "Mary.",
+   1.549
+  ],
+  [
+   "She",
+   2.447
+  ],
+  [
+   "was",
+   2.671
+  ],
+  [
+   "pregnant,",
+   2.895
+  ],
+  [
+   "and",
+   3.411
+  ],
+  [
+   "he",
+   3.666
+  ],
+  [
+   "knew",
+   3.87
+  ],
+  [
+   "the",
+   4.176
+  ],
+  [
+   "child",
+   4.431
+  ],
+  [
+   "was",
+   4.789
+  ],
+  [
+   "not",
+   5.044
+  ],
+  [
+   "his.",
+   5.299
+  ],
+  [
+   "He",
+   6.026
+  ],
+  [
+   "was",
+   6.225
+  ],
+  [
+   "a",
+   6.474
+  ],
+  [
+   "good",
+   6.624
+  ],
+  [
+   "man,",
+   6.923
+  ],
+  [
+   "so",
+   7.431
+  ],
+  [
+   "he",
+   7.664
+  ],
+  [
+   "planned",
+   7.898
+  ],
+  [
+   "to",
+   8.423
+  ],
+  [
+   "leave",
+   8.656
+  ],
+  [
+   "quietly,",
+   9.065
+  ],
+  [
+   "without",
+   9.718
+  ],
+  [
+   "shaming",
+   10.232
+  ],
+  [
+   "her.",
+   10.745
+  ],
+  [
+   "But",
+   11.512
+  ],
+  [
+   "that",
+   11.707
+  ],
+  [
+   "night,",
+   11.942
+  ],
+  [
+   "an",
+   12.278
+  ],
+  [
+   "angel",
+   12.493
+  ],
+  [
+   "came",
+   12.87
+  ],
+  [
+   "to",
+   13.193
+  ],
+  [
+   "him",
+   13.408
+  ],
+  [
+   "in",
+   13.677
+  ],
+  [
+   "a",
+   13.892
+  ],
+  [
+   "dream.",
+   14.054
+  ],
+  [
+   "Fear",
+   14.908
+  ],
+  [
+   "not.",
+   15.262
+  ],
+  [
+   "Her",
+   15.999
+  ],
+  [
+   "son",
+   16.219
+  ],
+  [
+   "will",
+   16.439
+  ],
+  [
+   "save",
+   16.703
+  ],
+  [
+   "his",
+   16.967
+  ],
+  [
+   "people",
+   17.188
+  ],
+  [
+   "from",
+   17.54
+  ],
+  [
+   "their",
+   17.804
+  ],
+  [
+   "sins.",
+   18.17
+  ],
+  [
+   "Joseph",
+   19.427
+  ],
+  [
+   "woke",
+   19.848
+  ],
+  [
+   "up",
+   20.163
+  ],
+  [
+   "and",
+   20.374
+  ],
+  [
+   "obeyed.",
+   20.637
+  ],
+  [
+   "No",
+   21.552
+  ],
+  [
+   "questions.",
+   21.761
+  ],
+  [
+   "Sometimes",
+   22.631
+  ],
+  [
+   "faith",
+   23.027
+  ],
+  [
+   "is",
+   23.278
+  ],
+  [
+   "staying",
+   23.422
+  ],
+  [
+   "when",
+   23.746
+  ],
+  [
+   "it",
+   23.962
+  ],
+  [
+   "would",
+   24.105
+  ],
+  [
+   "be",
+   24.357
+  ],
+  [
+   "easier",
+   24.535
+  ],
+  [
+   "to",
+   24.981
+  ],
+  [
+   "leave.",
+   25.204
+  ]
+ ],
+ "inicios": [
+  0.0,
+  2.297,
+  5.876,
+  11.362,
+  14.758,
+  19.277
+ ],
+ "fim": 26.643
+}

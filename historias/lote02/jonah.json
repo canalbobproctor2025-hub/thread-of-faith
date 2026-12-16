@@ -1,0 +1,463 @@
+{
+ "nome": "jonah",
+ "titulo": [
+  "He ran from God.",
+  "Big mistake."
+ ],
+ "legenda": "You can run, but you cannot outrun grace. 🐋 Jonah 1-2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jonah #biblestory #godscall",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "mar",
+   "ref": "Jonah 1:3",
+   "fala": "God told Jonah to go east. He got on a ship going west.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 400.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 1350.0
+    },
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [],
+     "y": 1370.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Jonah 1:4",
+   "fala": "So God sent a storm so strong that the ship began to break.",
+   "els": [
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [
+      "treme"
+     ],
+     "y": 1370.0
+    },
+    {
+     "t": "raio",
+     "x": 800.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 500.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Jonah 1:12",
+   "fala": "Jonah told the sailors, throw me into the sea.",
+   "els": [
+    {
+     "t": "barco",
+     "x": 260.0,
+     "e": 0.95,
+     "fl": [],
+     "y": 1370.0
+    },
+    {
+     "t": "homem",
+     "x": 740.0,
+     "e": 0.85,
+     "fl": [
+      "ceu"
+     ],
+     "y": 1560.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Jonah 1:17",
+   "fala": "And the Lord had prepared a great fish to swallow him.",
+   "els": [
+    {
+     "t": "peixao",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "entra"
+     ],
+     "y": 1130.0
+    }
+   ]
+  },
+  {
+   "fundo": "caverna",
+   "ref": "Jonah 2:1",
+   "fala": "Three days and three nights in the dark. And there, finally, he prayed.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "mar",
+   "ref": "Jonah 2:10",
+   "fala": "God gave him a second chance. Maybe your storm is not punishment. Maybe it is God turning you around.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "ceu",
+      "luz"
+     ],
+     "y": 1440.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/jonah.mp3",
+ "palavras": [
+  [
+   "God",
+   0.044
+  ],
+  [
+   "told",
+   0.383
+  ],
+  [
+   "Jonah",
+   0.791
+  ],
+  [
+   "to",
+   1.266
+  ],
+  [
+   "go",
+   1.538
+  ],
+  [
+   "east.",
+   1.809
+  ],
+  [
+   "He",
+   2.529
+  ],
+  [
+   "got",
+   2.784
+  ],
+  [
+   "on",
+   3.103
+  ],
+  [
+   "a",
+   3.359
+  ],
+  [
+   "ship",
+   3.55
+  ],
+  [
+   "going",
+   3.933
+  ],
+  [
+   "west.",
+   4.38
+  ],
+  [
+   "So",
+   5.269
+  ],
+  [
+   "God",
+   5.456
+  ],
+  [
+   "sent",
+   5.689
+  ],
+  [
+   "a",
+   5.97
+  ],
+  [
+   "storm",
+   6.11
+  ],
+  [
+   "so",
+   6.437
+  ],
+  [
+   "strong",
+   6.624
+  ],
+  [
+   "that",
+   6.997
+  ],
+  [
+   "the",
+   7.312
+  ],
+  [
+   "ship",
+   7.583
+  ],
+  [
+   "began",
+   7.908
+  ],
+  [
+   "to",
+   8.287
+  ],
+  [
+   "break.",
+   8.504
+  ],
+  [
+   "Jonah",
+   9.37
+  ],
+  [
+   "told",
+   9.721
+  ],
+  [
+   "the",
+   10.022
+  ],
+  [
+   "sailors,",
+   10.273
+  ],
+  [
+   "throw",
+   10.984
+  ],
+  [
+   "me",
+   11.405
+  ],
+  [
+   "into",
+   11.645
+  ],
+  [
+   "the",
+   12.006
+  ],
+  [
+   "sea.",
+   12.306
+  ],
+  [
+   "And",
+   13.106
+  ],
+  [
+   "the",
+   13.349
+  ],
+  [
+   "Lord",
+   13.592
+  ],
+  [
+   "had",
+   13.884
+  ],
+  [
+   "prepared",
+   14.128
+  ],
+  [
+   "a",
+   14.614
+  ],
+  [
+   "great",
+   14.76
+  ],
+  [
+   "fish",
+   15.101
+  ],
+  [
+   "to",
+   15.463
+  ],
+  [
+   "swallow",
+   15.71
+  ],
+  [
+   "him.",
+   16.265
+  ],
+  [
+   "Three",
+   17.077
+  ],
+  [
+   "days",
+   17.418
+  ],
+  [
+   "and",
+   17.711
+  ],
+  [
+   "three",
+   17.955
+  ],
+  [
+   "nights",
+   18.297
+  ],
+  [
+   "in",
+   18.688
+  ],
+  [
+   "the",
+   18.883
+  ],
+  [
+   "dark.",
+   19.127
+  ],
+  [
+   "And",
+   19.712
+  ],
+  [
+   "there,",
+   20.051
+  ],
+  [
+   "finally,",
+   20.873
+  ],
+  [
+   "he",
+   22.151
+  ],
+  [
+   "prayed.",
+   22.433
+  ],
+  [
+   "God",
+   23.503
+  ],
+  [
+   "gave",
+   23.711
+  ],
+  [
+   "him",
+   23.96
+  ],
+  [
+   "a",
+   24.169
+  ],
+  [
+   "second",
+   24.293
+  ],
+  [
+   "chance.",
+   24.626
+  ],
+  [
+   "Maybe",
+   25.175
+  ],
+  [
+   "your",
+   25.484
+  ],
+  [
+   "storm",
+   25.75
+  ],
+  [
+   "is",
+   26.059
+  ],
+  [
+   "not",
+   26.236
+  ],
+  [
+   "punishment.",
+   26.457
+  ],
+  [
+   "Maybe",
+   27.183
+  ],
+  [
+   "it",
+   27.589
+  ],
+  [
+   "is",
+   27.822
+  ],
+  [
+   "God",
+   28.054
+  ],
+  [
+   "turning",
+   28.344
+  ],
+  [
+   "you",
+   28.867
+  ],
+  [
+   "around.",
+   29.157
+  ]
+ ],
+ "inicios": [
+  0.0,
+  5.119,
+  9.22,
+  12.956,
+  16.927,
+  23.353
+ ],
+ "fim": 30.708
+}

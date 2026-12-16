@@ -1,0 +1,495 @@
+{
+ "nome": "wise-star",
+ "titulo": [
+  "They followed",
+  "a light."
+ ],
+ "legenda": "They left everything for a star. 🌟 Matthew 2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #starofbethlehem #wisemen #christmas",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Matthew 2:2",
+   "fala": "They saw one star, and it changed their lives.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [],
+     "y": 640.0
+    },
+    {
+     "t": "mago1",
+     "x": 250.0,
+     "e": 0.6,
+     "fl": []
+    },
+    {
+     "t": "mago2",
+     "x": 540.0,
+     "e": 0.6,
+     "fl": []
+    },
+    {
+     "t": "mago3",
+     "x": 830.0,
+     "e": 0.6,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Matthew 2:1",
+   "fala": "They left their homes, their comfort, and their country.",
+   "els": [
+    {
+     "t": "camelo",
+     "x": 260.0,
+     "e": 1.1,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "camelo",
+     "x": 560.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "camelo",
+     "x": 860.0,
+     "e": 1.1,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:2",
+   "fala": "In Jerusalem they asked, where is he that is born King of the Jews?",
+   "els": [
+    {
+     "t": "mago2",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    },
+    {
+     "t": "herodes",
+     "x": 780.0,
+     "e": 1.05,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 2:9",
+   "fala": "The priests knew the answer. But we never read that one of them went to look.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 350.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 720.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "pergaminho",
+     "x": 540.0,
+     "e": 0.7,
+     "fl": [],
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Matthew 2:10",
+   "fala": "When they saw the star again, they rejoiced with exceeding great joy.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 560.0
+    },
+    {
+     "t": "mago1",
+     "x": 250.0,
+     "e": 0.8,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "mago2",
+     "x": 540.0,
+     "e": 0.8,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "mago3",
+     "x": 830.0,
+     "e": 0.8,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 2:11",
+   "fala": "Some people know about Jesus. Others go and find him. Which one are you?",
+   "els": [
+    {
+     "t": "maria",
+     "x": 400.0,
+     "e": 1.0,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    },
+    {
+     "t": "mago3",
+     "x": 740.0,
+     "e": 0.95,
+     "fl": [
+      "reza",
+      "esq"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/wise-star.mp3",
+ "palavras": [
+  [
+   "They",
+   0.084
+  ],
+  [
+   "saw",
+   0.432
+  ],
+  [
+   "one",
+   0.722
+  ],
+  [
+   "star,",
+   1.012
+  ],
+  [
+   "and",
+   1.535
+  ],
+  [
+   "it",
+   1.821
+  ],
+  [
+   "changed",
+   2.051
+  ],
+  [
+   "their",
+   2.567
+  ],
+  [
+   "lives.",
+   2.969
+  ],
+  [
+   "They",
+   3.846
+  ],
+  [
+   "left",
+   4.127
+  ],
+  [
+   "their",
+   4.408
+  ],
+  [
+   "homes,",
+   4.736
+  ],
+  [
+   "their",
+   5.146
+  ],
+  [
+   "comfort,",
+   5.471
+  ],
+  [
+   "and",
+   5.959
+  ],
+  [
+   "their",
+   6.228
+  ],
+  [
+   "country.",
+   6.604
+  ],
+  [
+   "In",
+   7.582
+  ],
+  [
+   "Jerusalem",
+   7.785
+  ],
+  [
+   "they",
+   8.344
+  ],
+  [
+   "asked,",
+   8.649
+  ],
+  [
+   "where",
+   9.265
+  ],
+  [
+   "is",
+   9.596
+  ],
+  [
+   "he",
+   9.785
+  ],
+  [
+   "that",
+   9.974
+  ],
+  [
+   "is",
+   10.258
+  ],
+  [
+   "born",
+   10.447
+  ],
+  [
+   "King",
+   10.731
+  ],
+  [
+   "of",
+   11.014
+  ],
+  [
+   "the",
+   11.239
+  ],
+  [
+   "Jews?",
+   11.611
+  ],
+  [
+   "The",
+   12.572
+  ],
+  [
+   "priests",
+   12.823
+  ],
+  [
+   "knew",
+   13.274
+  ],
+  [
+   "the",
+   13.576
+  ],
+  [
+   "answer.",
+   13.827
+  ],
+  [
+   "But",
+   14.975
+  ],
+  [
+   "we",
+   15.191
+  ],
+  [
+   "never",
+   15.363
+  ],
+  [
+   "read",
+   15.666
+  ],
+  [
+   "that",
+   15.925
+  ],
+  [
+   "one",
+   16.184
+  ],
+  [
+   "of",
+   16.4
+  ],
+  [
+   "them",
+   16.573
+  ],
+  [
+   "went",
+   16.891
+  ],
+  [
+   "to",
+   17.3
+  ],
+  [
+   "look.",
+   17.573
+  ],
+  [
+   "When",
+   18.476
+  ],
+  [
+   "they",
+   18.77
+  ],
+  [
+   "saw",
+   19.064
+  ],
+  [
+   "the",
+   19.309
+  ],
+  [
+   "star",
+   19.554
+  ],
+  [
+   "again,",
+   19.848
+  ],
+  [
+   "they",
+   20.485
+  ],
+  [
+   "rejoiced",
+   20.852
+  ],
+  [
+   "with",
+   21.466
+  ],
+  [
+   "exceeding",
+   21.834
+  ],
+  [
+   "great",
+   22.508
+  ],
+  [
+   "joy.",
+   22.938
+  ],
+  [
+   "Some",
+   23.727
+  ],
+  [
+   "people",
+   23.979
+  ],
+  [
+   "know",
+   24.316
+  ],
+  [
+   "about",
+   24.569
+  ],
+  [
+   "Jesus.",
+   24.864
+  ],
+  [
+   "Others",
+   25.48
+  ],
+  [
+   "go",
+   25.851
+  ],
+  [
+   "and",
+   26.037
+  ],
+  [
+   "find",
+   26.269
+  ],
+  [
+   "him.",
+   26.548
+  ],
+  [
+   "Which",
+   26.978
+  ],
+  [
+   "one",
+   27.359
+  ],
+  [
+   "are",
+   27.632
+  ],
+  [
+   "you?",
+   27.904
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.696,
+  7.432,
+  12.422,
+  18.326,
+  23.577
+ ],
+ "fim": 29.154
+}

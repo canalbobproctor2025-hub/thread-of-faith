@@ -1,0 +1,462 @@
+{
+ "nome": "jericho",
+ "titulo": [
+  "They won by",
+  "walking."
+ ],
+ "legenda": "The strangest battle plan ever. 🎺 Joshua 6\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jericho #joshua #faith",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "deserto",
+   "ref": "Joshua 6:20",
+   "fala": "The walls of this city fell without a single weapon.",
+   "els": [
+    {
+     "t": "muralha",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "cai"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Joshua 6:1",
+   "fala": "Jericho was locked up tight. Nobody in. Nobody out.",
+   "els": [
+    {
+     "t": "muralha",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "soldado",
+     "x": 300.0,
+     "e": 0.7,
+     "fl": []
+    },
+    {
+     "t": "soldado",
+     "x": 780.0,
+     "e": 0.7,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Joshua 6:3",
+   "fala": "God's plan? Walk around it once a day, for six days. And do not say one word.",
+   "els": [
+    {
+     "t": "muralha",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "homem",
+     "x": 260.0,
+     "e": 0.65,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 500.0,
+     "e": 0.65,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 740.0,
+     "e": 0.65,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Joshua 6:15",
+   "fala": "On the seventh day, seven times. People must have laughed.",
+   "els": [
+    {
+     "t": "muralha",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "jovem",
+     "x": 300.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "txt",
+     "x": 620.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 560.0,
+     "txt": "DAY 7"
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Joshua 6:20",
+   "fala": "Then they shouted. And the wall fell down flat.",
+   "els": [
+    {
+     "t": "muralha",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "cai"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 220.0,
+     "e": 0.85,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 860.0,
+     "e": 0.85,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Hebrews 11:30",
+   "fala": "You may be on day six, seeing no crack at all. Keep walking. Day seven is coming.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/jericho.mp3",
+ "palavras": [
+  [
+   "The",
+   0.079
+  ],
+  [
+   "walls",
+   0.284
+  ],
+  [
+   "of",
+   0.57
+  ],
+  [
+   "this",
+   0.733
+  ],
+  [
+   "city",
+   0.979
+  ],
+  [
+   "fell",
+   1.224
+  ],
+  [
+   "without",
+   1.469
+  ],
+  [
+   "a",
+   1.837
+  ],
+  [
+   "single",
+   2.041
+  ],
+  [
+   "weapon.",
+   2.582
+  ],
+  [
+   "Jericho",
+   3.632
+  ],
+  [
+   "was",
+   4.069
+  ],
+  [
+   "locked",
+   4.311
+  ],
+  [
+   "up",
+   4.699
+  ],
+  [
+   "tight.",
+   4.893
+  ],
+  [
+   "Nobody",
+   5.524
+  ],
+  [
+   "in.",
+   6.06
+  ],
+  [
+   "Nobody",
+   6.604
+  ],
+  [
+   "out.",
+   7.294
+  ],
+  [
+   "God's",
+   8.23
+  ],
+  [
+   "plan?",
+   8.793
+  ],
+  [
+   "Walk",
+   9.635
+  ],
+  [
+   "around",
+   9.84
+  ],
+  [
+   "it",
+   10.113
+  ],
+  [
+   "once",
+   10.249
+  ],
+  [
+   "a",
+   10.454
+  ],
+  [
+   "day,",
+   10.556
+  ],
+  [
+   "for",
+   10.784
+  ],
+  [
+   "six",
+   11.044
+  ],
+  [
+   "days.",
+   11.304
+  ],
+  [
+   "And",
+   11.841
+  ],
+  [
+   "do",
+   12.165
+  ],
+  [
+   "not",
+   12.424
+  ],
+  [
+   "say",
+   12.748
+  ],
+  [
+   "one",
+   13.072
+  ],
+  [
+   "word.",
+   13.396
+  ],
+  [
+   "On",
+   14.291
+  ],
+  [
+   "the",
+   14.5
+  ],
+  [
+   "seventh",
+   14.761
+  ],
+  [
+   "day,",
+   15.232
+  ],
+  [
+   "seven",
+   15.789
+  ],
+  [
+   "times.",
+   16.325
+  ],
+  [
+   "People",
+   17.031
+  ],
+  [
+   "must",
+   17.427
+  ],
+  [
+   "have",
+   17.725
+  ],
+  [
+   "laughed.",
+   18.022
+  ],
+  [
+   "Then",
+   18.941
+  ],
+  [
+   "they",
+   19.229
+  ],
+  [
+   "shouted.",
+   19.518
+  ],
+  [
+   "And",
+   20.206
+  ],
+  [
+   "the",
+   20.53
+  ],
+  [
+   "wall",
+   20.853
+  ],
+  [
+   "fell",
+   21.241
+  ],
+  [
+   "down",
+   21.629
+  ],
+  [
+   "flat.",
+   22.017
+  ],
+  [
+   "You",
+   22.912
+  ],
+  [
+   "may",
+   23.17
+  ],
+  [
+   "be",
+   23.429
+  ],
+  [
+   "on",
+   23.635
+  ],
+  [
+   "day",
+   23.842
+  ],
+  [
+   "six,",
+   24.1
+  ],
+  [
+   "seeing",
+   24.468
+  ],
+  [
+   "no",
+   24.878
+  ],
+  [
+   "crack",
+   25.083
+  ],
+  [
+   "at",
+   25.442
+  ],
+  [
+   "all.",
+   25.647
+  ],
+  [
+   "Keep",
+   26.279
+  ],
+  [
+   "walking.",
+   26.614
+  ],
+  [
+   "Day",
+   27.417
+  ],
+  [
+   "seven",
+   27.724
+  ],
+  [
+   "is",
+   28.152
+  ],
+  [
+   "coming.",
+   28.398
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.482,
+  8.08,
+  14.141,
+  18.791,
+  22.762
+ ],
+ "fim": 29.866
+}

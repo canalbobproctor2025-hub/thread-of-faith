@@ -1,0 +1,474 @@
+{
+ "nome": "night-he-was-born",
+ "titulo": [
+  "The night that",
+  "changed everything."
+ ],
+ "legenda": "Over 2,000 years ago, in a small dark town… ✨ Luke 2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jesusisborn #christmas #nativity",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:7",
+   "fala": "This is the night that split history in two.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 620.0
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:4",
+   "fala": "A small town. A cold street. A young couple with nowhere to sleep.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 340.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "maria",
+     "x": 660.0,
+     "e": 1.05,
+     "fl": [
+      "segura"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "And in the place where animals slept, a baby cried.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.6,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 190.0,
+     "e": 0.95,
+     "fl": []
+    },
+    {
+     "t": "jumento",
+     "x": 900.0,
+     "e": 0.85,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "She wrapped him in swaddling clothes, and laid him in a manger.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 290.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "reza",
+      "luz"
+     ]
+    },
+    {
+     "t": "manjedoura",
+     "x": 670.0,
+     "e": 1.3,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:14",
+   "fala": "And heaven could not stay quiet. Glory to God in the highest, and on earth peace.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 190.0,
+     "e": 0.45,
+     "fl": [
+      "voa",
+      "ceu"
+     ],
+     "y": 720.0
+    },
+    {
+     "t": "anjo",
+     "x": 890.0,
+     "e": 0.45,
+     "fl": [
+      "voa",
+      "ceu"
+     ],
+     "y": 720.0
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 0.85,
+     "fl": [
+      "voa",
+      "ceu",
+      "luz"
+     ],
+     "y": 1400.0
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:11",
+   "fala": "For unto you is born this day a Saviour. Unto you. Share this with someone you love.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": []
+    },
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.5,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/night-he-was-born.mp3",
+ "palavras": [
+  [
+   "This",
+   0.125
+  ],
+  [
+   "is",
+   0.387
+  ],
+  [
+   "the",
+   0.562
+  ],
+  [
+   "night",
+   0.781
+  ],
+  [
+   "that",
+   1.088
+  ],
+  [
+   "split",
+   1.35
+  ],
+  [
+   "history",
+   1.657
+  ],
+  [
+   "in",
+   2.051
+  ],
+  [
+   "two.",
+   2.284
+  ],
+  [
+   "A",
+   3.39
+  ],
+  [
+   "small",
+   3.578
+  ],
+  [
+   "town.",
+   4.018
+  ],
+  [
+   "A",
+   4.574
+  ],
+  [
+   "cold",
+   4.777
+  ],
+  [
+   "street.",
+   5.183
+  ],
+  [
+   "A",
+   6.037
+  ],
+  [
+   "young",
+   6.21
+  ],
+  [
+   "couple",
+   6.615
+  ],
+  [
+   "with",
+   7.077
+  ],
+  [
+   "nowhere",
+   7.424
+  ],
+  [
+   "to",
+   7.944
+  ],
+  [
+   "sleep.",
+   8.175
+  ],
+  [
+   "And",
+   9.059
+  ],
+  [
+   "in",
+   9.305
+  ],
+  [
+   "the",
+   9.502
+  ],
+  [
+   "place",
+   9.749
+  ],
+  [
+   "where",
+   10.094
+  ],
+  [
+   "animals",
+   10.439
+  ],
+  [
+   "slept,",
+   10.882
+  ],
+  [
+   "a",
+   11.66
+  ],
+  [
+   "baby",
+   11.954
+  ],
+  [
+   "cried.",
+   12.544
+  ],
+  [
+   "She",
+   13.761
+  ],
+  [
+   "wrapped",
+   13.969
+  ],
+  [
+   "him",
+   14.344
+  ],
+  [
+   "in",
+   14.553
+  ],
+  [
+   "swaddling",
+   14.719
+  ],
+  [
+   "clothes,",
+   15.178
+  ],
+  [
+   "and",
+   15.63
+  ],
+  [
+   "laid",
+   15.867
+  ],
+  [
+   "him",
+   16.152
+  ],
+  [
+   "in",
+   16.39
+  ],
+  [
+   "a",
+   16.58
+  ],
+  [
+   "manger.",
+   16.723
+  ],
+  [
+   "And",
+   17.575
+  ],
+  [
+   "heaven",
+   17.817
+  ],
+  [
+   "could",
+   18.205
+  ],
+  [
+   "not",
+   18.545
+  ],
+  [
+   "stay",
+   18.787
+  ],
+  [
+   "quiet.",
+   19.078
+  ],
+  [
+   "Glory",
+   19.909
+  ],
+  [
+   "to",
+   20.333
+  ],
+  [
+   "God",
+   20.576
+  ],
+  [
+   "in",
+   20.88
+  ],
+  [
+   "the",
+   21.122
+  ],
+  [
+   "highest,",
+   21.426
+  ],
+  [
+   "and",
+   22.103
+  ],
+  [
+   "on",
+   22.485
+  ],
+  [
+   "earth",
+   22.79
+  ],
+  [
+   "peace.",
+   23.325
+  ],
+  [
+   "For",
+   24.367
+  ],
+  [
+   "unto",
+   24.619
+  ],
+  [
+   "you",
+   24.922
+  ],
+  [
+   "is",
+   25.175
+  ],
+  [
+   "born",
+   25.377
+  ],
+  [
+   "this",
+   25.68
+  ],
+  [
+   "day",
+   25.983
+  ],
+  [
+   "a",
+   26.235
+  ],
+  [
+   "Saviour.",
+   26.515
+  ],
+  [
+   "Unto",
+   27.432
+  ],
+  [
+   "you.",
+   27.827
+  ],
+  [
+   "Share",
+   28.663
+  ],
+  [
+   "this",
+   29.065
+  ],
+  [
+   "with",
+   29.409
+  ],
+  [
+   "someone",
+   29.754
+  ],
+  [
+   "you",
+   30.271
+  ],
+  [
+   "love.",
+   30.558
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.24,
+  8.909,
+  13.611,
+  17.425,
+  24.217
+ ],
+ "fim": 31.874
+}

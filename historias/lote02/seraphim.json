@@ -1,0 +1,442 @@
+{
+ "nome": "seraphim",
+ "titulo": [
+  "Real angels do",
+  "not look like this."
+ ],
+ "legenda": "Isaiah saw them, and he thought he was going to die. 🔥 Isaiah 6\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #seraphim #angels #biblicallyaccurate",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "ceu",
+   "ref": "Isaiah 6:2",
+   "fala": "Forget the cute angels with two little wings.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "voa"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Isaiah 6:2",
+   "fala": "Isaiah saw the seraphim. Each one had six wings.",
+   "els": [
+    {
+     "t": "serafim",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [],
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Isaiah 6:2",
+   "fala": "With two they covered their faces. With two they covered their feet. And with two they flew.",
+   "els": [
+    {
+     "t": "serafim",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "cresce"
+     ],
+     "y": 820.0
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Isaiah 6:3",
+   "fala": "They cried, holy, holy, holy, is the Lord of hosts.",
+   "els": [
+    {
+     "t": "serafim",
+     "x": 280.0,
+     "e": 0.5,
+     "fl": [],
+     "y": 700.0
+    },
+    {
+     "t": "serafim",
+     "x": 800.0,
+     "e": 0.5,
+     "fl": [],
+     "y": 700.0
+    },
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 1080.0,
+     "txt": "HOLY"
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Isaiah 6:4",
+   "fala": "Their voices shook the doors, and the house was filled with smoke.",
+   "els": [
+    {
+     "t": "colunas",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "treme"
+     ]
+    },
+    {
+     "t": "nuvem",
+     "x": 300.0,
+     "e": 1.2,
+     "fl": [],
+     "y": 1150.0
+    },
+    {
+     "t": "nuvem",
+     "x": 800.0,
+     "e": 1.3,
+     "fl": [],
+     "y": 1050.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Isaiah 6:5",
+   "fala": "If angels cover their faces before God, imagine how holy he is. Follow for what they never taught you.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/seraphim.mp3",
+ "palavras": [
+  [
+   "Forget",
+   0.036
+  ],
+  [
+   "the",
+   0.435
+  ],
+  [
+   "cute",
+   0.685
+  ],
+  [
+   "angels",
+   0.984
+  ],
+  [
+   "with",
+   1.383
+  ],
+  [
+   "two",
+   1.682
+  ],
+  [
+   "little",
+   1.932
+  ],
+  [
+   "wings.",
+   2.331
+  ],
+  [
+   "Isaiah",
+   3.171
+  ],
+  [
+   "saw",
+   3.78
+  ],
+  [
+   "the",
+   4.16
+  ],
+  [
+   "seraphim.",
+   4.54
+  ],
+  [
+   "Each",
+   5.888
+  ],
+  [
+   "one",
+   6.296
+  ],
+  [
+   "had",
+   6.636
+  ],
+  [
+   "six",
+   6.977
+  ],
+  [
+   "wings.",
+   7.317
+  ],
+  [
+   "With",
+   8.291
+  ],
+  [
+   "two",
+   8.651
+  ],
+  [
+   "they",
+   8.951
+  ],
+  [
+   "covered",
+   9.312
+  ],
+  [
+   "their",
+   9.852
+  ],
+  [
+   "faces.",
+   10.272
+  ],
+  [
+   "With",
+   10.868
+  ],
+  [
+   "two",
+   11.136
+  ],
+  [
+   "they",
+   11.36
+  ],
+  [
+   "covered",
+   11.628
+  ],
+  [
+   "their",
+   12.03
+  ],
+  [
+   "feet.",
+   12.343
+  ],
+  [
+   "And",
+   12.9
+  ],
+  [
+   "with",
+   13.29
+  ],
+  [
+   "two",
+   13.759
+  ],
+  [
+   "they",
+   14.149
+  ],
+  [
+   "flew.",
+   14.618
+  ],
+  [
+   "They",
+   15.605
+  ],
+  [
+   "cried,",
+   15.943
+  ],
+  [
+   "holy,",
+   16.545
+  ],
+  [
+   "holy,",
+   17.288
+  ],
+  [
+   "holy,",
+   17.869
+  ],
+  [
+   "is",
+   18.368
+  ],
+  [
+   "the",
+   18.661
+  ],
+  [
+   "Lord",
+   19.026
+  ],
+  [
+   "of",
+   19.465
+  ],
+  [
+   "hosts.",
+   19.757
+  ],
+  [
+   "Their",
+   20.777
+  ],
+  [
+   "voices",
+   21.102
+  ],
+  [
+   "shook",
+   21.474
+  ],
+  [
+   "the",
+   21.799
+  ],
+  [
+   "doors,",
+   22.031
+  ],
+  [
+   "and",
+   22.437
+  ],
+  [
+   "the",
+   22.681
+  ],
+  [
+   "house",
+   22.925
+  ],
+  [
+   "was",
+   23.267
+  ],
+  [
+   "filled",
+   23.511
+  ],
+  [
+   "with",
+   23.902
+  ],
+  [
+   "smoke.",
+   24.195
+  ],
+  [
+   "If",
+   25.009
+  ],
+  [
+   "angels",
+   25.25
+  ],
+  [
+   "cover",
+   25.732
+  ],
+  [
+   "their",
+   26.154
+  ],
+  [
+   "faces",
+   26.576
+  ],
+  [
+   "before",
+   26.998
+  ],
+  [
+   "God,",
+   27.48
+  ],
+  [
+   "imagine",
+   28.283
+  ],
+  [
+   "how",
+   28.755
+  ],
+  [
+   "holy",
+   29.017
+  ],
+  [
+   "he",
+   29.332
+  ],
+  [
+   "is.",
+   29.542
+  ],
+  [
+   "Follow",
+   30.918
+  ],
+  [
+   "for",
+   31.296
+  ],
+  [
+   "what",
+   31.532
+  ],
+  [
+   "they",
+   31.815
+  ],
+  [
+   "never",
+   32.098
+  ],
+  [
+   "taught",
+   32.428
+  ],
+  [
+   "you.",
+   32.806
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.021,
+  8.141,
+  15.455,
+  20.627,
+  24.859
+ ],
+ "fim": 33.991
+}

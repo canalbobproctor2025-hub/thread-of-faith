@@ -1,0 +1,466 @@
+{
+ "nome": "boy-jesus",
+ "titulo": [
+  "They lost Jesus",
+  "for three days."
+ ],
+ "legenda": "The only story we have of Jesus as a boy. Luke 2:46 🏛️\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jesus #temple #mary",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "tarde",
+   "ref": "Luke 2:44",
+   "fala": "Mary and Joseph once lost Jesus. For three days.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 340.0,
+     "e": 1.05,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "jose",
+     "x": 720.0,
+     "e": 1.05,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Luke 2:44",
+   "fala": "He was twelve. They thought he was with the family on the road home.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 250.0,
+     "e": 0.85,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 480.0,
+     "e": 0.85,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "mulher",
+     "x": 700.0,
+     "e": 0.75,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 890.0,
+     "e": 0.75,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Luke 2:45",
+   "fala": "Then they realised he was gone. Imagine her heart.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "coracao",
+     "x": 540.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:46",
+   "fala": "They found him in the temple, teaching the teachers.",
+   "els": [
+    {
+     "t": "menino",
+     "x": 540.0,
+     "e": 1.4,
+     "fl": [
+      "luz",
+      "abre"
+     ]
+    },
+    {
+     "t": "velho",
+     "x": 230.0,
+     "e": 0.95,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 850.0,
+     "e": 0.95,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:49",
+   "fala": "He said, wist ye not that I must be about my Father's business?",
+   "els": [
+    {
+     "t": "menino",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:51",
+   "fala": "Sometimes we lose him by just assuming he is there. Go back to where you last met him.",
+   "els": [
+    {
+     "t": "pessoa",
+     "x": 360.0,
+     "e": 1.05,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 720.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/boy-jesus.mp3",
+ "palavras": [
+  [
+   "Mary",
+   0.132
+  ],
+  [
+   "and",
+   0.509
+  ],
+  [
+   "Joseph",
+   0.823
+  ],
+  [
+   "once",
+   1.326
+  ],
+  [
+   "lost",
+   1.702
+  ],
+  [
+   "Jesus.",
+   2.079
+  ],
+  [
+   "For",
+   2.86
+  ],
+  [
+   "three",
+   3.181
+  ],
+  [
+   "days.",
+   3.63
+  ],
+  [
+   "He",
+   4.521
+  ],
+  [
+   "was",
+   4.743
+  ],
+  [
+   "twelve.",
+   5.02
+  ],
+  [
+   "They",
+   5.694
+  ],
+  [
+   "thought",
+   5.897
+  ],
+  [
+   "he",
+   6.201
+  ],
+  [
+   "was",
+   6.337
+  ],
+  [
+   "with",
+   6.506
+  ],
+  [
+   "the",
+   6.709
+  ],
+  [
+   "family",
+   6.878
+  ],
+  [
+   "on",
+   7.149
+  ],
+  [
+   "the",
+   7.331
+  ],
+  [
+   "road",
+   7.634
+  ],
+  [
+   "home.",
+   7.998
+  ],
+  [
+   "Then",
+   8.857
+  ],
+  [
+   "they",
+   9.132
+  ],
+  [
+   "realised",
+   9.407
+  ],
+  [
+   "he",
+   9.865
+  ],
+  [
+   "was",
+   10.048
+  ],
+  [
+   "gone.",
+   10.277
+  ],
+  [
+   "Imagine",
+   11.04
+  ],
+  [
+   "her",
+   11.667
+  ],
+  [
+   "heart.",
+   12.015
+  ],
+  [
+   "They",
+   13.011
+  ],
+  [
+   "found",
+   13.233
+  ],
+  [
+   "him",
+   13.493
+  ],
+  [
+   "in",
+   13.678
+  ],
+  [
+   "the",
+   13.827
+  ],
+  [
+   "temple,",
+   14.012
+  ],
+  [
+   "teaching",
+   14.474
+  ],
+  [
+   "the",
+   15.019
+  ],
+  [
+   "teachers.",
+   15.291
+  ],
+  [
+   "He",
+   16.329
+  ],
+  [
+   "said,",
+   16.549
+  ],
+  [
+   "wist",
+   17.142
+  ],
+  [
+   "ye",
+   17.412
+  ],
+  [
+   "not",
+   17.592
+  ],
+  [
+   "that",
+   17.817
+  ],
+  [
+   "I",
+   18.087
+  ],
+  [
+   "must",
+   18.223
+  ],
+  [
+   "be",
+   18.493
+  ],
+  [
+   "about",
+   18.673
+  ],
+  [
+   "my",
+   19.057
+  ],
+  [
+   "Father's",
+   19.304
+  ],
+  [
+   "business?",
+   19.922
+  ],
+  [
+   "Sometimes",
+   21.031
+  ],
+  [
+   "we",
+   21.46
+  ],
+  [
+   "lose",
+   21.616
+  ],
+  [
+   "him",
+   21.85
+  ],
+  [
+   "by",
+   22.045
+  ],
+  [
+   "just",
+   22.201
+  ],
+  [
+   "assuming",
+   22.435
+  ],
+  [
+   "he",
+   22.825
+  ],
+  [
+   "is",
+   23.005
+  ],
+  [
+   "there.",
+   23.167
+  ],
+  [
+   "Go",
+   23.643
+  ],
+  [
+   "back",
+   23.802
+  ],
+  [
+   "to",
+   24.04
+  ],
+  [
+   "where",
+   24.199
+  ],
+  [
+   "you",
+   24.477
+  ],
+  [
+   "last",
+   24.675
+  ],
+  [
+   "met",
+   24.913
+  ],
+  [
+   "him.",
+   25.112
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.371,
+  8.707,
+  12.861,
+  16.179,
+  20.881
+ ],
+ "fim": 26.286
+}

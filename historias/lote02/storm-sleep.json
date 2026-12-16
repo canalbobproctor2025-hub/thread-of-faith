@@ -1,0 +1,443 @@
+{
+ "nome": "storm-sleep",
+ "titulo": [
+  "He was asleep",
+  "in the storm."
+ ],
+ "legenda": "If he is sleeping, you are safe. ⛵ Mark 4\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jesuscalmsthestorm #peace #anxiety",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "tempestade",
+   "ref": "Mark 4:38",
+   "fala": "The boat was sinking, and Jesus was asleep.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 720.0,
+     "e": 0.6,
+     "fl": [
+      "deita",
+      "dorme"
+     ],
+     "y": 1225.0
+    },
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.45,
+     "fl": [],
+     "y": 1385.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "raio",
+     "x": 830.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 480.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Mark 4:37",
+   "fala": "These men were fishermen. They knew when a storm could kill.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 380.0,
+     "e": 0.6,
+     "fl": [
+      "grita"
+     ],
+     "y": 1370.0
+    },
+    {
+     "t": "homem2",
+     "x": 720.0,
+     "e": 0.6,
+     "fl": [
+      "grita"
+     ],
+     "y": 1370.0
+    },
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.45,
+     "fl": [
+      "treme"
+     ],
+     "y": 1385.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Mark 4:38",
+   "fala": "They woke him, shouting. Master, carest thou not that we perish?",
+   "els": [
+    {
+     "t": "homem",
+     "x": 330.0,
+     "e": 1.0,
+     "fl": [
+      "grita",
+      "dir"
+     ],
+     "y": 1480.0
+    },
+    {
+     "t": "jesus",
+     "x": 740.0,
+     "e": 1.0,
+     "fl": [
+      "esq"
+     ],
+     "y": 1480.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Mark 4:39",
+   "fala": "He stood up and said to the sea. Peace, be still.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "abre",
+      "luz"
+     ],
+     "y": 1480.0
+    }
+   ]
+  },
+  {
+   "fundo": "mar",
+   "ref": "Mark 4:39",
+   "fala": "And the wind stopped.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 380.0,
+     "e": 0.65,
+     "fl": [
+      "luz"
+     ],
+     "y": 1370.0
+    },
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.45,
+     "fl": [],
+     "y": 1385.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Mark 4:41",
+   "fala": "He was not asleep because he did not care. He was asleep because he was not afraid. Rest tonight.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/storm-sleep.mp3",
+ "palavras": [
+  [
+   "The",
+   0.047
+  ],
+  [
+   "boat",
+   0.273
+  ],
+  [
+   "was",
+   0.544
+  ],
+  [
+   "sinking,",
+   0.769
+  ],
+  [
+   "and",
+   1.336
+  ],
+  [
+   "Jesus",
+   1.705
+  ],
+  [
+   "was",
+   2.22
+  ],
+  [
+   "asleep.",
+   2.589
+  ],
+  [
+   "These",
+   3.678
+  ],
+  [
+   "men",
+   3.985
+  ],
+  [
+   "were",
+   4.203
+  ],
+  [
+   "fishermen.",
+   4.466
+  ],
+  [
+   "They",
+   5.199
+  ],
+  [
+   "knew",
+   5.506
+  ],
+  [
+   "when",
+   5.813
+  ],
+  [
+   "a",
+   6.12
+  ],
+  [
+   "storm",
+   6.273
+  ],
+  [
+   "could",
+   6.631
+  ],
+  [
+   "kill.",
+   6.989
+  ],
+  [
+   "They",
+   7.779
+  ],
+  [
+   "woke",
+   8.081
+  ],
+  [
+   "him,",
+   8.383
+  ],
+  [
+   "shouting.",
+   8.777
+  ],
+  [
+   "Master,",
+   10.089
+  ],
+  [
+   "carest",
+   11.366
+  ],
+  [
+   "thou",
+   11.961
+  ],
+  [
+   "not",
+   12.406
+  ],
+  [
+   "that",
+   12.777
+  ],
+  [
+   "we",
+   13.223
+  ],
+  [
+   "perish?",
+   13.52
+  ],
+  [
+   "He",
+   14.623
+  ],
+  [
+   "stood",
+   14.806
+  ],
+  [
+   "up",
+   15.125
+  ],
+  [
+   "and",
+   15.307
+  ],
+  [
+   "said",
+   15.535
+  ],
+  [
+   "to",
+   15.809
+  ],
+  [
+   "the",
+   15.991
+  ],
+  [
+   "sea.",
+   16.219
+  ],
+  [
+   "Peace,",
+   17.003
+  ],
+  [
+   "be",
+   17.827
+  ],
+  [
+   "still.",
+   18.214
+  ],
+  [
+   "And",
+   19.43
+  ],
+  [
+   "the",
+   19.707
+  ],
+  [
+   "wind",
+   19.984
+  ],
+  [
+   "stopped.",
+   20.317
+  ],
+  [
+   "He",
+   21.311
+  ],
+  [
+   "was",
+   21.502
+  ],
+  [
+   "not",
+   21.741
+  ],
+  [
+   "asleep",
+   21.98
+  ],
+  [
+   "because",
+   22.362
+  ],
+  [
+   "he",
+   22.791
+  ],
+  [
+   "did",
+   22.982
+  ],
+  [
+   "not",
+   23.221
+  ],
+  [
+   "care.",
+   23.517
+  ],
+  [
+   "He",
+   24.179
+  ],
+  [
+   "was",
+   24.408
+  ],
+  [
+   "asleep",
+   24.693
+  ],
+  [
+   "because",
+   25.15
+  ],
+  [
+   "he",
+   25.664
+  ],
+  [
+   "was",
+   25.893
+  ],
+  [
+   "not",
+   26.178
+  ],
+  [
+   "afraid.",
+   26.464
+  ],
+  [
+   "Rest",
+   27.302
+  ],
+  [
+   "tonight.",
+   27.929
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.528,
+  7.629,
+  14.473,
+  19.28,
+  21.161
+ ],
+ "fim": 29.864
+}

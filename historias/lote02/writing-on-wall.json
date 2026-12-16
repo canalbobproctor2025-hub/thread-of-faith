@@ -1,0 +1,432 @@
+{
+ "nome": "writing-on-wall",
+ "titulo": [
+  "A hand appeared",
+  "out of nowhere."
+ ],
+ "legenda": "The party ended the moment they saw it. ✍️ Daniel 5\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #daniel #belshazzar #biblemysteries",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 5:5",
+   "fala": "In the middle of a royal party, a hand appeared with no body.",
+   "els": [
+    {
+     "t": "mao",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 900.0,
+     "txt": "MENE"
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 5:1",
+   "fala": "King Belshazzar was feasting with a thousand of his lords.",
+   "els": [
+    {
+     "t": "rei",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "ri"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 230.0,
+     "e": 0.75,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 860.0,
+     "e": 0.75,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 5:3",
+   "fala": "He was drinking from the holy cups stolen from God's temple.",
+   "els": [
+    {
+     "t": "rei",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "ri"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 5:25",
+   "fala": "Then the fingers wrote on the wall. Mene, mene, tekel.",
+   "els": [
+    {
+     "t": "mao",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [],
+     "y": 720.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 5:27",
+   "fala": "Daniel read it. You have been weighed in the balances, and found wanting.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 330.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    },
+    {
+     "t": "rei",
+     "x": 780.0,
+     "e": 1.0,
+     "fl": [
+      "treme",
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Daniel 5:30",
+   "fala": "That same night, the king was dead. Your crown will not save you. Only God can.",
+   "els": [
+    {
+     "t": "coroa",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [],
+     "y": 950.0
+    },
+    {
+     "t": "nuvem",
+     "x": 820.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 520.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/writing-on-wall.mp3",
+ "palavras": [
+  [
+   "In",
+   0.058
+  ],
+  [
+   "the",
+   0.263
+  ],
+  [
+   "middle",
+   0.519
+  ],
+  [
+   "of",
+   0.928
+  ],
+  [
+   "a",
+   1.133
+  ],
+  [
+   "royal",
+   1.287
+  ],
+  [
+   "party,",
+   1.645
+  ],
+  [
+   "a",
+   2.438
+  ],
+  [
+   "hand",
+   2.638
+  ],
+  [
+   "appeared",
+   3.039
+  ],
+  [
+   "with",
+   3.706
+  ],
+  [
+   "no",
+   4.107
+  ],
+  [
+   "body.",
+   4.374
+  ],
+  [
+   "King",
+   5.283
+  ],
+  [
+   "Belshazzar",
+   5.546
+  ],
+  [
+   "was",
+   6.074
+  ],
+  [
+   "feasting",
+   6.294
+  ],
+  [
+   "with",
+   6.733
+  ],
+  [
+   "a",
+   6.997
+  ],
+  [
+   "thousand",
+   7.129
+  ],
+  [
+   "of",
+   7.568
+  ],
+  [
+   "his",
+   7.802
+  ],
+  [
+   "lords.",
+   8.173
+  ],
+  [
+   "He",
+   9.202
+  ],
+  [
+   "was",
+   9.383
+  ],
+  [
+   "drinking",
+   9.609
+  ],
+  [
+   "from",
+   10.062
+  ],
+  [
+   "the",
+   10.334
+  ],
+  [
+   "holy",
+   10.56
+  ],
+  [
+   "cups",
+   10.832
+  ],
+  [
+   "stolen",
+   11.104
+  ],
+  [
+   "from",
+   11.536
+  ],
+  [
+   "God's",
+   11.912
+  ],
+  [
+   "temple.",
+   12.352
+  ],
+  [
+   "Then",
+   13.356
+  ],
+  [
+   "the",
+   13.683
+  ],
+  [
+   "fingers",
+   13.956
+  ],
+  [
+   "wrote",
+   14.447
+  ],
+  [
+   "on",
+   14.828
+  ],
+  [
+   "the",
+   15.046
+  ],
+  [
+   "wall.",
+   15.319
+  ],
+  [
+   "Mene,",
+   16.026
+  ],
+  [
+   "mene,",
+   16.862
+  ],
+  [
+   "tekel.",
+   17.628
+  ],
+  [
+   "Daniel",
+   19.312
+  ],
+  [
+   "read",
+   19.737
+  ],
+  [
+   "it.",
+   20.056
+  ],
+  [
+   "You",
+   21.019
+  ],
+  [
+   "have",
+   21.312
+  ],
+  [
+   "been",
+   21.663
+  ],
+  [
+   "weighed",
+   22.014
+  ],
+  [
+   "in",
+   22.541
+  ],
+  [
+   "the",
+   22.775
+  ],
+  [
+   "balances,",
+   23.068
+  ],
+  [
+   "and",
+   23.828
+  ],
+  [
+   "found",
+   24.311
+  ],
+  [
+   "wanting.",
+   24.987
+  ],
+  [
+   "That",
+   26.391
+  ],
+  [
+   "same",
+   26.649
+  ],
+  [
+   "night,",
+   26.906
+  ],
+  [
+   "the",
+   27.273
+  ],
+  [
+   "king",
+   27.49
+  ],
+  [
+   "was",
+   27.751
+  ],
+  [
+   "dead.",
+   27.968
+  ],
+  [
+   "Your",
+   28.446
+  ],
+  [
+   "crown",
+   28.808
+  ],
+  [
+   "will",
+   29.23
+  ],
+  [
+   "not",
+   29.592
+  ],
+  [
+   "save",
+   29.893
+  ],
+  [
+   "you.",
+   30.255
+  ],
+  [
+   "Only",
+   30.791
+  ],
+  [
+   "God",
+   31.303
+  ],
+  [
+   "can.",
+   31.73
+  ]
+ ],
+ "inicios": [
+  0.0,
+  5.133,
+  9.052,
+  13.206,
+  19.162,
+  26.241
+ ],
+ "fim": 33.227
+}

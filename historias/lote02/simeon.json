@@ -1,0 +1,441 @@
+{
+ "nome": "simeon",
+ "titulo": [
+  "He refused to die",
+  "until he saw this."
+ ],
+ "legenda": "He waited his whole life for one baby. 🕊️ Luke 2:25\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #simeon #temple #christmas",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:26",
+   "fala": "God promised this old man he would not die until he saw one thing.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:25",
+   "fala": "His name was Simeon. He waited, year after year.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:27",
+   "fala": "One day, a young couple walked into the temple with a baby.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 360.0,
+     "e": 1.0,
+     "fl": [
+      "entra"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 620.0,
+     "e": 1.0,
+     "fl": [
+      "entra",
+      "segura"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:28",
+   "fala": "Everyone saw another poor family. Simeon saw the Saviour.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 300.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 740.0,
+     "e": 1.0,
+     "fl": [
+      "esq",
+      "segura",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:28",
+   "fala": "He took the child in his arms. Lord, now lettest thou thy servant depart in peace.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    },
+    {
+     "t": "berco",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 1330.0
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 2:30",
+   "fala": "For mine eyes have seen thy salvation. God keeps his promises. Keep waiting.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    },
+    {
+     "t": "pomba",
+     "x": 800.0,
+     "e": 0.8,
+     "fl": [],
+     "y": 650.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/simeon.mp3",
+ "palavras": [
+  [
+   "God",
+   0.068
+  ],
+  [
+   "promised",
+   0.421
+  ],
+  [
+   "this",
+   1.128
+  ],
+  [
+   "old",
+   1.551
+  ],
+  [
+   "man",
+   1.905
+  ],
+  [
+   "he",
+   2.258
+  ],
+  [
+   "would",
+   2.54
+  ],
+  [
+   "not",
+   3.035
+  ],
+  [
+   "die",
+   3.447
+  ],
+  [
+   "until",
+   3.831
+  ],
+  [
+   "he",
+   4.369
+  ],
+  [
+   "saw",
+   4.676
+  ],
+  [
+   "one",
+   5.06
+  ],
+  [
+   "thing.",
+   5.444
+  ],
+  [
+   "His",
+   6.494
+  ],
+  [
+   "name",
+   6.863
+  ],
+  [
+   "was",
+   7.306
+  ],
+  [
+   "Simeon.",
+   7.675
+  ],
+  [
+   "He",
+   8.584
+  ],
+  [
+   "waited,",
+   8.798
+  ],
+  [
+   "year",
+   9.489
+  ],
+  [
+   "after",
+   9.886
+  ],
+  [
+   "year.",
+   10.35
+  ],
+  [
+   "One",
+   11.248
+  ],
+  [
+   "day,",
+   11.433
+  ],
+  [
+   "a",
+   11.678
+  ],
+  [
+   "young",
+   11.791
+  ],
+  [
+   "couple",
+   12.056
+  ],
+  [
+   "walked",
+   12.358
+  ],
+  [
+   "into",
+   12.66
+  ],
+  [
+   "the",
+   12.887
+  ],
+  [
+   "temple",
+   13.076
+  ],
+  [
+   "with",
+   13.378
+  ],
+  [
+   "a",
+   13.64
+  ],
+  [
+   "baby.",
+   13.884
+  ],
+  [
+   "Everyone",
+   14.879
+  ],
+  [
+   "saw",
+   15.424
+  ],
+  [
+   "another",
+   15.696
+  ],
+  [
+   "poor",
+   16.187
+  ],
+  [
+   "family.",
+   16.514
+  ],
+  [
+   "Simeon",
+   17.445
+  ],
+  [
+   "saw",
+   17.999
+  ],
+  [
+   "the",
+   18.345
+  ],
+  [
+   "Saviour.",
+   18.692
+  ],
+  [
+   "He",
+   19.816
+  ],
+  [
+   "took",
+   20.002
+  ],
+  [
+   "the",
+   20.28
+  ],
+  [
+   "child",
+   20.513
+  ],
+  [
+   "in",
+   20.838
+  ],
+  [
+   "his",
+   21.024
+  ],
+  [
+   "arms.",
+   21.256
+  ],
+  [
+   "Lord,",
+   22.184
+  ],
+  [
+   "now",
+   23.16
+  ],
+  [
+   "lettest",
+   23.422
+  ],
+  [
+   "thou",
+   23.894
+  ],
+  [
+   "thy",
+   24.209
+  ],
+  [
+   "servant",
+   24.472
+  ],
+  [
+   "depart",
+   24.944
+  ],
+  [
+   "in",
+   25.363
+  ],
+  [
+   "peace.",
+   25.573
+  ],
+  [
+   "For",
+   26.425
+  ],
+  [
+   "mine",
+   26.661
+  ],
+  [
+   "eyes",
+   26.944
+  ],
+  [
+   "have",
+   27.227
+  ],
+  [
+   "seen",
+   27.511
+  ],
+  [
+   "thy",
+   27.794
+  ],
+  [
+   "salvation.",
+   28.03
+  ],
+  [
+   "God",
+   28.875
+  ],
+  [
+   "keeps",
+   29.207
+  ],
+  [
+   "his",
+   29.671
+  ],
+  [
+   "promises.",
+   30.002
+  ],
+  [
+   "Keep",
+   30.976
+  ],
+  [
+   "waiting.",
+   31.62
+  ]
+ ],
+ "inicios": [
+  0.0,
+  6.344,
+  11.098,
+  14.729,
+  19.666,
+  26.275
+ ],
+ "fim": 33.698
+}

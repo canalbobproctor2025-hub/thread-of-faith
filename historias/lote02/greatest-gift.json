@@ -1,0 +1,415 @@
+{
+ "nome": "greatest-gift",
+ "titulo": [
+  "The gift was",
+  "not under a tree."
+ ],
+ "legenda": "Merry Christmas from Thread of Faith. 🎄✝️ John 3:16\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #john316 #merrychristmas #jesusisthereason",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "John 3:16",
+   "fala": "The greatest gift in history was not under a tree.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 620.0
+    },
+    {
+     "t": "pinheiro",
+     "x": 250.0,
+     "e": 1.2,
+     "fl": []
+    },
+    {
+     "t": "pinheiro",
+     "x": 830.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "John 3:16",
+   "fala": "It was in a manger.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.8,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 3:16",
+   "fala": "For God so loved the world, that he gave his only begotten Son.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 3:16",
+   "fala": "The baby in the manger became the man on the cross.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 280.0,
+     "e": 0.85,
+     "fl": []
+    },
+    {
+     "t": "cruz",
+     "x": 730.0,
+     "e": 1.1,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 3:16",
+   "fala": "And the tomb is still empty. That whosoever believeth in him should not perish, but have everlasting life.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "aberto"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 850.0,
+     "e": 0.85,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 2:11",
+   "fala": "Whosoever means you. Merry Christmas. Send this to everyone you love.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    },
+    {
+     "t": "coracao",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 480.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/greatest-gift.mp3",
+ "palavras": [
+  [
+   "The",
+   0.078
+  ],
+  [
+   "greatest",
+   0.339
+  ],
+  [
+   "gift",
+   0.863
+  ],
+  [
+   "in",
+   1.177
+  ],
+  [
+   "history",
+   1.386
+  ],
+  [
+   "was",
+   1.858
+  ],
+  [
+   "not",
+   2.119
+  ],
+  [
+   "under",
+   2.381
+  ],
+  [
+   "a",
+   2.818
+  ],
+  [
+   "tree.",
+   3.068
+  ],
+  [
+   "It",
+   4.075
+  ],
+  [
+   "was",
+   4.305
+  ],
+  [
+   "in",
+   4.593
+  ],
+  [
+   "a",
+   4.823
+  ],
+  [
+   "manger.",
+   4.996
+  ],
+  [
+   "For",
+   5.956
+  ],
+  [
+   "God",
+   6.263
+  ],
+  [
+   "so",
+   6.57
+  ],
+  [
+   "loved",
+   6.816
+  ],
+  [
+   "the",
+   7.246
+  ],
+  [
+   "world,",
+   7.554
+  ],
+  [
+   "that",
+   8.162
+  ],
+  [
+   "he",
+   8.644
+  ],
+  [
+   "gave",
+   8.966
+  ],
+  [
+   "his",
+   9.449
+  ],
+  [
+   "only",
+   9.851
+  ],
+  [
+   "begotten",
+   10.334
+  ],
+  [
+   "Son.",
+   11.139
+  ],
+  [
+   "The",
+   12.043
+  ],
+  [
+   "baby",
+   12.291
+  ],
+  [
+   "in",
+   12.589
+  ],
+  [
+   "the",
+   12.788
+  ],
+  [
+   "manger",
+   13.037
+  ],
+  [
+   "became",
+   13.435
+  ],
+  [
+   "the",
+   13.832
+  ],
+  [
+   "man",
+   14.081
+  ],
+  [
+   "on",
+   14.388
+  ],
+  [
+   "the",
+   14.633
+  ],
+  [
+   "cross.",
+   14.941
+  ],
+  [
+   "And",
+   15.857
+  ],
+  [
+   "the",
+   16.139
+  ],
+  [
+   "tomb",
+   16.421
+  ],
+  [
+   "is",
+   16.759
+  ],
+  [
+   "still",
+   16.985
+  ],
+  [
+   "empty.",
+   17.379
+  ],
+  [
+   "That",
+   17.947
+  ],
+  [
+   "whosoever",
+   18.317
+  ],
+  [
+   "believeth",
+   18.997
+  ],
+  [
+   "in",
+   19.676
+  ],
+  [
+   "him",
+   19.924
+  ],
+  [
+   "should",
+   20.232
+  ],
+  [
+   "not",
+   20.727
+  ],
+  [
+   "perish,",
+   21.036
+  ],
+  [
+   "but",
+   21.708
+  ],
+  [
+   "have",
+   22.06
+  ],
+  [
+   "everlasting",
+   22.482
+  ],
+  [
+   "life.",
+   23.398
+  ],
+  [
+   "Whosoever",
+   24.321
+  ],
+  [
+   "means",
+   25.14
+  ],
+  [
+   "you.",
+   25.662
+  ],
+  [
+   "Merry",
+   26.388
+  ],
+  [
+   "Christmas.",
+   26.948
+  ],
+  [
+   "Send",
+   28.512
+  ],
+  [
+   "this",
+   28.942
+  ],
+  [
+   "to",
+   29.373
+  ],
+  [
+   "everyone",
+   29.661
+  ],
+  [
+   "you",
+   30.379
+  ],
+  [
+   "love.",
+   30.738
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.925,
+  5.806,
+  11.893,
+  15.707,
+  24.171
+ ],
+ "fim": 32.137
+}

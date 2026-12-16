@@ -1,0 +1,517 @@
+{
+ "nome": "herod-egypt",
+ "titulo": [
+  "The king wanted",
+  "the baby dead."
+ ],
+ "legenda": "The part of Christmas nobody talks about. Matthew 2 😨\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #herod #egypt #christmasstory",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:13",
+   "fala": "A king tried to kill Jesus when he was just a child.",
+   "els": [
+    {
+     "t": "herodes",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:3",
+   "fala": "Herod heard a new king was born, and he was terrified of losing his throne.",
+   "els": [
+    {
+     "t": "herodes",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "treme"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:8",
+   "fala": "He lied to the wise men. Tell me where he is, so I can worship him too.",
+   "els": [
+    {
+     "t": "herodes",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "ri"
+     ]
+    },
+    {
+     "t": "mago1",
+     "x": 780.0,
+     "e": 0.9,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 2:13",
+   "fala": "That night, an angel woke Joseph. Get up. Take the child, and run to Egypt.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 660.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "aponta",
+      "luz"
+     ],
+     "y": 1380.0
+    },
+    {
+     "t": "jose",
+     "x": 280.0,
+     "e": 1.0,
+     "fl": [
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 2:14",
+   "fala": "They left in the dark. Refugees, with a baby in their arms.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 290.0,
+     "e": 0.95,
+     "fl": [
+      "dir",
+      "anda"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 600.0,
+     "e": 0.62,
+     "fl": [
+      "anda",
+      "segura"
+     ],
+     "y": 1400.0
+    },
+    {
+     "t": "jumento",
+     "x": 620.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Matthew 2:15",
+   "fala": "Jesus knows what it is to run for your life. And no king can stop what God has started.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    },
+    {
+     "t": "jose",
+     "x": 700.0,
+     "e": 1.05,
+     "fl": []
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/herod-egypt.mp3",
+ "palavras": [
+  [
+   "A",
+   0.069
+  ],
+  [
+   "king",
+   0.197
+  ],
+  [
+   "tried",
+   0.455
+  ],
+  [
+   "to",
+   0.755
+  ],
+  [
+   "kill",
+   0.927
+  ],
+  [
+   "Jesus",
+   1.185
+  ],
+  [
+   "when",
+   1.485
+  ],
+  [
+   "he",
+   1.743
+  ],
+  [
+   "was",
+   1.973
+  ],
+  [
+   "just",
+   2.268
+  ],
+  [
+   "a",
+   2.623
+  ],
+  [
+   "child.",
+   2.8
+  ],
+  [
+   "Herod",
+   3.7
+  ],
+  [
+   "heard",
+   4.031
+  ],
+  [
+   "a",
+   4.362
+  ],
+  [
+   "new",
+   4.504
+  ],
+  [
+   "king",
+   4.74
+  ],
+  [
+   "was",
+   5.024
+  ],
+  [
+   "born,",
+   5.26
+  ],
+  [
+   "and",
+   5.709
+  ],
+  [
+   "he",
+   5.976
+  ],
+  [
+   "was",
+   6.19
+  ],
+  [
+   "terrified",
+   6.457
+  ],
+  [
+   "of",
+   7.046
+  ],
+  [
+   "losing",
+   7.26
+  ],
+  [
+   "his",
+   7.688
+  ],
+  [
+   "throne.",
+   7.955
+  ],
+  [
+   "He",
+   8.872
+  ],
+  [
+   "lied",
+   9.107
+  ],
+  [
+   "to",
+   9.46
+  ],
+  [
+   "the",
+   9.695
+  ],
+  [
+   "wise",
+   9.989
+  ],
+  [
+   "men.",
+   10.342
+  ],
+  [
+   "Tell",
+   11.507
+  ],
+  [
+   "me",
+   11.775
+  ],
+  [
+   "where",
+   11.953
+  ],
+  [
+   "he",
+   12.266
+  ],
+  [
+   "is,",
+   12.444
+  ],
+  [
+   "so",
+   12.738
+  ],
+  [
+   "I",
+   12.933
+  ],
+  [
+   "can",
+   13.08
+  ],
+  [
+   "worship",
+   13.325
+  ],
+  [
+   "him",
+   13.766
+  ],
+  [
+   "too.",
+   14.011
+  ],
+  [
+   "That",
+   14.724
+  ],
+  [
+   "night,",
+   14.997
+  ],
+  [
+   "an",
+   15.386
+  ],
+  [
+   "angel",
+   15.607
+  ],
+  [
+   "woke",
+   15.994
+  ],
+  [
+   "Joseph.",
+   16.326
+  ],
+  [
+   "Get",
+   17.267
+  ],
+  [
+   "up.",
+   17.586
+  ],
+  [
+   "Take",
+   18.346
+  ],
+  [
+   "the",
+   18.665
+  ],
+  [
+   "child,",
+   18.93
+  ],
+  [
+   "and",
+   19.391
+  ],
+  [
+   "run",
+   19.776
+  ],
+  [
+   "to",
+   20.161
+  ],
+  [
+   "Egypt.",
+   20.469
+  ],
+  [
+   "They",
+   21.516
+  ],
+  [
+   "left",
+   21.789
+  ],
+  [
+   "in",
+   22.063
+  ],
+  [
+   "the",
+   22.245
+  ],
+  [
+   "dark.",
+   22.473
+  ],
+  [
+   "Refugees,",
+   23.234
+  ],
+  [
+   "with",
+   24.128
+  ],
+  [
+   "a",
+   24.438
+  ],
+  [
+   "baby",
+   24.593
+  ],
+  [
+   "in",
+   24.903
+  ],
+  [
+   "their",
+   25.11
+  ],
+  [
+   "arms.",
+   25.472
+  ],
+  [
+   "Jesus",
+   26.27
+  ],
+  [
+   "knows",
+   26.539
+  ],
+  [
+   "what",
+   26.808
+  ],
+  [
+   "it",
+   27.038
+  ],
+  [
+   "is",
+   27.192
+  ],
+  [
+   "to",
+   27.346
+  ],
+  [
+   "run",
+   27.499
+  ],
+  [
+   "for",
+   27.691
+  ],
+  [
+   "your",
+   27.93
+  ],
+  [
+   "life.",
+   28.235
+  ],
+  [
+   "And",
+   28.836
+  ],
+  [
+   "no",
+   29.047
+  ],
+  [
+   "king",
+   29.216
+  ],
+  [
+   "can",
+   29.47
+  ],
+  [
+   "stop",
+   29.681
+  ],
+  [
+   "what",
+   29.935
+  ],
+  [
+   "God",
+   30.189
+  ],
+  [
+   "has",
+   30.4
+  ],
+  [
+   "started.",
+   30.659
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.55,
+  8.722,
+  14.574,
+  21.366,
+  26.12
+ ],
+ "fim": 32.419
+}

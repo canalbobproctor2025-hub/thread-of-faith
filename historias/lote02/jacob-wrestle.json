@@ -1,0 +1,487 @@
+{
+ "nome": "jacob-wrestle",
+ "titulo": [
+  "He fought God",
+  "all night."
+ ],
+ "legenda": "He walked away with a limp and a new name. Genesis 32 🌙\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jacob #israel #wrestling",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Genesis 32:24",
+   "fala": "One man wrestled with God until the sun came up.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 400.0,
+     "e": 1.15,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 680.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Genesis 32:7",
+   "fala": "Jacob was alone and afraid. In the morning he had to face the brother he betrayed.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Genesis 32:24",
+   "fala": "In the dark, a man grabbed him, and they fought all night.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 410.0,
+     "e": 1.15,
+     "fl": [
+      "dir",
+      "grita",
+      "treme"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 660.0,
+     "e": 1.15,
+     "fl": [
+      "esq",
+      "treme"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Genesis 32:25",
+   "fala": "With one touch, his hip was out of joint. But Jacob would not let go.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "raio",
+     "x": 760.0,
+     "e": 0.8,
+     "fl": [],
+     "y": 700.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 32:26",
+   "fala": "I will not let thee go, except thou bless me.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "reza"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 690.0,
+     "e": 1.15,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 32:28",
+   "fala": "He left with a limp, and a new name. Israel. Do not let go of God before the blessing.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "anda",
+      "dir",
+      "luz"
+     ]
+    },
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 560.0,
+     "txt": "ISRAEL"
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/jacob-wrestle.mp3",
+ "palavras": [
+  [
+   "One",
+   0.143
+  ],
+  [
+   "man",
+   0.366
+  ],
+  [
+   "wrestled",
+   0.588
+  ],
+  [
+   "with",
+   1.033
+  ],
+  [
+   "God",
+   1.3
+  ],
+  [
+   "until",
+   1.523
+  ],
+  [
+   "the",
+   1.834
+  ],
+  [
+   "sun",
+   2.057
+  ],
+  [
+   "came",
+   2.349
+  ],
+  [
+   "up.",
+   2.767
+  ],
+  [
+   "Jacob",
+   3.539
+  ],
+  [
+   "was",
+   3.965
+  ],
+  [
+   "alone",
+   4.27
+  ],
+  [
+   "and",
+   4.696
+  ],
+  [
+   "afraid.",
+   5.0
+  ],
+  [
+   "In",
+   6.151
+  ],
+  [
+   "the",
+   6.299
+  ],
+  [
+   "morning",
+   6.485
+  ],
+  [
+   "he",
+   6.818
+  ],
+  [
+   "had",
+   6.966
+  ],
+  [
+   "to",
+   7.152
+  ],
+  [
+   "face",
+   7.3
+  ],
+  [
+   "the",
+   7.522
+  ],
+  [
+   "brother",
+   7.753
+  ],
+  [
+   "he",
+   8.245
+  ],
+  [
+   "betrayed.",
+   8.464
+  ],
+  [
+   "In",
+   9.495
+  ],
+  [
+   "the",
+   9.713
+  ],
+  [
+   "dark,",
+   9.985
+  ],
+  [
+   "a",
+   10.482
+  ],
+  [
+   "man",
+   10.635
+  ],
+  [
+   "grabbed",
+   10.89
+  ],
+  [
+   "him,",
+   11.349
+  ],
+  [
+   "and",
+   11.747
+  ],
+  [
+   "they",
+   12.012
+  ],
+  [
+   "fought",
+   12.33
+  ],
+  [
+   "all",
+   12.754
+  ],
+  [
+   "night.",
+   13.019
+  ],
+  [
+   "With",
+   13.884
+  ],
+  [
+   "one",
+   14.159
+  ],
+  [
+   "touch,",
+   14.389
+  ],
+  [
+   "his",
+   14.778
+  ],
+  [
+   "hip",
+   14.996
+  ],
+  [
+   "was",
+   15.214
+  ],
+  [
+   "out",
+   15.431
+  ],
+  [
+   "of",
+   15.649
+  ],
+  [
+   "joint.",
+   15.823
+  ],
+  [
+   "But",
+   16.868
+  ],
+  [
+   "Jacob",
+   17.167
+  ],
+  [
+   "would",
+   17.585
+  ],
+  [
+   "not",
+   18.004
+  ],
+  [
+   "let",
+   18.303
+  ],
+  [
+   "go.",
+   18.601
+  ],
+  [
+   "I",
+   19.318
+  ],
+  [
+   "will",
+   19.447
+  ],
+  [
+   "not",
+   19.705
+  ],
+  [
+   "let",
+   19.92
+  ],
+  [
+   "thee",
+   20.135
+  ],
+  [
+   "go,",
+   20.392
+  ],
+  [
+   "except",
+   20.642
+  ],
+  [
+   "thou",
+   21.135
+  ],
+  [
+   "bless",
+   21.505
+  ],
+  [
+   "me.",
+   21.936
+  ],
+  [
+   "He",
+   22.662
+  ],
+  [
+   "left",
+   22.837
+  ],
+  [
+   "with",
+   23.1
+  ],
+  [
+   "a",
+   23.363
+  ],
+  [
+   "limp,",
+   23.494
+  ],
+  [
+   "and",
+   23.846
+  ],
+  [
+   "a",
+   24.108
+  ],
+  [
+   "new",
+   24.264
+  ],
+  [
+   "name.",
+   24.526
+  ],
+  [
+   "Israel.",
+   25.17
+  ],
+  [
+   "Do",
+   26.238
+  ],
+  [
+   "not",
+   26.454
+  ],
+  [
+   "let",
+   26.724
+  ],
+  [
+   "go",
+   26.994
+  ],
+  [
+   "of",
+   27.21
+  ],
+  [
+   "God",
+   27.426
+  ],
+  [
+   "before",
+   27.696
+  ],
+  [
+   "the",
+   28.127
+  ],
+  [
+   "blessing.",
+   28.444
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.389,
+  9.345,
+  13.734,
+  19.168,
+  22.512
+ ],
+ "fim": 30.217
+}

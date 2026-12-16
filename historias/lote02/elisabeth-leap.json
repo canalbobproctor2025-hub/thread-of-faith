@@ -1,0 +1,431 @@
+{
+ "nome": "elisabeth-leap",
+ "titulo": [
+  "The baby jumped",
+  "before he was born."
+ ],
+ "legenda": "The first person to celebrate Jesus was not even born yet. 💛 Luke 1\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #elisabeth #mary #johnthebaptist",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "aurora",
+   "ref": "Luke 1:41",
+   "fala": "The first person to celebrate Jesus was not born yet.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 350.0,
+     "e": 1.1,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 720.0,
+     "e": 1.05,
+     "fl": [
+      "segura"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Luke 1:39",
+   "fala": "Mary was pregnant, and she hurried to the hills to see Elisabeth.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "anda",
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 1:36",
+   "fala": "Elisabeth was old. Everyone called her barren. But she was six months pregnant.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 1:41",
+   "fala": "The moment Mary said hello, the baby leaped inside her.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 290.0,
+     "e": 1.0,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "velha",
+     "x": 740.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "segura"
+     ]
+    },
+    {
+     "t": "coracao",
+     "x": 740.0,
+     "e": 0.55,
+     "fl": [],
+     "y": 700.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 1:42",
+   "fala": "Elisabeth cried out, blessed art thou among women.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 720.0,
+     "e": 1.05,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 1:45",
+   "fala": "God was working in two women the world had overlooked. He has not overlooked you.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 370.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "velha",
+     "x": 710.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "coracao",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [],
+     "y": 600.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/elisabeth-leap.mp3",
+ "palavras": [
+  [
+   "The",
+   0.041
+  ],
+  [
+   "first",
+   0.313
+  ],
+  [
+   "person",
+   0.694
+  ],
+  [
+   "to",
+   1.13
+  ],
+  [
+   "celebrate",
+   1.348
+  ],
+  [
+   "Jesus",
+   1.947
+  ],
+  [
+   "was",
+   2.329
+  ],
+  [
+   "not",
+   2.601
+  ],
+  [
+   "born",
+   2.932
+  ],
+  [
+   "yet.",
+   3.437
+  ],
+  [
+   "Mary",
+   4.377
+  ],
+  [
+   "was",
+   4.649
+  ],
+  [
+   "pregnant,",
+   4.876
+  ],
+  [
+   "and",
+   5.399
+  ],
+  [
+   "she",
+   5.569
+  ],
+  [
+   "hurried",
+   5.739
+  ],
+  [
+   "to",
+   6.045
+  ],
+  [
+   "the",
+   6.181
+  ],
+  [
+   "hills",
+   6.351
+  ],
+  [
+   "to",
+   6.589
+  ],
+  [
+   "see",
+   6.725
+  ],
+  [
+   "Elisabeth.",
+   6.943
+  ],
+  [
+   "Elisabeth",
+   8.243
+  ],
+  [
+   "was",
+   8.806
+  ],
+  [
+   "old.",
+   9.062
+  ],
+  [
+   "Everyone",
+   9.578
+  ],
+  [
+   "called",
+   10.009
+  ],
+  [
+   "her",
+   10.355
+  ],
+  [
+   "barren.",
+   10.571
+  ],
+  [
+   "But",
+   11.169
+  ],
+  [
+   "she",
+   11.442
+  ],
+  [
+   "was",
+   11.716
+  ],
+  [
+   "six",
+   11.99
+  ],
+  [
+   "months",
+   12.264
+  ],
+  [
+   "pregnant.",
+   12.702
+  ],
+  [
+   "The",
+   13.729
+  ],
+  [
+   "moment",
+   13.996
+  ],
+  [
+   "Mary",
+   14.424
+  ],
+  [
+   "said",
+   14.745
+  ],
+  [
+   "hello,",
+   15.066
+  ],
+  [
+   "the",
+   15.668
+  ],
+  [
+   "baby",
+   15.958
+  ],
+  [
+   "leaped",
+   16.306
+  ],
+  [
+   "inside",
+   16.771
+  ],
+  [
+   "her.",
+   17.235
+  ],
+  [
+   "Elisabeth",
+   18.013
+  ],
+  [
+   "cried",
+   18.635
+  ],
+  [
+   "out,",
+   19.031
+  ],
+  [
+   "blessed",
+   19.546
+  ],
+  [
+   "art",
+   20.095
+  ],
+  [
+   "thou",
+   20.4
+  ],
+  [
+   "among",
+   20.766
+  ],
+  [
+   "women.",
+   21.193
+  ],
+  [
+   "God",
+   22.114
+  ],
+  [
+   "was",
+   22.326
+  ],
+  [
+   "working",
+   22.538
+  ],
+  [
+   "in",
+   22.921
+  ],
+  [
+   "two",
+   23.091
+  ],
+  [
+   "women",
+   23.303
+  ],
+  [
+   "the",
+   23.601
+  ],
+  [
+   "world",
+   23.813
+  ],
+  [
+   "had",
+   24.146
+  ],
+  [
+   "overlooked.",
+   24.329
+  ],
+  [
+   "He",
+   24.982
+  ],
+  [
+   "has",
+   25.262
+  ],
+  [
+   "not",
+   25.612
+  ],
+  [
+   "overlooked",
+   25.962
+  ],
+  [
+   "you.",
+   26.802
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.227,
+  8.093,
+  13.579,
+  17.863,
+  21.964
+ ],
+ "fim": 28.157
+}

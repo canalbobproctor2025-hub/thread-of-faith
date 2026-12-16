@@ -1,0 +1,446 @@
+{
+ "nome": "mary-treasure",
+ "titulo": [
+  "What Mary did",
+  "after the angels left."
+ ],
+ "legenda": "For every tired mother tonight. 💙 Luke 2:19\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #mary #motherofjesus #christmaseve",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:19",
+   "fala": "Nobody talks about what Mary did when everyone went home.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:18",
+   "fala": "The shepherds were shouting. The angels were singing.",
+   "els": [
+    {
+     "t": "pastor",
+     "x": 280.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 520.0,
+     "e": 1.1,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 800.0,
+     "e": 0.8,
+     "fl": [
+      "voa",
+      "luz"
+     ],
+     "y": 1100.0
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:19",
+   "fala": "But Mary kept all these things, and pondered them in her heart.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "coracao",
+     "x": 540.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 600.0
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "She was young, exhausted, and far from home. Holding God in her arms.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "segura"
+     ]
+    },
+    {
+     "t": "manjedoura",
+     "x": 690.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:19",
+   "fala": "No one asked if she was okay. But God had chosen her for this.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:19",
+   "fala": "If you are a mother doing holy work that nobody sees, he sees you. Tag her.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    },
+    {
+     "t": "coracao",
+     "x": 820.0,
+     "e": 0.5,
+     "fl": [],
+     "y": 650.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/mary-treasure.mp3",
+ "palavras": [
+  [
+   "Nobody",
+   0.105
+  ],
+  [
+   "talks",
+   0.41
+  ],
+  [
+   "about",
+   0.678
+  ],
+  [
+   "what",
+   0.945
+  ],
+  [
+   "Mary",
+   1.174
+  ],
+  [
+   "did",
+   1.403
+  ],
+  [
+   "when",
+   1.594
+  ],
+  [
+   "everyone",
+   1.824
+  ],
+  [
+   "went",
+   2.23
+  ],
+  [
+   "home.",
+   2.599
+  ],
+  [
+   "The",
+   3.449
+  ],
+  [
+   "shepherds",
+   3.688
+  ],
+  [
+   "were",
+   4.214
+  ],
+  [
+   "shouting.",
+   4.501
+  ],
+  [
+   "The",
+   5.144
+  ],
+  [
+   "angels",
+   5.46
+  ],
+  [
+   "were",
+   5.966
+  ],
+  [
+   "singing.",
+   6.345
+  ],
+  [
+   "But",
+   7.42
+  ],
+  [
+   "Mary",
+   7.632
+  ],
+  [
+   "kept",
+   7.887
+  ],
+  [
+   "all",
+   8.142
+  ],
+  [
+   "these",
+   8.354
+  ],
+  [
+   "things,",
+   8.651
+  ],
+  [
+   "and",
+   9.161
+  ],
+  [
+   "pondered",
+   9.396
+  ],
+  [
+   "them",
+   9.866
+  ],
+  [
+   "in",
+   10.149
+  ],
+  [
+   "her",
+   10.337
+  ],
+  [
+   "heart.",
+   10.572
+  ],
+  [
+   "She",
+   11.391
+  ],
+  [
+   "was",
+   11.6
+  ],
+  [
+   "young,",
+   11.81
+  ],
+  [
+   "exhausted,",
+   12.18
+  ],
+  [
+   "and",
+   12.9
+  ],
+  [
+   "far",
+   13.144
+  ],
+  [
+   "from",
+   13.389
+  ],
+  [
+   "home.",
+   13.683
+  ],
+  [
+   "Holding",
+   14.723
+  ],
+  [
+   "God",
+   15.255
+  ],
+  [
+   "in",
+   15.551
+  ],
+  [
+   "her",
+   15.788
+  ],
+  [
+   "arms.",
+   16.084
+  ],
+  [
+   "No",
+   16.929
+  ],
+  [
+   "one",
+   17.131
+  ],
+  [
+   "asked",
+   17.383
+  ],
+  [
+   "if",
+   17.737
+  ],
+  [
+   "she",
+   17.939
+  ],
+  [
+   "was",
+   18.192
+  ],
+  [
+   "okay.",
+   18.444
+  ],
+  [
+   "But",
+   19.495
+  ],
+  [
+   "God",
+   19.778
+  ],
+  [
+   "had",
+   20.061
+  ],
+  [
+   "chosen",
+   20.344
+  ],
+  [
+   "her",
+   20.796
+  ],
+  [
+   "for",
+   21.079
+  ],
+  [
+   "this.",
+   21.362
+  ],
+  [
+   "If",
+   22.18
+  ],
+  [
+   "you",
+   22.367
+  ],
+  [
+   "are",
+   22.6
+  ],
+  [
+   "a",
+   22.834
+  ],
+  [
+   "mother",
+   22.974
+  ],
+  [
+   "doing",
+   23.347
+  ],
+  [
+   "holy",
+   23.674
+  ],
+  [
+   "work",
+   23.954
+  ],
+  [
+   "that",
+   24.293
+  ],
+  [
+   "nobody",
+   24.688
+  ],
+  [
+   "sees,",
+   25.214
+  ],
+  [
+   "he",
+   26.116
+  ],
+  [
+   "sees",
+   26.386
+  ],
+  [
+   "you.",
+   26.791
+  ],
+  [
+   "Tag",
+   27.439
+  ],
+  [
+   "her.",
+   27.919
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.299,
+  7.27,
+  11.241,
+  16.779,
+  22.03
+ ],
+ "fim": 29.388
+}

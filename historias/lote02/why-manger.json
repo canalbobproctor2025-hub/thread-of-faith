@@ -1,0 +1,456 @@
+{
+ "nome": "why-manger",
+ "titulo": [
+  "Why was he born",
+  "in a barn?"
+ ],
+ "legenda": "It was not an accident. 🐑 Luke 2:12\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #manger #nativity #jesus",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "God could have chosen any palace. He chose a feeding trough.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:12",
+   "fala": "If he had been born in a palace, shepherds could never have entered.",
+   "els": [
+    {
+     "t": "porta",
+     "x": 560.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "pastor",
+     "x": 220.0,
+     "e": 0.85,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 890.0,
+     "e": 0.9,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:12",
+   "fala": "But anyone can walk into a stable.",
+   "els": [
+    {
+     "t": "pastor",
+     "x": 250.0,
+     "e": 0.95,
+     "fl": [
+      "reza",
+      "dir"
+     ]
+    },
+    {
+     "t": "manjedoura",
+     "x": 560.0,
+     "e": 1.3,
+     "fl": []
+    },
+    {
+     "t": "pastorzinho",
+     "x": 860.0,
+     "e": 1.0,
+     "fl": [
+      "reza",
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "John 1:29",
+   "fala": "And stables are where lambs are born. They would call him the Lamb of God.",
+   "els": [
+    {
+     "t": "ovelha",
+     "x": 280.0,
+     "e": 1.3,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "manjedoura",
+     "x": 660.0,
+     "e": 1.3,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "John 6:35",
+   "fala": "They laid him where animals eat. He would say, I am the bread of life.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 400.0,
+     "e": 1.2,
+     "fl": []
+    },
+    {
+     "t": "paes",
+     "x": 800.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:12",
+   "fala": "He came low, so nobody would be too low to reach him. Not even you.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/why-manger.mp3",
+ "palavras": [
+  [
+   "God",
+   0.064
+  ],
+  [
+   "could",
+   0.31
+  ],
+  [
+   "have",
+   0.653
+  ],
+  [
+   "chosen",
+   0.947
+  ],
+  [
+   "any",
+   1.34
+  ],
+  [
+   "palace.",
+   1.585
+  ],
+  [
+   "He",
+   2.27
+  ],
+  [
+   "chose",
+   2.488
+  ],
+  [
+   "a",
+   2.869
+  ],
+  [
+   "feeding",
+   3.032
+  ],
+  [
+   "trough.",
+   3.522
+  ],
+  [
+   "If",
+   4.453
+  ],
+  [
+   "he",
+   4.634
+  ],
+  [
+   "had",
+   4.814
+  ],
+  [
+   "been",
+   5.039
+  ],
+  [
+   "born",
+   5.309
+  ],
+  [
+   "in",
+   5.579
+  ],
+  [
+   "a",
+   5.759
+  ],
+  [
+   "palace,",
+   5.894
+  ],
+  [
+   "shepherds",
+   6.508
+  ],
+  [
+   "could",
+   7.029
+  ],
+  [
+   "never",
+   7.36
+  ],
+  [
+   "have",
+   7.691
+  ],
+  [
+   "entered.",
+   7.975
+  ],
+  [
+   "But",
+   8.868
+  ],
+  [
+   "anyone",
+   9.139
+  ],
+  [
+   "can",
+   9.573
+  ],
+  [
+   "walk",
+   9.844
+  ],
+  [
+   "into",
+   10.169
+  ],
+  [
+   "a",
+   10.494
+  ],
+  [
+   "stable.",
+   10.657
+  ],
+  [
+   "And",
+   11.585
+  ],
+  [
+   "stables",
+   11.851
+  ],
+  [
+   "are",
+   12.33
+  ],
+  [
+   "where",
+   12.595
+  ],
+  [
+   "lambs",
+   12.968
+  ],
+  [
+   "are",
+   13.34
+  ],
+  [
+   "born.",
+   13.605
+  ],
+  [
+   "They",
+   14.302
+  ],
+  [
+   "would",
+   14.671
+  ],
+  [
+   "call",
+   15.101
+  ],
+  [
+   "him",
+   15.469
+  ],
+  [
+   "the",
+   15.776
+  ],
+  [
+   "Lamb",
+   16.083
+  ],
+  [
+   "of",
+   16.451
+  ],
+  [
+   "God.",
+   16.697
+  ],
+  [
+   "They",
+   17.489
+  ],
+  [
+   "laid",
+   17.754
+  ],
+  [
+   "him",
+   18.018
+  ],
+  [
+   "where",
+   18.238
+  ],
+  [
+   "animals",
+   18.547
+  ],
+  [
+   "eat.",
+   18.943
+  ],
+  [
+   "He",
+   19.486
+  ],
+  [
+   "would",
+   19.699
+  ],
+  [
+   "say,",
+   20.072
+  ],
+  [
+   "I",
+   20.833
+  ],
+  [
+   "am",
+   21.038
+  ],
+  [
+   "the",
+   21.31
+  ],
+  [
+   "bread",
+   21.651
+  ],
+  [
+   "of",
+   22.127
+  ],
+  [
+   "life.",
+   22.4
+  ],
+  [
+   "He",
+   23.314
+  ],
+  [
+   "came",
+   23.532
+  ],
+  [
+   "low,",
+   23.859
+  ],
+  [
+   "so",
+   24.22
+  ],
+  [
+   "nobody",
+   24.379
+  ],
+  [
+   "would",
+   24.695
+  ],
+  [
+   "be",
+   24.972
+  ],
+  [
+   "too",
+   25.131
+  ],
+  [
+   "low",
+   25.328
+  ],
+  [
+   "to",
+   25.526
+  ],
+  [
+   "reach",
+   25.684
+  ],
+  [
+   "him.",
+   26.019
+  ],
+  [
+   "Not",
+   26.809
+  ],
+  [
+   "even",
+   27.175
+  ],
+  [
+   "you.",
+   27.613
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.303,
+  8.718,
+  11.435,
+  17.339,
+  23.164
+ ],
+ "fim": 28.984
+}

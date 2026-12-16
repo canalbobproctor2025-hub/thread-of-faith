@@ -1,0 +1,384 @@
+{
+ "nome": "four-fear-nots",
+ "titulo": [
+  "The same two words.",
+  "Four times."
+ ],
+ "legenda": "Every angel in the Christmas story said the same thing. 🕊️\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #fearnot #angels #christmas",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Luke 1-2",
+   "fala": "Before Jesus was born, angels kept saying the same two words.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "abre",
+      "luz",
+      "voa"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:13",
+   "fala": "To Zacharias, in the temple. Fear not.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 320.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 740.0,
+     "e": 0.95,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 1:30",
+   "fala": "To Mary, in Nazareth. Fear not.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 320.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 740.0,
+     "e": 0.95,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:20",
+   "fala": "To Joseph, in a dream. Fear not.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 320.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 740.0,
+     "e": 0.95,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:10",
+   "fala": "To the shepherds, in the dark. Fear not.",
+   "els": [
+    {
+     "t": "pastor",
+     "x": 240.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "pastorzinho",
+     "x": 450.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 760.0,
+     "e": 0.95,
+     "fl": [
+      "esq",
+      "luz",
+      "voa"
+     ],
+     "y": 1250.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:10",
+   "fala": "So whatever scares you tonight, hear it again. Fear not. Save this for when you need it.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [],
+     "y": 640.0,
+     "txt": "FEAR NOT"
+    },
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/four-fear-nots.mp3",
+ "palavras": [
+  [
+   "Before",
+   0.035
+  ],
+  [
+   "Jesus",
+   0.41
+  ],
+  [
+   "was",
+   0.738
+  ],
+  [
+   "born,",
+   0.972
+  ],
+  [
+   "angels",
+   1.347
+  ],
+  [
+   "kept",
+   1.757
+  ],
+  [
+   "saying",
+   2.065
+  ],
+  [
+   "the",
+   2.474
+  ],
+  [
+   "same",
+   2.731
+  ],
+  [
+   "two",
+   3.038
+  ],
+  [
+   "words.",
+   3.294
+  ],
+  [
+   "To",
+   4.136
+  ],
+  [
+   "Zacharias,",
+   4.429
+  ],
+  [
+   "in",
+   5.425
+  ],
+  [
+   "the",
+   5.608
+  ],
+  [
+   "temple.",
+   5.837
+  ],
+  [
+   "Fear",
+   6.946
+  ],
+  [
+   "not.",
+   7.399
+  ],
+  [
+   "To",
+   8.29
+  ],
+  [
+   "Mary,",
+   8.501
+  ],
+  [
+   "in",
+   8.894
+  ],
+  [
+   "Nazareth.",
+   9.098
+  ],
+  [
+   "Fear",
+   9.869
+  ],
+  [
+   "not.",
+   10.403
+  ],
+  [
+   "To",
+   11.373
+  ],
+  [
+   "Joseph,",
+   11.627
+  ],
+  [
+   "in",
+   12.313
+  ],
+  [
+   "a",
+   12.515
+  ],
+  [
+   "dream.",
+   12.666
+  ],
+  [
+   "Fear",
+   13.312
+  ],
+  [
+   "not.",
+   13.759
+  ],
+  [
+   "To",
+   14.638
+  ],
+  [
+   "the",
+   14.822
+  ],
+  [
+   "shepherds,",
+   15.051
+  ],
+  [
+   "in",
+   15.718
+  ],
+  [
+   "the",
+   15.936
+  ],
+  [
+   "dark.",
+   16.208
+  ],
+  [
+   "Fear",
+   16.867
+  ],
+  [
+   "not.",
+   17.471
+  ],
+  [
+   "So",
+   18.504
+  ],
+  [
+   "whatever",
+   18.687
+  ],
+  [
+   "scares",
+   19.146
+  ],
+  [
+   "you",
+   19.512
+  ],
+  [
+   "tonight,",
+   19.741
+  ],
+  [
+   "hear",
+   20.524
+  ],
+  [
+   "it",
+   20.822
+  ],
+  [
+   "again.",
+   21.021
+  ],
+  [
+   "Fear",
+   21.697
+  ],
+  [
+   "not.",
+   22.074
+  ],
+  [
+   "Save",
+   22.893
+  ],
+  [
+   "this",
+   23.19
+  ],
+  [
+   "for",
+   23.486
+  ],
+  [
+   "when",
+   23.733
+  ],
+  [
+   "you",
+   24.03
+  ],
+  [
+   "need",
+   24.277
+  ],
+  [
+   "it.",
+   24.573
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.986,
+  8.14,
+  11.223,
+  14.488,
+  18.354
+ ],
+ "fim": 25.773
+}

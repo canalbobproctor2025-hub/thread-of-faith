@@ -1,0 +1,403 @@
+{
+ "nome": "anna-prophetess",
+ "titulo": [
+  "84 years old.",
+  "Still waiting."
+ ],
+ "legenda": "The woman Christmas forgets. 💜 Luke 2:36\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #anna #widow #womenofthebible",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:36",
+   "fala": "Almost nobody remembers this woman from the Christmas story.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 540.0,
+     "e": 1.3,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Luke 2:36",
+   "fala": "Anna was married only seven years. Then her husband died.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "coracao",
+     "x": 540.0,
+     "e": 0.7,
+     "fl": [],
+     "y": 620.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:37",
+   "fala": "She could have become bitter. Instead, she went to the temple and prayed, night and day.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:37",
+   "fala": "She was about eighty four years old. And still waiting.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 360.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "txt",
+     "x": 720.0,
+     "e": 0.8,
+     "fl": [
+      "gde"
+     ],
+     "y": 720.0,
+     "txt": "84"
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:38",
+   "fala": "Then Mary walked in, holding the answer.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 660.0,
+     "e": 1.1,
+     "fl": [
+      "segura",
+      "luz",
+      "entrad"
+     ]
+    },
+    {
+     "t": "velha",
+     "x": 270.0,
+     "e": 1.0,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 2:38",
+   "fala": "She told everyone about him. Your waiting is not wasted. Tag a praying grandmother.",
+   "els": [
+    {
+     "t": "velha",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/anna-prophetess.mp3",
+ "palavras": [
+  [
+   "Almost",
+   0.117
+  ],
+  [
+   "nobody",
+   0.438
+  ],
+  [
+   "remembers",
+   0.758
+  ],
+  [
+   "this",
+   1.199
+  ],
+  [
+   "woman",
+   1.44
+  ],
+  [
+   "from",
+   1.72
+  ],
+  [
+   "the",
+   1.961
+  ],
+  [
+   "Christmas",
+   2.161
+  ],
+  [
+   "story.",
+   2.636
+  ],
+  [
+   "Anna",
+   3.8
+  ],
+  [
+   "was",
+   4.135
+  ],
+  [
+   "married",
+   4.414
+  ],
+  [
+   "only",
+   4.916
+  ],
+  [
+   "seven",
+   5.25
+  ],
+  [
+   "years.",
+   5.641
+  ],
+  [
+   "Then",
+   6.598
+  ],
+  [
+   "her",
+   6.926
+  ],
+  [
+   "husband",
+   7.199
+  ],
+  [
+   "died.",
+   7.69
+  ],
+  [
+   "She",
+   8.502
+  ],
+  [
+   "could",
+   8.724
+  ],
+  [
+   "have",
+   9.036
+  ],
+  [
+   "become",
+   9.302
+  ],
+  [
+   "bitter.",
+   9.658
+  ],
+  [
+   "Instead,",
+   10.499
+  ],
+  [
+   "she",
+   11.172
+  ],
+  [
+   "went",
+   11.396
+  ],
+  [
+   "to",
+   11.665
+  ],
+  [
+   "the",
+   11.844
+  ],
+  [
+   "temple",
+   12.068
+  ],
+  [
+   "and",
+   12.426
+  ],
+  [
+   "prayed,",
+   12.65
+  ],
+  [
+   "night",
+   13.378
+  ],
+  [
+   "and",
+   13.83
+  ],
+  [
+   "day.",
+   14.152
+  ],
+  [
+   "She",
+   14.981
+  ],
+  [
+   "was",
+   15.204
+  ],
+  [
+   "about",
+   15.427
+  ],
+  [
+   "eighty",
+   15.739
+  ],
+  [
+   "four",
+   16.096
+  ],
+  [
+   "years",
+   16.363
+  ],
+  [
+   "old.",
+   16.676
+  ],
+  [
+   "And",
+   17.187
+  ],
+  [
+   "still",
+   17.562
+  ],
+  [
+   "waiting.",
+   18.087
+  ],
+  [
+   "Then",
+   19.265
+  ],
+  [
+   "Mary",
+   19.572
+  ],
+  [
+   "walked",
+   19.878
+  ],
+  [
+   "in,",
+   20.287
+  ],
+  [
+   "holding",
+   20.716
+  ],
+  [
+   "the",
+   21.203
+  ],
+  [
+   "answer.",
+   21.473
+  ],
+  [
+   "She",
+   22.4
+  ],
+  [
+   "told",
+   22.607
+  ],
+  [
+   "everyone",
+   22.855
+  ],
+  [
+   "about",
+   23.268
+  ],
+  [
+   "him.",
+   23.557
+  ],
+  [
+   "Your",
+   24.014
+  ],
+  [
+   "waiting",
+   24.339
+  ],
+  [
+   "is",
+   24.827
+  ],
+  [
+   "not",
+   25.044
+  ],
+  [
+   "wasted.",
+   25.315
+  ],
+  [
+   "Tag",
+   26.046
+  ],
+  [
+   "a",
+   26.402
+  ],
+  [
+   "praying",
+   26.615
+  ],
+  [
+   "grandmother.",
+   27.255
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.65,
+  8.352,
+  14.831,
+  19.115,
+  22.25
+ ],
+ "fim": 29.237
+}

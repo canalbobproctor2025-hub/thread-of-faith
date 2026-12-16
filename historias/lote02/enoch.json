@@ -1,0 +1,430 @@
+{
+ "nome": "enoch",
+ "titulo": [
+  "The man who",
+  "never died."
+ ],
+ "legenda": "Only a few words, and a huge mystery. Genesis 5:24 👀\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #enoch #biblefacts #genesis",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "ceu",
+   "ref": "Genesis 5:24",
+   "fala": "There is a man in the Bible who never died.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 5:5",
+   "fala": "In Genesis, every story ends the same way. And he died. And he died. And he died.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 250.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "velho",
+     "x": 830.0,
+     "e": 0.9,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 5:22",
+   "fala": "Then came Enoch. And Enoch walked with God.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "anda",
+      "dir",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 5:22",
+   "fala": "Not for a day. For three hundred years.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 320.0,
+     "e": 1.0,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "txt",
+     "x": 560.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 640.0,
+     "txt": "300 YEARS"
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Genesis 5:24",
+   "fala": "Then one day, he was not. For God took him.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "ceu",
+      "luz",
+      "sobe"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Hebrews 11:5",
+   "fala": "He walked with God so closely that one day, God just took him home. Start walking with him today.",
+   "els": [
+    {
+     "t": "escada",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "pomba",
+     "x": 800.0,
+     "e": 0.7,
+     "fl": [],
+     "y": 600.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/enoch.mp3",
+ "palavras": [
+  [
+   "There",
+   0.087
+  ],
+  [
+   "is",
+   0.424
+  ],
+  [
+   "a",
+   0.617
+  ],
+  [
+   "man",
+   0.761
+  ],
+  [
+   "in",
+   1.002
+  ],
+  [
+   "the",
+   1.195
+  ],
+  [
+   "Bible",
+   1.436
+  ],
+  [
+   "who",
+   1.773
+  ],
+  [
+   "never",
+   2.13
+  ],
+  [
+   "died.",
+   2.664
+  ],
+  [
+   "In",
+   3.64
+  ],
+  [
+   "Genesis,",
+   3.925
+  ],
+  [
+   "every",
+   4.755
+  ],
+  [
+   "story",
+   5.157
+  ],
+  [
+   "ends",
+   5.559
+  ],
+  [
+   "the",
+   5.903
+  ],
+  [
+   "same",
+   6.19
+  ],
+  [
+   "way.",
+   6.534
+  ],
+  [
+   "And",
+   6.995
+  ],
+  [
+   "he",
+   7.281
+  ],
+  [
+   "died.",
+   7.511
+  ],
+  [
+   "And",
+   7.971
+  ],
+  [
+   "he",
+   8.279
+  ],
+  [
+   "died.",
+   8.525
+  ],
+  [
+   "And",
+   9.027
+  ],
+  [
+   "he",
+   9.419
+  ],
+  [
+   "died.",
+   9.732
+  ],
+  [
+   "Then",
+   10.719
+  ],
+  [
+   "came",
+   11.046
+  ],
+  [
+   "Enoch.",
+   11.373
+  ],
+  [
+   "And",
+   12.054
+  ],
+  [
+   "Enoch",
+   12.339
+  ],
+  [
+   "walked",
+   12.737
+  ],
+  [
+   "with",
+   13.193
+  ],
+  [
+   "God.",
+   13.535
+  ],
+  [
+   "Not",
+   14.298
+  ],
+  [
+   "for",
+   14.567
+  ],
+  [
+   "a",
+   14.836
+  ],
+  [
+   "day.",
+   14.997
+  ],
+  [
+   "For",
+   15.529
+  ],
+  [
+   "three",
+   15.821
+  ],
+  [
+   "hundred",
+   16.23
+  ],
+  [
+   "years.",
+   16.756
+  ],
+  [
+   "Then",
+   17.642
+  ],
+  [
+   "one",
+   17.876
+  ],
+  [
+   "day,",
+   18.07
+  ],
+  [
+   "he",
+   18.327
+  ],
+  [
+   "was",
+   18.516
+  ],
+  [
+   "not.",
+   18.752
+  ],
+  [
+   "For",
+   19.244
+  ],
+  [
+   "God",
+   19.545
+  ],
+  [
+   "took",
+   19.846
+  ],
+  [
+   "him.",
+   20.207
+  ],
+  [
+   "He",
+   20.986
+  ],
+  [
+   "walked",
+   21.148
+  ],
+  [
+   "with",
+   21.472
+  ],
+  [
+   "God",
+   21.715
+  ],
+  [
+   "so",
+   21.918
+  ],
+  [
+   "closely",
+   22.08
+  ],
+  [
+   "that",
+   22.444
+  ],
+  [
+   "one",
+   22.687
+  ],
+  [
+   "day,",
+   22.913
+  ],
+  [
+   "God",
+   23.134
+  ],
+  [
+   "just",
+   23.344
+  ],
+  [
+   "took",
+   23.596
+  ],
+  [
+   "him",
+   23.848
+  ],
+  [
+   "home.",
+   24.059
+  ],
+  [
+   "Start",
+   24.597
+  ],
+  [
+   "walking",
+   24.943
+  ],
+  [
+   "with",
+   25.388
+  ],
+  [
+   "him",
+   25.684
+  ],
+  [
+   "today.",
+   25.931
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.49,
+  10.569,
+  14.148,
+  17.492,
+  20.836
+ ],
+ "fim": 27.6
+}

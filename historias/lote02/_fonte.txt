@@ -1,0 +1,449 @@
+# three-wise-men | They were not | three. | wisemen christmasstory nativity
+> Most nativity sets get this wrong. Did you know? 👀 (Matthew 2)
+belem | Matthew 2:1 | The Bible never says there were three wise men. | mago1 270 .85 dir; mago2 540 .9; mago3 810 .85 esq; estrela 540 .8 y=560
+deserto | Matthew 2:1 | It only says wise men came from the east. | camelo 300 1.2 anda; camelo 720 1.2 anda
+estabulo | Matthew 2:11 | We say three because of three gifts. Gold, frankincense, and myrrh. | presentes 540 1.7 luz
+belem | Matthew 2:11 | And they did not find him in the manger. They came into a house. | porta 540 1.15 aberta; mago1 190 .75 dir; mago2 890 .75 esq
+estabulo | Matthew 2:11 | They saw the young child with Mary his mother, and they fell down and worshipped him. | maria 600 1.05; menino 400 1 luz; mago1 850 .8 esq reza
+aurora | Matthew 2:10 | They crossed a desert just to kneel. How far would you go to find him? Follow for more. | jesus 540 1.1 abre luz
+
+# cain-abel | The first murder | in the Bible. | cainandabel genesis biblestory
+> It started with jealousy between two brothers. Genesis 4 📖
+tarde | Genesis 4:8 | The first murder in history was between two brothers. | homem2 350 1.05 dir; pastorzinho 740 1.35 esq
+dia | Genesis 4:2 | Cain worked the ground. Abel kept the sheep. | homem2 300 .95; pastorzinho 640 1.3; ovelha 860 1.1
+aurora | Genesis 4:4 | Both brought an offering to God. He accepted Abel's, but not Cain's. | altar 270 1.1; altar 800 1.1 frio; pastorzinho 440 1.1 reza; homem2 930 .75 esq
+tarde | Genesis 4:7 | God warned Cain. Sin is waiting at your door, but you must rule over it. | homem2 540 1.25; serpente 840 .9
+noite | Genesis 4:8 | Cain did not listen. In the field, he rose up against his brother. | homem2 540 1.2 sombra cresce luz
+noite | Genesis 4:9 | Then God asked, where is Abel, thy brother? Jealousy starts small. Rule over it today, before it rules you. | homem2 540 1.05 reza; nuvem 540 1.3 y=520 luz
+
+# gabriel-mary | She was just | a girl. | mary gabriel christmasstory
+> An ordinary girl. An impossible message. One brave yes. 💙 Luke 1
+aurora | Luke 1:26 | She was just a girl from a small town nobody cared about. | maria 540 1.2
+estabulo | Luke 1:28 | Then an angel stood in front of her. | maria 300 1 dir; anjo 730 1 y=1380 esq voa luz
+estabulo | Luke 1:30 | Fear not, Mary, for thou hast found favour with God. | anjo 540 1.25 abre luz y=1460
+ceu | Luke 1:31 | You will have a son, and you will call his name Jesus. | berco 540 1.8 luz
+noite | Luke 1:34 | She asked, how can this be? The angel said, with God nothing shall be impossible. | maria 540 1.25 segura; estrela 800 .5 y=560
+aurora | Luke 1:38 | She did not understand everything. She said yes anyway. Send this to someone waiting on the impossible. | maria 540 1.2 reza luz
+
+# seraphim | Real angels do | not look like this. | seraphim angels biblicallyaccurate
+> Isaiah saw them, and he thought he was going to die. 🔥 Isaiah 6
+ceu | Isaiah 6:2 | Forget the cute angels with two little wings. | anjo 540 1.2 voa
+fornalha | Isaiah 6:2 | Isaiah saw the seraphim. Each one had six wings. | serafim 540 1.05 y=800
+fornalha | Isaiah 6:2 | With two they covered their faces. With two they covered their feet. And with two they flew. | serafim 540 1.25 y=820 cresce
+ceu | Isaiah 6:3 | They cried, holy, holy, holy, is the Lord of hosts. | serafim 280 .5 y=700; serafim 800 .5 y=700; txt 540 1 y=1080 t=HOLY
+palacio | Isaiah 6:4 | Their voices shook the doors, and the house was filled with smoke. | colunas 540 1.1 treme; nuvem 300 1.2 y=1150; nuvem 800 1.3 y=1050
+aurora | Isaiah 6:5 | If angels cover their faces before God, imagine how holy he is. Follow for what they never taught you. | homem 540 1.15 reza luz
+
+# no-room | Nobody opened | the door. | noroomattheinn christmas mary
+> There was no room for them in the inn. Is there room in your heart? 🤍 Luke 2
+belem | Luke 2:7 | The night Jesus was born, there was no room for him. | porta 540 1.25; estrela 860 .4 y=420
+deserto | Luke 2:4 | Mary and Joseph had travelled for days, about ninety miles to Bethlehem. | jose 290 .95 dir anda; maria 600 .62 y=1400 anda; jumento 620 1.2 anda
+belem | Luke 2:6 | And her time had come. The baby was on his way. | maria 420 1.1 segura; jose 730 1.05 esq
+belem | Luke 2:7 | But every place was full. | porta 250 .8; porta 830 .8; jose 540 1 grita
+estabulo | Luke 2:7 | So the King of heaven was laid in a manger, where animals eat. | manjedoura 540 1.5; ovelha 190 1; jumento 900 .9 esq
+aurora | Revelation 3:20 | He still stands at the door and knocks. This Christmas, make room for him. | jesus 400 1.1 dir aponta luz; porta 850 .85
+
+# writing-on-wall | A hand appeared | out of nowhere. | daniel belshazzar biblemysteries
+> The party ended the moment they saw it. ✍️ Daniel 5
+palacio | Daniel 5:5 | In the middle of a royal party, a hand appeared with no body. | mao 540 1 y=900 t=MENE
+palacio | Daniel 5:1 | King Belshazzar was feasting with a thousand of his lords. | rei 540 1.15 ri; homem 230 .75; homem2 860 .75
+palacio | Daniel 5:3 | He was drinking from the holy cups stolen from God's temple. | rei 540 1.25 ri
+palacio | Daniel 5:25 | Then the fingers wrote on the wall. Mene, mene, tekel. | mao 540 1.05 y=720
+palacio | Daniel 5:27 | Daniel read it. You have been weighed in the balances, and found wanting. | jovem 330 1.1 dir aponta; rei 780 1 treme esq
+noite | Daniel 5:30 | That same night, the king was dead. Your crown will not save you. Only God can. | coroa 540 1.2 y=950; nuvem 820 1 y=520
+
+# joseph-dream | He almost | left her. | josephandmary christmasstory trustgod
+> Joseph had every reason to walk away. Matthew 1 💛
+noite | Matthew 1:19 | Joseph almost left Mary. | jose 320 1.1 esq; maria 780 .95
+noite | Matthew 1:18 | She was pregnant, and he knew the child was not his. | jose 540 1.25
+noite | Matthew 1:19 | He was a good man, so he planned to leave quietly, without shaming her. | jose 540 1.1 anda dir
+noite | Matthew 1:20 | But that night, an angel came to him in a dream. | jose 820 .95 deita dorme y=1450; anjo 540 1 y=1200 abre luz voa
+ceu | Matthew 1:21 | Fear not. Her son will save his people from their sins. | anjo 540 1.2 ceu luz
+aurora | Matthew 1:24 | Joseph woke up and obeyed. No questions. Sometimes faith is staying when it would be easier to leave. | jose 400 1.1 luz; maria 700 1.05
+
+# jonah | He ran from God. | Big mistake. | jonah biblestory godscall
+> You can run, but you cannot outrun grace. 🐋 Jonah 1-2
+mar | Jonah 1:3 | God told Jonah to go east. He got on a ship going west. | homem 400 .6 y=1350; barco 540 1.3 y=1370
+tempestade | Jonah 1:4 | So God sent a storm so strong that the ship began to break. | barco 540 1.3 y=1370 treme; raio 800 1 y=500; chuva 0 1
+tempestade | Jonah 1:12 | Jonah told the sailors, throw me into the sea. | barco 260 .95 y=1370; homem 740 .85 ceu y=1560; chuva 0 1
+tempestade | Jonah 1:17 | And the Lord had prepared a great fish to swallow him. | peixao 540 1.25 y=1130 entra
+caverna | Jonah 2:1 | Three days and three nights in the dark. And there, finally, he prayed. | homem 540 1.15 reza luz
+mar | Jonah 2:10 | God gave him a second chance. Maybe your storm is not punishment. Maybe it is God turning you around. | homem 540 1 ceu luz y=1440
+
+# four-fear-nots | The same two words. | Four times. | fearnot angels christmas
+> Every angel in the Christmas story said the same thing. 🕊️
+noite | Luke 1-2 | Before Jesus was born, angels kept saying the same two words. | anjo 540 1.2 abre luz voa
+palacio | Luke 1:13 | To Zacharias, in the temple. Fear not. | velho 320 1; anjo 740 .95 esq luz
+estabulo | Luke 1:30 | To Mary, in Nazareth. Fear not. | maria 320 1; anjo 740 .95 esq luz
+noite | Matthew 1:20 | To Joseph, in a dream. Fear not. | jose 320 1; anjo 740 .95 esq luz
+noite | Luke 2:10 | To the shepherds, in the dark. Fear not. | pastor 240 .9; pastorzinho 450 1; anjo 760 .95 y=1250 esq luz voa
+aurora | Luke 2:10 | So whatever scares you tonight, hear it again. Fear not. Save this for when you need it. | txt 540 1.25 y=640 t=FEAR_NOT; jesus 540 1 abre luz
+
+# noah | He built a boat | with no sea. | noahsark noah obedience
+> He built it before a single drop fell. 🌈 Genesis 6-9
+dia | Genesis 6:14 | God told one man to build a giant boat, far from any sea. | velho 300 1 dir; arca 680 .75 y=1480
+dia | Genesis 6:5 | The world had become violent and evil, but Noah walked with God. | velho 540 1.2 reza luz
+dia | Genesis 7:9 | The animals came to him, two by two. | leao 230 1 anda; leao 480 .9 anda; ovelha 730 1 anda; ovelha 920 .9 anda
+tempestade | Genesis 7:16 | Then the Lord himself shut the door. And the rain came. | arca 540 1 y=1400; chuva 0 1; raio 820 .9 y=480
+mar | Genesis 8:11 | Months later, a dove returned with an olive leaf. | arca 400 .8 y=1400; pomba 760 1.1 ramo voa y=700
+aurora | Genesis 9:13 | God put a rainbow in the sky as a promise. Keep building what God told you, even when they laugh. | arcoiris 540 1.05 y=900 fixo; velho 540 1 ceu
+
+# zacharias | An angel took | his voice. | zacharias elizabeth christmasstory
+> He doubted the answer to his own prayer. Luke 1 🤫
+palacio | Luke 1:20 | This man went silent for nine months. | velho 540 1.25
+palacio | Luke 1:7 | Zacharias and Elisabeth had prayed for a child for years. Now they were old. | velho 370 1.05; velha 710 1.05
+palacio | Luke 1:13 | Then Gabriel appeared. Thy prayer is heard. You will have a son. | anjo 620 1.1 abre luz voa; velho 250 .85 dir
+palacio | Luke 1:18 | But he answered, how can I be sure? I am an old man. | velho 540 1.25 abre
+palacio | Luke 1:20 | So the angel said, you will not speak until it happens. | anjo 350 1.1 dir aponta luz; velho 800 .95 esq
+aurora | Luke 1:64 | When his son John was born, his mouth opened, and his first words were praise. Your prayer was heard. | velho 360 1.05 ceu; velha 690 1 segura; berco 870 1 luz
+
+# balaam-donkey | The day a donkey | spoke. | balaam donkey funnybible
+> Yes, this is really in the Bible. 😂 Numbers 22
+deserto | Numbers 22:28 | Once, a donkey argued with a man. And the donkey won. | jumento 620 1.5; homem2 220 .9 dir grita
+deserto | Numbers 22:22 | Balaam was riding out, but God was not pleased with his road. | homem2 520 .7 y=1390 anda dir; jumento 540 1.4 anda
+deserto | Numbers 22:23 | The donkey saw an angel with a sword blocking the road. Balaam saw nothing. | jumento 300 1.2; anjo 790 1.05 esq luz; espada 620 .55 y=1060
+deserto | Numbers 22:27 | Three times she stopped. Three times he hit her. | homem2 300 1 dir grita aponta; jumento 690 1.3 treme
+deserto | Numbers 22:28 | Then God opened her mouth. What have I done to you, that you hit me three times? | jumento 540 1.8; txt 540 .75 y=560 t=WHAT_DID_I_DO?
+aurora | Numbers 22:31 | What you call a delay may be God blocking a danger you cannot see. Tag a friend who needs this. | homem2 330 1 reza; anjo 730 1.05 luz
+
+# micah-prophecy | Written 700 years | before Christmas. | prophecy bethlehem jesus
+> The address was given centuries before he came. 📜 Micah 5:2
+belem | Micah 5:2 | Seven hundred years before Jesus was born, someone wrote down the town. | pergaminho 540 1.4 y=910 luz
+noite | Micah 5:2 | His name was Micah, and he named a tiny village. Bethlehem. | velho 540 1.15; pergaminho 800 .6 y=620
+belem | Micah 5:2 | Too small to matter, he said. But out of thee shall he come forth, that is to be ruler in Israel. | estrela 540 .7 y=560
+palacio | Luke 2:1 | Centuries later, a Roman emperor ordered everyone to be counted. | rei 540 1.2 aponta dir
+deserto | Luke 2:4 | So a carpenter and his wife had to travel. To Bethlehem. | jose 290 .95 dir anda; maria 600 .62 y=1400 anda; jumento 620 1.2 anda
+estabulo | Luke 2:6 | The emperor thought he was in control. God was keeping a promise. He keeps yours too. | manjedoura 540 1.5; maria 250 .85 dir reza; jose 840 .9 esq
+
+# daniel-lions | One night | with lions. | daniel lionsden prayer
+> He knew the price of praying, and he prayed anyway. 🦁 Daniel 6
+caverna | Daniel 6:16 | They threw him to the lions because he would not stop praying. | leao 260 1.2 bravo dir; jovem 560 1; leao 860 1.2 bravo esq
+palacio | Daniel 6:7 | A new law said, pray to anyone but the king, and you die. | rei 540 1.2 aponta; pergaminho 830 .7 y=700
+aurora | Daniel 6:10 | Daniel went home, opened his window, and prayed. As he always did. | jovem 540 1.2 reza luz
+caverna | Daniel 6:16 | So they sealed him in the den, with hungry lions, in the dark. | leao 230 1.3 bravo; leao 820 1.4 bravo esq; jovem 540 .8 reza
+caverna | Daniel 6:22 | But God sent his angel, and shut the lions' mouths. | anjo 540 1.15 y=1380 abre luz; leao 210 1.1 manso; leao 880 1.1 manso esq
+aurora | Daniel 6:23 | In the morning there was no wound on him. God may not keep you from the den. He will be in it with you. | jovem 540 1.15 ceu luz; leao 850 1 manso esq
+
+# elisabeth-leap | The baby jumped | before he was born. | elisabeth mary johnthebaptist
+> The first person to celebrate Jesus was not even born yet. 💛 Luke 1
+aurora | Luke 1:41 | The first person to celebrate Jesus was not born yet. | velha 350 1.1 segura; maria 720 1.05 segura
+deserto | Luke 1:39 | Mary was pregnant, and she hurried to the hills to see Elisabeth. | maria 540 1.15 anda dir
+aurora | Luke 1:36 | Elisabeth was old. Everyone called her barren. But she was six months pregnant. | velha 540 1.25 segura luz
+aurora | Luke 1:41 | The moment Mary said hello, the baby leaped inside her. | maria 290 1 dir; velha 740 1.1 esq segura; coracao 740 .55 y=700
+aurora | Luke 1:42 | Elisabeth cried out, blessed art thou among women. | velha 400 1.1 ceu; maria 720 1.05 reza luz
+ceu | Luke 1:45 | God was working in two women the world had overlooked. He has not overlooked you. | maria 370 1 ; velha 710 1; coracao 540 1.1 y=600
+
+# furnace-fourth | Three went in. | Four were seen. | shadrach furnace faith
+> Who was the fourth man in the fire? 🔥 Daniel 3
+fornalha | Daniel 3:25 | Three men were thrown into the fire. But the king counted four. | fogo 540 2.9 y=1500; jovem 190 .8; homem 420 .85; homem2 640 .8; anjo 870 .85 luz
+palacio | Daniel 3:6 | Bow to my golden statue, he had said, or burn. | rei 540 1.2 aponta dir bravo
+palacio | Daniel 3:17 | They answered, our God is able to deliver us. But if not, we still will not bow. | jovem 250 1; homem 540 1.05; homem2 830 1
+fornalha | Daniel 3:19 | So he made the furnace seven times hotter. | fogo 200 3 y=1920; fogo 880 3 y=1920; fogo 540 4 y=1920
+fornalha | Daniel 3:25 | Then he jumped up. I see four men, walking in the fire, and they have no hurt. | fogo 780 2.4; rei 260 1.05 dir aponta; anjo 790 .85 luz
+aurora | Daniel 3:27 | They came out without even the smell of smoke. You are never alone in the fire. | jovem 250 1 ceu; homem 540 1.05 ceu luz; homem2 830 1 ceu
+
+# gifts-meaning | The gifts were | a secret message. | gold frankincense myrrh
+> Each gift told his whole life story. 🎁 Matthew 2:11
+estabulo | Matthew 2:11 | The three gifts told the whole life of Jesus before he could speak. | presentes 540 1.9 luz
+palacio | Matthew 2:11 | Gold. A gift for a king. | mago1 400 1.05 segura dir; coroa 760 1 y=800
+palacio | Matthew 2:11 | Frankincense. Burned by priests in the temple of God. | mago2 400 1.05 segura dir; altar 780 1.2
+noite | John 19:39 | And myrrh. A perfume used to bury the dead. | mago3 400 1.05 segura dir; tumulo 800 .6
+tarde | John 19:39 | Imagine Mary, holding a baby, and a gift for a burial. | maria 540 1.25 segura; cruz 850 .7
+estabulo | Matthew 2:11 | King. Priest. Saviour. He was born to die, so that you could live. Share this before Christmas. | manjedoura 540 1.6; estrela 540 .5 y=560
+
+# enoch | The man who | never died. | enoch biblefacts genesis
+> Only a few words, and a huge mystery. Genesis 5:24 👀
+ceu | Genesis 5:24 | There is a man in the Bible who never died. | velho 540 1.2 luz
+dia | Genesis 5:5 | In Genesis, every story ends the same way. And he died. And he died. And he died. | homem 250 .9; homem2 540 .9; velho 830 .9
+dia | Genesis 5:22 | Then came Enoch. And Enoch walked with God. | velho 540 1.1 anda dir luz
+aurora | Genesis 5:22 | Not for a day. For three hundred years. | velho 320 1 dir; txt 560 .9 y=640 t=300_YEARS
+ceu | Genesis 5:24 | Then one day, he was not. For God took him. | velho 540 1.05 ceu luz sobe
+noite | Hebrews 11:5 | He walked with God so closely that one day, God just took him home. Start walking with him today. | escada 540 1 luz; pomba 800 .7 y=600
+
+# shepherds | God told | the nobodies first. | shepherds christmas goodnews
+> Not kings. Not priests. Shepherds. 🐑 Luke 2
+noite | Luke 2:8 | When Jesus was born, God did not tell the king first. | pastor 340 1.05; pastorzinho 620 1.1; ovelha 860 1.1
+noite | Luke 2:8 | He told shepherds, working the night shift in a dark field. | ovelha 200 1; ovelha 420 1.1; pastor 700 1.05; cajado 830 .9
+noite | Luke 2:9 | Suddenly the sky exploded with light, and they were terrified. | anjo 540 1.15 y=1120 abre luz voa; pastor 220 .75 grita; pastorzinho 860 .9 grita
+ceu | Luke 2:10 | Fear not, for behold, I bring you good tidings of great joy. | anjo 540 1.2 ceu luz
+noite | Luke 2:13 | Then a whole army of angels filled the night. | anjo 190 .45 y=720 voa; anjo 890 .45 y=720 voa; anjo 540 .5 y=960 voa; pastor 400 .75 ceu; pastorzinho 680 .8 ceu
+estabulo | Luke 2:16 | They ran, and they found him. God still speaks to people who feel unseen. He sees you. | manjedoura 540 1.5; pastor 220 .9 reza dir; pastorzinho 850 1 reza esq
+
+# red-sea | Trapped. | No way out. | redsea moses miracle
+> The sea in front. The army behind. 🌊 Exodus 14
+mar | Exodus 14:9 | The sea was in front. The army was behind. There was no way out. | moises 540 1.15 y=1480
+deserto | Exodus 14:9 | Pharaoh was coming with six hundred chariots. | farao 540 1.2 aponta dir; soldado 220 .8; soldado 860 .8
+deserto | Exodus 14:10 | The people screamed. Did you bring us here to die? | mulher 260 .95 grita; homem 540 1 grita; homem2 820 .95 grita
+mar | Exodus 14:13 | Moses said, fear ye not. Stand still, and see the salvation of the Lord. | moises 540 1.2 abre luz y=1480
+partido | Exodus 14:21 | He stretched out his hand, and the sea split open. | moises 540 1.1 ceu luz
+partido | Exodus 14:22 | They walked through on dry ground. When there is no way, God makes one. Send this to someone who feels trapped. | homem 400 .6 anda; mulher 540 .6 anda; pastorzinho 680 .65 anda
+
+# herod-egypt | The king wanted | the baby dead. | herod egypt christmasstory
+> The part of Christmas nobody talks about. Matthew 2 😨
+palacio | Matthew 2:13 | A king tried to kill Jesus when he was just a child. | herodes 540 1.05
+palacio | Matthew 2:3 | Herod heard a new king was born, and he was terrified of losing his throne. | herodes 540 1.25 treme
+palacio | Matthew 2:8 | He lied to the wise men. Tell me where he is, so I can worship him too. | herodes 330 1.05 dir ri; mago1 780 .9 esq
+noite | Matthew 2:13 | That night, an angel woke Joseph. Get up. Take the child, and run to Egypt. | anjo 660 1.1 y=1380 esq aponta luz; jose 280 1 dir
+noite | Matthew 2:14 | They left in the dark. Refugees, with a baby in their arms. | jose 290 .95 dir anda; maria 600 .62 y=1400 anda segura; jumento 620 1.2 anda
+aurora | Matthew 2:15 | Jesus knows what it is to run for your life. And no king can stop what God has started. | maria 400 1.05 segura luz; jose 700 1.05
+
+# lazarus | Dead for | four days. | lazarus miracle jesus
+> Jesus was late on purpose. John 11 🪦
+tarde | John 11:17 | He had been dead for four days when Jesus arrived. | tumulo 620 1; jesus 210 .95 dir
+tarde | John 11:21 | His sister cried, Lord, if you had been here, my brother would not have died. | mulher 360 1.05 reza; jesus 720 1.1 esq
+tarde | John 11:35 | And Jesus wept. | jesus 540 1.35 reza luz
+tarde | John 11:39 | Then he said, take away the stone. | jesus 230 1 dir aponta; tumulo 680 1 abre
+tarde | John 11:43 | He cried with a loud voice. Lazarus, come forth. | tumulo 540 1.2 aberto; lazaro 400 1 luz surge
+aurora | John 11:44 | And the dead man walked out. He is never late. What you have buried, he can still call by name. | jesus 350 1.1 luz; lazaro 720 1 ceu
+
+# simeon | He refused to die | until he saw this. | simeon temple christmas
+> He waited his whole life for one baby. 🕊️ Luke 2:25
+palacio | Luke 2:26 | God promised this old man he would not die until he saw one thing. | velho 540 1.25 luz
+palacio | Luke 2:25 | His name was Simeon. He waited, year after year. | velho 540 1.1 reza
+palacio | Luke 2:27 | One day, a young couple walked into the temple with a baby. | jose 360 1 entra; maria 620 1 entra segura
+palacio | Luke 2:28 | Everyone saw another poor family. Simeon saw the Saviour. | velho 300 1.1 dir abre; maria 740 1 esq segura luz
+aurora | Luke 2:28 | He took the child in his arms. Lord, now lettest thou thy servant depart in peace. | velho 540 1.2 segura luz; berco 540 .9 y=1330
+ceu | Luke 2:30 | For mine eyes have seen thy salvation. God keeps his promises. Keep waiting. | velho 540 1.1 ceu luz; pomba 800 .8 y=650
+
+# samson | His last prayer | killed thousands. | samson delilah strength
+> He lost his strength, his eyes and his freedom. Not his God. 💪 Judges 16
+palacio | Judges 16:28 | The strongest man alive died with his enemies in one final prayer. | sansao 540 1.15; colunas 540 1.15
+dia | Judges 14:6 | Samson once killed a lion with his bare hands. | sansao 360 1 dir abre; leao 790 1.2 bravo esq
+noite | Judges 16:17 | But he gave his secret to the wrong woman. Delilah. | sansao 340 1; mulher2 760 1.1 esq ri
+noite | Judges 16:21 | They cut his hair, took his eyes, and chained him like an animal. | sansao 540 1.15 dorme
+palacio | Judges 16:28 | Then he prayed. Lord, remember me, and strengthen me, only this once. | sansao 540 1.1 reza luz; colunas 540 1.15
+palacio | Judges 16:30 | He pushed the pillars, and the whole house fell. You may have failed, but God still hears your prayer. | colunas 540 1.15 cai; sansao 540 1.05 abre
+
+# virgin-sign | What does Emmanuel | really mean? | emmanuel isaiah christmas
+> Three words that change everything. 🤍 Matthew 1:23
+noite | Isaiah 7:14 | One name explains the whole meaning of Christmas. | estrela 540 .9 y=880
+noite | Isaiah 7:14 | Centuries before, Isaiah wrote, a virgin shall conceive, and bear a son. | velho 340 1.05; pergaminho 750 1 y=820
+estabulo | Matthew 1:23 | And they shall call his name Emmanuel. | manjedoura 540 1.7
+ceu | Matthew 1:23 | It means, God with us. Not God above us. Not God against us. | txt 540 1.05 y=640 t=GOD_WITH_US; jesus 540 1.05 abre luz
+noite | Matthew 1:23 | With you in the hospital. With you in the empty house. With you at three in the morning. | pessoa 400 1.05; jesus 700 1.1 esq luz
+aurora | Matthew 28:20 | You were never meant to do this alone. Send this to someone who needs him close. | jesus 400 1.1 luz; pessoa 700 1.05 ceu
+
+# elisha-army | Open his eyes, | Lord. | elisha angels spiritualwarfare
+> You are not seeing the whole picture. 🔥 2 Kings 6
+aurora | 2 Kings 6:17 | There was an invisible army around him, and he did not know it. | jovem 540 1.1; carruagem 230 .5 y=1050 surge; carruagem 850 .5 y=1050 surge
+deserto | 2 Kings 6:15 | One morning, Elisha's servant woke up surrounded by enemy soldiers. | jovem 540 1 grita; soldado 170 .85 dir; soldado 900 .85 esq; soldado 730 .65 esq
+deserto | 2 Kings 6:15 | He panicked. Master, what shall we do? | jovem 360 1.05 dir grita; velho 720 1.05 esq
+aurora | 2 Kings 6:16 | Elisha was calm. They that be with us are more than they that be with them. | velho 540 1.25 luz
+aurora | 2 Kings 6:17 | Then he prayed, Lord, open his eyes. | velho 360 1.1 ceu luz; jovem 720 1 reza
+fornalha | 2 Kings 6:17 | And the mountain was full of horses and chariots of fire. You are more protected than you think. | carruagem 280 .75 y=900 voa; carruagem 780 .75 y=1150 voa; carruagem 330 .75 y=1450 voa
+
+# anna-prophetess | 84 years old. | Still waiting. | anna widow womenofthebible
+> The woman Christmas forgets. 💜 Luke 2:36
+palacio | Luke 2:36 | Almost nobody remembers this woman from the Christmas story. | velha 540 1.3 luz
+tarde | Luke 2:36 | Anna was married only seven years. Then her husband died. | velha 540 1.1; coracao 540 .7 y=620
+palacio | Luke 2:37 | She could have become bitter. Instead, she went to the temple and prayed, night and day. | velha 540 1.2 reza luz
+palacio | Luke 2:37 | She was about eighty four years old. And still waiting. | velha 360 1.1; txt 720 .8 y=720 t=84_gde
+palacio | Luke 2:38 | Then Mary walked in, holding the answer. | maria 660 1.1 segura luz entrad; velha 270 1 dir abre
+aurora | Luke 2:38 | She told everyone about him. Your waiting is not wasted. Tag a praying grandmother. | velha 540 1.2 ceu luz
+
+# burning-bush | The fire that | did not burn. | moses burningbush calling
+> God called a man who said no five times. 🔥 Exodus 3
+deserto | Exodus 3:2 | He saw a bush on fire that would not burn up. | sarca 620 1.3; moises 210 .85 dir
+deserto | Exodus 3:1 | Moses was eighty years old, hiding in the desert with sheep. | moises 400 1.1; ovelha 700 1.1; ovelha 900 1; cajado 540 .9
+deserto | Exodus 3:5 | Then a voice said, take off your shoes. You are standing on holy ground. | sarca 540 1.6
+deserto | Exodus 4:10 | God said, go to Pharaoh. But Moses said, I cannot speak well. Send someone else. | moises 540 1.25 abre
+deserto | Exodus 3:12 | God answered, certainly I will be with thee. | sarca 700 1.2; moises 290 1 dir reza luz
+aurora | Exodus 3:14 | You think it is too late, and you are not enough. God never asked if you were able. Only if you would go. | moises 540 1.2 ceu luz
+
+# why-manger | Why was he born | in a barn? | manger nativity jesus
+> It was not an accident. 🐑 Luke 2:12
+estabulo | Luke 2:7 | God could have chosen any palace. He chose a feeding trough. | manjedoura 540 1.7
+palacio | Luke 2:12 | If he had been born in a palace, shepherds could never have entered. | porta 560 1.1; pastor 220 .85 dir; soldado 890 .9 esq
+estabulo | Luke 2:12 | But anyone can walk into a stable. | pastor 250 .95 reza dir; manjedoura 560 1.3; pastorzinho 860 1 reza esq
+estabulo | John 1:29 | And stables are where lambs are born. They would call him the Lamb of God. | ovelha 280 1.3 dir; manjedoura 660 1.3
+estabulo | John 6:35 | They laid him where animals eat. He would say, I am the bread of life. | manjedoura 400 1.2; paes 800 1
+aurora | Luke 2:12 | He came low, so nobody would be too low to reach him. Not even you. | jesus 540 1.2 abre luz
+
+# jericho | They won by | walking. | jericho joshua faith
+> The strangest battle plan ever. 🎺 Joshua 6
+deserto | Joshua 6:20 | The walls of this city fell without a single weapon. | muralha 540 1.05 cai
+deserto | Joshua 6:1 | Jericho was locked up tight. Nobody in. Nobody out. | muralha 540 1.05; soldado 300 .7; soldado 780 .7
+deserto | Joshua 6:3 | God's plan? Walk around it once a day, for six days. And do not say one word. | muralha 540 1; homem 260 .65 anda; soldado 500 .65 anda; homem2 740 .65 anda
+deserto | Joshua 6:15 | On the seventh day, seven times. People must have laughed. | muralha 540 1; jovem 300 .9 ; txt 620 1 y=560 t=DAY_7
+deserto | Joshua 6:20 | Then they shouted. And the wall fell down flat. | muralha 540 1.05 cai; homem 220 .85 grita; homem2 860 .85 grita
+aurora | Hebrews 11:30 | You may be on day six, seeing no crack at all. Keep walking. Day seven is coming. | jovem 540 1.15 ceu luz
+
+# wise-star | They followed | a light. | starofbethlehem wisemen christmas
+> They left everything for a star. 🌟 Matthew 2
+noite | Matthew 2:2 | They saw one star, and it changed their lives. | estrela 540 1.1 y=640; mago1 250 .6; mago2 540 .6; mago3 830 .6
+deserto | Matthew 2:1 | They left their homes, their comfort, and their country. | camelo 260 1.1 anda; camelo 560 1.2 anda; camelo 860 1.1 anda
+palacio | Matthew 2:2 | In Jerusalem they asked, where is he that is born King of the Jews? | mago2 330 1.05 dir abre; herodes 780 1.05 esq
+noite | Matthew 2:9 | The priests knew the answer. But we never read that one of them went to look. | velho 350 1; homem2 720 1; pergaminho 540 .7 y=640
+belem | Matthew 2:10 | When they saw the star again, they rejoiced with exceeding great joy. | estrela 540 .9 y=560; mago1 250 .8 ceu; mago2 540 .8 ceu; mago3 830 .8 ceu
+estabulo | Matthew 2:11 | Some people know about Jesus. Others go and find him. Which one are you? | maria 400 1 segura luz; mago3 740 .95 reza esq
+
+# jacob-wrestle | He fought God | all night. | jacob israel wrestling
+> He walked away with a limp and a new name. Genesis 32 🌙
+noite | Genesis 32:24 | One man wrestled with God until the sun came up. | homem 400 1.15 dir abre; anjo 680 1.1 esq luz
+noite | Genesis 32:7 | Jacob was alone and afraid. In the morning he had to face the brother he betrayed. | homem 540 1.15
+noite | Genesis 32:24 | In the dark, a man grabbed him, and they fought all night. | homem 410 1.15 dir grita treme; anjo 660 1.15 esq treme
+noite | Genesis 32:25 | With one touch, his hip was out of joint. But Jacob would not let go. | homem 540 1.2 grita; raio 760 .8 y=700
+aurora | Genesis 32:26 | I will not let thee go, except thou bless me. | homem 400 1.1 dir reza; anjo 690 1.15 esq luz
+aurora | Genesis 32:28 | He left with a limp, and a new name. Israel. Do not let go of God before the blessing. | homem 540 1.15 anda dir luz; txt 540 1 y=560 t=ISRAEL
+
+# esther | One sentence | saved a nation. | esther queen courage
+> For such a time as this. 👑 Esther 4:14
+palacio | Esther 4:16 | Walking into this room could get her killed. | rainha 540 1.2 anda
+palacio | Esther 2:17 | Esther was an orphan who became queen. And she had a secret. She was a Jew. | rainha 540 1.25 luz
+palacio | Esther 3:13 | Then a wicked man planned to destroy all her people. | herodes 540 1.2 sombra cresce luz
+palacio | Esther 4:14 | Her cousin told her, who knoweth whether thou art come to the kingdom for such a time as this? | homem 330 1.05 dir aponta; rainha 740 1.05 esq
+palacio | Esther 4:16 | She said, if I perish, I perish. And she went in to the king. | rainha 360 1.1 dir; rei 780 1.05 esq
+aurora | Esther 8:17 | Her people were saved. You are not where you are by accident. Send this to a strong woman. | rainha 540 1.2 ceu luz
+
+# boy-jesus | They lost Jesus | for three days. | jesus temple mary
+> The only story we have of Jesus as a boy. Luke 2:46 🏛️
+tarde | Luke 2:44 | Mary and Joseph once lost Jesus. For three days. | maria 340 1.05 grita; jose 720 1.05 grita
+deserto | Luke 2:44 | He was twelve. They thought he was with the family on the road home. | jose 250 .85 anda; maria 480 .85 anda; mulher 700 .75 anda; homem 890 .75 anda
+tarde | Luke 2:45 | Then they realised he was gone. Imagine her heart. | maria 540 1.3 segura; coracao 540 .6 y=560
+palacio | Luke 2:46 | They found him in the temple, teaching the teachers. | menino 540 1.4 luz abre; velho 230 .95 dir; homem2 850 .95 esq
+palacio | Luke 2:49 | He said, wist ye not that I must be about my Father's business? | menino 540 1.7 luz
+aurora | Luke 2:51 | Sometimes we lose him by just assuming he is there. Go back to where you last met him. | pessoa 360 1.05 dir; jesus 720 1.1 esq luz
+
+# storm-sleep | He was asleep | in the storm. | jesuscalmsthestorm peace anxiety
+> If he is sleeping, you are safe. ⛵ Mark 4
+tempestade | Mark 4:38 | The boat was sinking, and Jesus was asleep. | jesus 720 .6 y=1225 deita dorme; barco 540 1.45 y=1385; chuva 0 1; raio 830 .9 y=480
+tempestade | Mark 4:37 | These men were fishermen. They knew when a storm could kill. | homem 380 .6 y=1370 grita; homem2 720 .6 y=1370 grita; barco 540 1.45 y=1385 treme; chuva 0 1
+tempestade | Mark 4:38 | They woke him, shouting. Master, carest thou not that we perish? | homem 330 1 y=1480 grita dir; jesus 740 1 y=1480 esq; chuva 0 1
+tempestade | Mark 4:39 | He stood up and said to the sea. Peace, be still. | jesus 540 1.2 y=1480 abre luz
+mar | Mark 4:39 | And the wind stopped. | jesus 380 .65 y=1370 luz; barco 540 1.45 y=1385
+aurora | Mark 4:41 | He was not asleep because he did not care. He was asleep because he was not afraid. Rest tonight. | jesus 540 1.2 luz
+
+# night-he-was-born | The night that | changed everything. | jesusisborn christmas nativity
+> Over 2,000 years ago, in a small dark town… ✨ Luke 2
+belem | Luke 2:7 | This is the night that split history in two. | estrela 540 1 y=620
+belem | Luke 2:4 | A small town. A cold street. A young couple with nowhere to sleep. | jose 340 1.05; maria 660 1.05 segura
+estabulo | Luke 2:7 | And in the place where animals slept, a baby cried. | manjedoura 540 1.6; ovelha 190 .95; jumento 900 .85 esq
+estabulo | Luke 2:7 | She wrapped him in swaddling clothes, and laid him in a manger. | maria 290 1.05 dir reza luz; manjedoura 670 1.3
+noite | Luke 2:14 | And heaven could not stay quiet. Glory to God in the highest, and on earth peace. | anjo 190 .45 y=720 voa ceu; anjo 890 .45 y=720 voa ceu; anjo 540 .85 y=1400 voa ceu luz
+estabulo | Luke 2:11 | For unto you is born this day a Saviour. Unto you. Share this with someone you love. | manjedoura 540 1.7; estrela 540 .5 y=560
+
+# peter-water | He walked, | then he looked down. | peter walkonwater faith
+> Keep your eyes on him. 🌊 Matthew 14
+mar | Matthew 14:29 | Only one other man ever walked on water. | homem 540 1.15 y=1430 abre
+tempestade | Matthew 14:25 | In the middle of the night, the disciples saw someone walking on the sea. | barco 230 .8 y=1360; jesus 720 .9 y=1400 luz
+tempestade | Matthew 14:28 | Peter said, Lord, if it be thou, bid me come unto thee on the water. | homem 390 .65 y=1370 abre; barco 540 1.45 y=1385
+tempestade | Matthew 14:29 | Jesus said one word. Come. And Peter walked. | jesus 760 1 y=1430 esq abre luz; homem 290 .95 y=1430 dir
+tempestade | Matthew 14:30 | Then he looked at the wind, and he began to sink. Lord, save me. | homem 540 1.15 y=1680 ceu grita; chuva 0 1; raio 820 .9 y=480
+aurora | Matthew 14:31 | Immediately, Jesus caught him. Even when your faith sinks, his hand is faster. | jesus 660 1.15 esq aponta luz; homem 290 1.05 dir
+
+# names-of-jesus | He has | four names. | isaiah96 nameofjesus christmas
+> Which one do you need today? Comment below 👇 Isaiah 9:6
+noite | Isaiah 9:6 | For unto us a child is born. And his name has four parts. | manjedoura 540 1.5 ; estrela 540 .6 y=560
+aurora | Isaiah 9:6 | Wonderful, Counsellor. For when you do not know what to do. | txt 540 .9 y=600 t=COUNSELLOR; pessoa 360 1; jesus 710 1.1 esq luz
+fornalha | Isaiah 9:6 | The mighty God. For when the battle is too big. | txt 540 .9 y=520 t=MIGHTY_GOD; jesus 540 1.1 abre luz
+ceu | Isaiah 9:6 | The everlasting Father. For when you feel abandoned. | txt 540 .68 y=560 t=EVERLASTING_FATHER; menino 400 1.05; jesus 660 1.1 esq luz
+mar | Isaiah 9:6 | The Prince of Peace. For when your mind will not stop. | txt 540 .85 y=600 t=PRINCE_OF_PEACE; jesus 540 1.1 y=1480 reza luz
+aurora | Isaiah 9:6 | Which name do you need tonight? Tell me in the comments. | coroa 540 1 y=520; jesus 540 1.05 luz
+
+# prodigal | He was rehearsing | his apology. | prodigalson grace father
+> The father ran. 😭 Luke 15
+deserto | Luke 15:18 | He practised his apology the whole way home. | jovem 540 1.15 anda dir
+palacio | Luke 15:12 | He had told his father, give me my money now. And he left. | jovem 700 1.05 dir; velho 300 1.05 dir abre
+tarde | Luke 15:16 | He wasted everything, until he was so hungry he wanted the food of the pigs. | jovem 350 1; porcos 720 1.3
+tarde | Luke 15:19 | He thought, I am not worthy to be called thy son. Make me a servant. | jovem 540 1.25 reza
+aurora | Luke 15:20 | But when he was yet a great way off, his father saw him. And ran. | velho 300 1.05 dir abre entra; jovem 780 1 esq
+aurora | Luke 15:24 | He did not let him finish. My son was lost, and is found. Come home. He is already running. | velho 430 1.15 dir luz segura; jovem 640 1.1 esq; coracao 540 1 y=480
+
+# angels-army-night | That was not | a choir. | heavenlyhost angels christmas
+> Read Luke 2:13 again. 👀
+noite | Luke 2:13 | The angels on Christmas night were not a choir. They were an army. | anjo 540 1.15 luz; espada 800 .7 y=800
+noite | Luke 2:13 | The Bible says, a multitude of the heavenly host. | pergaminho 540 1.4 y=800 luz
+fornalha | Luke 2:13 | Host is an old word for an army. | soldado 230 .95; anjo 540 1.15 luz; soldado 850 .95
+noite | Luke 2:14 | Imagine it. The armies of heaven, filling the sky, above a few scared shepherds. | anjo 190 .42 y=680 voa; anjo 890 .42 y=680 voa; anjo 540 .42 y=800 voa; anjo 250 .42 y=1060 voa; anjo 830 .42 y=1060 voa; pastor 540 .75 grita
+ceu | Luke 2:14 | And what did the army announce? Not war. Peace. | txt 540 1.4 y=620 t=PEACE; anjo 540 1.05 abre luz
+estabulo | Luke 2:14 | Because the battle would be won by a baby. Follow for more hidden details. | manjedoura 540 1.7
+
+# loaves-fish | It was one | kid's lunch. | loavesandfishes miracle jesus
+> Little is much in his hands. 🐟 John 6
+dia | John 6:9 | Five thousand men were fed with one little boy's lunch. | menino 480 1.5; paes 800 1.4
+dia | John 6:5 | The crowd was hungry, and there was no food for miles. | homem 180 .75; mulher 360 .75; homem2 540 .8; mulher2 720 .75; jovem 900 .75
+dia | John 6:9 | Andrew said, there is a lad here, with five loaves and two fishes. But what are they among so many? | homem2 300 1.05 dir aponta; menino 620 1.3; paes 860 1.2
+dia | John 6:11 | Jesus took it, and gave thanks. | jesus 540 1.2 ceu luz; paes 850 1.2
+dia | John 6:13 | Everyone ate until they were full. And there were twelve baskets left over. | paes 220 1.1 y=1300; paes 860 1.1 y=1300; paes 540 1.5; txt 540 1 y=640 t=12_BASKETS
+aurora | John 6:11 | The boy did not have enough. He just gave what he had. What is in your hands today? | menino 400 1.3 ceu; jesus 700 1.1 esq luz
+
+# mary-treasure | What Mary did | after the angels left. | mary motherofjesus christmaseve
+> For every tired mother tonight. 💙 Luke 2:19
+estabulo | Luke 2:19 | Nobody talks about what Mary did when everyone went home. | maria 540 1.3 luz
+estabulo | Luke 2:18 | The shepherds were shouting. The angels were singing. | pastor 280 1 ceu; pastorzinho 520 1.1 ceu; anjo 800 .8 y=1100 voa luz
+estabulo | Luke 2:19 | But Mary kept all these things, and pondered them in her heart. | maria 540 1.25 segura; coracao 540 .6 y=600
+estabulo | Luke 2:7 | She was young, exhausted, and far from home. Holding God in her arms. | maria 330 1.05 dir segura; manjedoura 690 1.2
+noite | Luke 2:19 | No one asked if she was okay. But God had chosen her for this. | maria 540 1.15 reza luz
+aurora | Luke 2:19 | If you are a mother doing holy work that nobody sees, he sees you. Tag her. | mulher 540 1.15 segura luz; coracao 820 .5 y=650
+
+# joseph-pit | Sold by his | own brothers. | josephthedreamer forgiveness genesis
+> From the pit to the palace. 🧥 Genesis 37-50
+deserto | Genesis 37:28 | His own brothers sold him for twenty pieces of silver. | homem 230 .95 dir; moedas 540 1 y=820; homem2 850 .95 esq
+dia | Genesis 37:3 | Joseph was the favourite son, with a coat of many colours. | jovem 340 1.1; tunica 740 1.1 y=950
+caverna | Genesis 37:24 | They hated him, and threw him into a pit. | jovem 540 1 ceu; homem 200 .55 y=800; homem2 880 .55 y=800
+palacio | Genesis 39:20 | He became a slave. Then a prisoner, for something he did not do. | jovem 540 1.15 reza
+palacio | Genesis 41:41 | But God lifted him up to rule over all Egypt. | farao 290 .95 dir; jovem 700 1.15 luz; coroa 700 .6 y=600
+aurora | Genesis 50:20 | Years later his brothers begged for food. He said, ye thought evil against me, but God meant it unto good. | jovem 540 1.1 abre luz; homem 220 .8 reza; homem2 860 .8 reza
+
+# ezekiel-wheels | Wheels covered | in eyes. | ezekiel angels biblemysteries
+> The strangest vision in the Bible. 👁️ Ezekiel 1
+noite | Ezekiel 1:18 | He looked up and saw wheels covered in eyes. | roda 540 1 y=960
+tempestade | Ezekiel 1:4 | It came out of a whirlwind, with fire and lightning. | nuvem 300 1.5 y=600; raio 620 1.3 y=700; roda 540 .7 y=900 surge
+fornalha | Ezekiel 1:16 | A wheel inside of a wheel, moving in every direction without turning. | roda 540 1.15 y=820
+fornalha | Ezekiel 1:18 | The rings were full of eyes round about them. | roda 540 1.5 y=820 cresce
+ceu | Ezekiel 1:28 | Above them was a throne, and a glory like a rainbow. Ezekiel fell on his face. | arcoiris 540 .9 y=950 fixo; coroa 540 .9 y=760; velho 540 .8 reza
+aurora | Ezekiel 1:28 | He was an exile, far from home, where God felt far away. But God's throne has wheels. He comes to you. | velho 540 1.2 ceu luz
+
+# silent-400 | God was silent | for 400 years. | christmas silence hope
+> Silence is not absence. 🌙
+noite | Malachi 4 | After the last prophet of the Old Testament, heaven went quiet. | pergaminho 540 1.3 y=900
+noite | Malachi 4 | No new prophet. No new scripture. For about four hundred years. | txt 540 1 y=700 t=400_YEARS; homem 540 .95 reza
+noite | Galatians 4:4 | Grandparents died waiting. Children grew up wondering if God had forgotten them. | velho 280 .95; velha 540 .95; menino 800 1.1
+belem | Luke 2:7 | And then, one ordinary night, the silence was broken. | estrela 540 1 y=620
+estabulo | John 1:14 | Not by thunder. By a baby crying in the dark. | manjedoura 540 1.7
+aurora | Galatians 4:4 | When God seems silent, he may be about to do his greatest work. Hold on. | pessoa 540 1.15 ceu luz
+
+# thief-cross | He had no time | to be good. | thiefonthecross grace jesus
+> The last minute miracle. Luke 23 ✝️
+tarde | Luke 23:43 | The first man Jesus promised paradise to was a criminal. | cruz 540 1.1; homem2 250 .8 reza
+tarde | Luke 23:33 | Three crosses stood on a hill. Two guilty men, and one innocent. | cruz 540 1.25; cruz 200 .8; cruz 880 .8
+tarde | Luke 23:41 | One thief said, we deserve this. But this man hath done nothing amiss. | homem2 540 1.2 reza
+tarde | Luke 23:42 | Then he whispered, Lord, remember me when thou comest into thy kingdom. | homem2 330 1.05 reza; cruz 740 1.1
+ceu | Luke 23:43 | And Jesus said, to day shalt thou be with me in paradise. | jesus 400 1.15 dir abre luz; homem2 750 1 esq ceu
+aurora | Luke 23:43 | No good works. No second chance to fix it. Just one honest prayer. It is never too late. | pessoa 540 1.15 reza luz; cruz 850 .6
+
+# greatest-gift | The gift was | not under a tree. | john316 merrychristmas jesusisthereason
+> Merry Christmas from Thread of Faith. 🎄✝️ John 3:16
+noite | John 3:16 | The greatest gift in history was not under a tree. | estrela 540 .9 y=620; pinheiro 250 1.2; pinheiro 830 1.2
+estabulo | John 3:16 | It was in a manger. | manjedoura 540 1.8
+aurora | John 3:16 | For God so loved the world, that he gave his only begotten Son. | jesus 540 1.2 abre luz
+tarde | John 3:16 | The baby in the manger became the man on the cross. | manjedoura 280 .85; cruz 730 1.1
+aurora | John 3:16 | And the tomb is still empty. That whosoever believeth in him should not perish, but have everlasting life. | tumulo 540 1.05 aberto; jesus 850 .85 luz
+ceu | Luke 2:11 | Whosoever means you. Merry Christmas. Send this to everyone you love. | jesus 540 1.15 abre luz; coracao 540 1 y=480
+
+# born-to-die | He was wrapped | like this twice. | jesus swaddling resurrection
+> From the manger to the tomb. 🤍 Luke 2:12, Luke 23:53
+estabulo | Luke 2:7 | Jesus was wrapped in cloth and laid down twice. | manjedoura 540 1.6
+estabulo | Luke 2:7 | The first time, by Mary, in a manger. He was a newborn. | maria 300 1.05 dir reza; manjedoura 680 1.3
+caverna | Luke 23:53 | The second time, in a tomb cut out of rock. He was about thirty three. | tumulo 540 1.2
+belem | Luke 2:7 | Both times, the place was borrowed. | porta 300 .9; tumulo 800 .6
+aurora | Luke 24:6 | But on the third day, the cloth was empty. He is not here, but is risen. | tumulo 540 1.15 aberto luz; anjo 200 .85 dir aponta
+ceu | Luke 24:6 | He borrowed a manger. He borrowed a grave. He only needed it for three days. He is alive. | jesus 540 1.2 ceu luz
+
+# lost-sheep | 99 were safe. | He left anyway. | lostsheep goodshepherd godslove
+> You are the one. 🐑 Luke 15
+dia | Luke 15:4 | A shepherd had a hundred sheep, and he lost one. | pastor 320 1.1; ovelha 600 1.1; ovelha 790 1; ovelha 940 .9
+dia | Luke 15:4 | Ninety nine were safe. Any business man would say, let it go. | ovelha 200 .9; ovelha 420 1; ovelha 640 1; ovelha 860 .9; txt 540 1 y=660 t=99_gde
+noite | Luke 15:4 | But he went out into the dark, calling its name. | jesus 540 1.05 anda dir luz
+noite | Luke 15:4 | Until he found it. Not until he was tired. Until he found it. | ovelha 700 1.3 treme; jesus 330 1.05 dir abre luz
+aurora | Luke 15:5 | And he laid it on his shoulders, rejoicing. | jesus 540 1.2 segura luz; ovelha 540 .9 y=1080
+aurora | Luke 15:7 | Maybe you feel like the one who wandered too far. He is already looking for you. | pessoa 340 1.05 dir; jesus 720 1.15 esq abre luz
+
+# empty-tomb | She thought he was | the gardener. | marymagdalene resurrection heisrisen
+> He called her by her name. 😭 John 20
+aurora | John 20:15 | She was crying so hard she did not recognise him. | mulher 400 1.15 reza; jesus 760 1 esq
+aurora | John 20:1 | Mary Magdalene came to the tomb while it was still dark. | mulher 260 1 dir anda; tumulo 680 .95 aberto
+aurora | John 20:2 | The stone was gone. The body was gone. Her hope was gone. | tumulo 540 1.15 aberto; mulher 220 .8 grita
+aurora | John 20:15 | A man asked, woman, why weepest thou? She thought he was the gardener. | mulher 320 1.05 reza; jesus 730 1.1 esq
+aurora | John 20:16 | Then he said one word. Mary. | jesus 540 1.35 luz
+ceu | John 20:16 | And she knew. He knows your name too, and he has never forgotten it. | mulher 360 1.1 dir abre; jesus 710 1.15 esq luz

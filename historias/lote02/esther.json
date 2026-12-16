@@ -1,0 +1,473 @@
+{
+ "nome": "esther",
+ "titulo": [
+  "One sentence",
+  "saved a nation."
+ ],
+ "legenda": "For such a time as this. 👑 Esther 4:14\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #esther #queen #courage",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Esther 4:16",
+   "fala": "Walking into this room could get her killed.",
+   "els": [
+    {
+     "t": "rainha",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Esther 2:17",
+   "fala": "Esther was an orphan who became queen. And she had a secret. She was a Jew.",
+   "els": [
+    {
+     "t": "rainha",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Esther 3:13",
+   "fala": "Then a wicked man planned to destroy all her people.",
+   "els": [
+    {
+     "t": "herodes",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "sombra",
+      "cresce",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Esther 4:14",
+   "fala": "Her cousin told her, who knoweth whether thou art come to the kingdom for such a time as this?",
+   "els": [
+    {
+     "t": "homem",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    },
+    {
+     "t": "rainha",
+     "x": 740.0,
+     "e": 1.05,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Esther 4:16",
+   "fala": "She said, if I perish, I perish. And she went in to the king.",
+   "els": [
+    {
+     "t": "rainha",
+     "x": 360.0,
+     "e": 1.1,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "rei",
+     "x": 780.0,
+     "e": 1.05,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Esther 8:17",
+   "fala": "Her people were saved. You are not where you are by accident. Send this to a strong woman.",
+   "els": [
+    {
+     "t": "rainha",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/esther.mp3",
+ "palavras": [
+  [
+   "Walking",
+   0.093
+  ],
+  [
+   "into",
+   0.519
+  ],
+  [
+   "this",
+   0.803
+  ],
+  [
+   "room",
+   1.087
+  ],
+  [
+   "could",
+   1.371
+  ],
+  [
+   "get",
+   1.702
+  ],
+  [
+   "her",
+   1.939
+  ],
+  [
+   "killed.",
+   2.175
+  ],
+  [
+   "Esther",
+   3.019
+  ],
+  [
+   "was",
+   3.397
+  ],
+  [
+   "an",
+   3.633
+  ],
+  [
+   "orphan",
+   3.821
+  ],
+  [
+   "who",
+   4.199
+  ],
+  [
+   "became",
+   4.435
+  ],
+  [
+   "queen.",
+   4.813
+  ],
+  [
+   "And",
+   5.434
+  ],
+  [
+   "she",
+   5.78
+  ],
+  [
+   "had",
+   6.126
+  ],
+  [
+   "a",
+   6.472
+  ],
+  [
+   "secret.",
+   6.68
+  ],
+  [
+   "She",
+   7.547
+  ],
+  [
+   "was",
+   7.871
+  ],
+  [
+   "a",
+   8.195
+  ],
+  [
+   "Jew.",
+   8.389
+  ],
+  [
+   "Then",
+   9.21
+  ],
+  [
+   "a",
+   9.456
+  ],
+  [
+   "wicked",
+   9.579
+  ],
+  [
+   "man",
+   9.907
+  ],
+  [
+   "planned",
+   10.112
+  ],
+  [
+   "to",
+   10.481
+  ],
+  [
+   "destroy",
+   10.645
+  ],
+  [
+   "all",
+   11.014
+  ],
+  [
+   "her",
+   11.288
+  ],
+  [
+   "people.",
+   11.624
+  ],
+  [
+   "Her",
+   12.658
+  ],
+  [
+   "cousin",
+   12.911
+  ],
+  [
+   "told",
+   13.316
+  ],
+  [
+   "her,",
+   13.62
+  ],
+  [
+   "who",
+   14.527
+  ],
+  [
+   "knoweth",
+   14.72
+  ],
+  [
+   "whether",
+   15.068
+  ],
+  [
+   "thou",
+   15.416
+  ],
+  [
+   "art",
+   15.647
+  ],
+  [
+   "come",
+   15.841
+  ],
+  [
+   "to",
+   16.072
+  ],
+  [
+   "the",
+   16.227
+  ],
+  [
+   "kingdom",
+   16.478
+  ],
+  [
+   "for",
+   17.061
+  ],
+  [
+   "such",
+   17.384
+  ],
+  [
+   "a",
+   17.773
+  ],
+  [
+   "time",
+   17.967
+  ],
+  [
+   "as",
+   18.355
+  ],
+  [
+   "this?",
+   18.614
+  ],
+  [
+   "She",
+   19.502
+  ],
+  [
+   "said,",
+   19.754
+  ],
+  [
+   "if",
+   20.129
+  ],
+  [
+   "I",
+   20.347
+  ],
+  [
+   "perish,",
+   20.51
+  ],
+  [
+   "I",
+   21.069
+  ],
+  [
+   "perish.",
+   21.272
+  ],
+  [
+   "And",
+   22.126
+  ],
+  [
+   "she",
+   22.374
+  ],
+  [
+   "went",
+   22.623
+  ],
+  [
+   "in",
+   22.921
+  ],
+  [
+   "to",
+   23.119
+  ],
+  [
+   "the",
+   23.318
+  ],
+  [
+   "king.",
+   23.566
+  ],
+  [
+   "Her",
+   24.335
+  ],
+  [
+   "people",
+   24.666
+  ],
+  [
+   "were",
+   25.196
+  ],
+  [
+   "saved.",
+   25.593
+  ],
+  [
+   "You",
+   26.332
+  ],
+  [
+   "are",
+   26.778
+  ],
+  [
+   "not",
+   27.224
+  ],
+  [
+   "where",
+   27.67
+  ],
+  [
+   "you",
+   28.294
+  ],
+  [
+   "are",
+   28.74
+  ],
+  [
+   "by",
+   29.186
+  ],
+  [
+   "accident.",
+   29.542
+  ],
+  [
+   "Send",
+   30.964
+  ],
+  [
+   "this",
+   31.452
+  ],
+  [
+   "to",
+   31.94
+  ],
+  [
+   "a",
+   32.265
+  ],
+  [
+   "strong",
+   32.509
+  ],
+  [
+   "woman.",
+   33.159
+  ]
+ ],
+ "inicios": [
+  0.0,
+  2.869,
+  9.06,
+  12.508,
+  19.352,
+  24.185
+ ],
+ "fim": 34.757
+}

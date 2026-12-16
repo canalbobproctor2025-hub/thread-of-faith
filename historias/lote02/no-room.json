@@ -1,0 +1,440 @@
+{
+ "nome": "no-room",
+ "titulo": [
+  "Nobody opened",
+  "the door."
+ ],
+ "legenda": "There was no room for them in the inn. Is there room in your heart? 🤍 Luke 2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #noroomattheinn #christmas #mary",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:7",
+   "fala": "The night Jesus was born, there was no room for him.",
+   "els": [
+    {
+     "t": "porta",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": []
+    },
+    {
+     "t": "estrela",
+     "x": 860.0,
+     "e": 0.4,
+     "fl": [],
+     "y": 420.0
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Luke 2:4",
+   "fala": "Mary and Joseph had travelled for days, about ninety miles to Bethlehem.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 290.0,
+     "e": 0.95,
+     "fl": [
+      "dir",
+      "anda"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 600.0,
+     "e": 0.62,
+     "fl": [
+      "anda"
+     ],
+     "y": 1400.0
+    },
+    {
+     "t": "jumento",
+     "x": 620.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:6",
+   "fala": "And her time had come. The baby was on his way.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 420.0,
+     "e": 1.1,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "jose",
+     "x": 730.0,
+     "e": 1.05,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:7",
+   "fala": "But every place was full.",
+   "els": [
+    {
+     "t": "porta",
+     "x": 250.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "porta",
+     "x": 830.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "jose",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "So the King of heaven was laid in a manger, where animals eat.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 190.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "jumento",
+     "x": 900.0,
+     "e": 0.9,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Revelation 3:20",
+   "fala": "He still stands at the door and knocks. This Christmas, make room for him.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "aponta",
+      "luz"
+     ]
+    },
+    {
+     "t": "porta",
+     "x": 850.0,
+     "e": 0.85,
+     "fl": []
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/no-room.mp3",
+ "palavras": [
+  [
+   "The",
+   0.03
+  ],
+  [
+   "night",
+   0.291
+  ],
+  [
+   "Jesus",
+   0.655
+  ],
+  [
+   "was",
+   1.019
+  ],
+  [
+   "born,",
+   1.28
+  ],
+  [
+   "there",
+   1.76
+  ],
+  [
+   "was",
+   2.093
+  ],
+  [
+   "no",
+   2.33
+  ],
+  [
+   "room",
+   2.52
+  ],
+  [
+   "for",
+   2.805
+  ],
+  [
+   "him.",
+   3.042
+  ],
+  [
+   "Mary",
+   3.766
+  ],
+  [
+   "and",
+   4.034
+  ],
+  [
+   "Joseph",
+   4.258
+  ],
+  [
+   "had",
+   4.616
+  ],
+  [
+   "travelled",
+   4.839
+  ],
+  [
+   "for",
+   5.331
+  ],
+  [
+   "days,",
+   5.554
+  ],
+  [
+   "about",
+   5.891
+  ],
+  [
+   "ninety",
+   6.27
+  ],
+  [
+   "miles",
+   6.702
+  ],
+  [
+   "to",
+   7.081
+  ],
+  [
+   "Bethlehem.",
+   7.297
+  ],
+  [
+   "And",
+   8.364
+  ],
+  [
+   "her",
+   8.592
+  ],
+  [
+   "time",
+   8.82
+  ],
+  [
+   "had",
+   9.094
+  ],
+  [
+   "come.",
+   9.322
+  ],
+  [
+   "The",
+   10.082
+  ],
+  [
+   "baby",
+   10.36
+  ],
+  [
+   "was",
+   10.692
+  ],
+  [
+   "on",
+   10.969
+  ],
+  [
+   "his",
+   11.191
+  ],
+  [
+   "way.",
+   11.469
+  ],
+  [
+   "But",
+   12.23
+  ],
+  [
+   "every",
+   12.515
+  ],
+  [
+   "place",
+   12.913
+  ],
+  [
+   "was",
+   13.312
+  ],
+  [
+   "full.",
+   13.597
+  ],
+  [
+   "So",
+   14.424
+  ],
+  [
+   "the",
+   14.611
+  ],
+  [
+   "King",
+   14.845
+  ],
+  [
+   "of",
+   15.125
+  ],
+  [
+   "heaven",
+   15.312
+  ],
+  [
+   "was",
+   15.686
+  ],
+  [
+   "laid",
+   15.919
+  ],
+  [
+   "in",
+   16.199
+  ],
+  [
+   "a",
+   16.444
+  ],
+  [
+   "manger,",
+   16.644
+  ],
+  [
+   "where",
+   17.419
+  ],
+  [
+   "animals",
+   17.929
+  ],
+  [
+   "eat.",
+   18.585
+  ],
+  [
+   "He",
+   19.44
+  ],
+  [
+   "still",
+   19.655
+  ],
+  [
+   "stands",
+   20.031
+  ],
+  [
+   "at",
+   20.46
+  ],
+  [
+   "the",
+   20.675
+  ],
+  [
+   "door",
+   20.943
+  ],
+  [
+   "and",
+   21.266
+  ],
+  [
+   "knocks.",
+   21.534
+  ],
+  [
+   "This",
+   22.459
+  ],
+  [
+   "Christmas,",
+   22.877
+  ],
+  [
+   "make",
+   24.154
+  ],
+  [
+   "room",
+   24.633
+  ],
+  [
+   "for",
+   25.111
+  ],
+  [
+   "him.",
+   25.51
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.616,
+  8.214,
+  12.08,
+  14.274,
+  19.29
+ ],
+ "fim": 27.021
+}

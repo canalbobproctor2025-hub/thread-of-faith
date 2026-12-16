@@ -1,0 +1,490 @@
+{
+ "nome": "shepherds",
+ "titulo": [
+  "God told",
+  "the nobodies first."
+ ],
+ "legenda": "Not kings. Not priests. Shepherds. 🐑 Luke 2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #shepherds #christmas #goodnews",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:8",
+   "fala": "When Jesus was born, God did not tell the king first.",
+   "els": [
+    {
+     "t": "pastor",
+     "x": 340.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "pastorzinho",
+     "x": 620.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 860.0,
+     "e": 1.1,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:8",
+   "fala": "He told shepherds, working the night shift in a dark field.",
+   "els": [
+    {
+     "t": "ovelha",
+     "x": 200.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 420.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "pastor",
+     "x": 700.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "cajado",
+     "x": 830.0,
+     "e": 0.9,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:9",
+   "fala": "Suddenly the sky exploded with light, and they were terrified.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "abre",
+      "luz",
+      "voa"
+     ],
+     "y": 1120.0
+    },
+    {
+     "t": "pastor",
+     "x": 220.0,
+     "e": 0.75,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 860.0,
+     "e": 0.9,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 2:10",
+   "fala": "Fear not, for behold, I bring you good tidings of great joy.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:13",
+   "fala": "Then a whole army of angels filled the night.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 190.0,
+     "e": 0.45,
+     "fl": [
+      "voa"
+     ],
+     "y": 720.0
+    },
+    {
+     "t": "anjo",
+     "x": 890.0,
+     "e": 0.45,
+     "fl": [
+      "voa"
+     ],
+     "y": 720.0
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 0.5,
+     "fl": [
+      "voa"
+     ],
+     "y": 960.0
+    },
+    {
+     "t": "pastor",
+     "x": 400.0,
+     "e": 0.75,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 680.0,
+     "e": 0.8,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:16",
+   "fala": "They ran, and they found him. God still speaks to people who feel unseen. He sees you.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "pastor",
+     "x": 220.0,
+     "e": 0.9,
+     "fl": [
+      "reza",
+      "dir"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 850.0,
+     "e": 1.0,
+     "fl": [
+      "reza",
+      "esq"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/shepherds.mp3",
+ "palavras": [
+  [
+   "When",
+   0.042
+  ],
+  [
+   "Jesus",
+   0.382
+  ],
+  [
+   "was",
+   0.779
+  ],
+  [
+   "born,",
+   1.062
+  ],
+  [
+   "God",
+   1.702
+  ],
+  [
+   "did",
+   1.977
+  ],
+  [
+   "not",
+   2.251
+  ],
+  [
+   "tell",
+   2.526
+  ],
+  [
+   "the",
+   2.855
+  ],
+  [
+   "king",
+   3.129
+  ],
+  [
+   "first.",
+   3.458
+  ],
+  [
+   "He",
+   4.326
+  ],
+  [
+   "told",
+   4.523
+  ],
+  [
+   "shepherds,",
+   4.817
+  ],
+  [
+   "working",
+   5.557
+  ],
+  [
+   "the",
+   5.971
+  ],
+  [
+   "night",
+   6.201
+  ],
+  [
+   "shift",
+   6.523
+  ],
+  [
+   "in",
+   6.844
+  ],
+  [
+   "a",
+   7.028
+  ],
+  [
+   "dark",
+   7.166
+  ],
+  [
+   "field.",
+   7.442
+  ],
+  [
+   "Suddenly",
+   8.245
+  ],
+  [
+   "the",
+   8.731
+  ],
+  [
+   "sky",
+   8.974
+  ],
+  [
+   "exploded",
+   9.216
+  ],
+  [
+   "with",
+   9.702
+  ],
+  [
+   "light,",
+   9.993
+  ],
+  [
+   "and",
+   10.404
+  ],
+  [
+   "they",
+   10.649
+  ],
+  [
+   "were",
+   10.942
+  ],
+  [
+   "terrified.",
+   11.235
+  ],
+  [
+   "Fear",
+   12.242
+  ],
+  [
+   "not,",
+   12.608
+  ],
+  [
+   "for",
+   13.008
+  ],
+  [
+   "behold,",
+   13.286
+  ],
+  [
+   "I",
+   13.844
+  ],
+  [
+   "bring",
+   14.027
+  ],
+  [
+   "you",
+   14.452
+  ],
+  [
+   "good",
+   14.756
+  ],
+  [
+   "tidings",
+   15.121
+  ],
+  [
+   "of",
+   15.667
+  ],
+  [
+   "great",
+   15.911
+  ],
+  [
+   "joy.",
+   16.336
+  ],
+  [
+   "Then",
+   17.127
+  ],
+  [
+   "a",
+   17.405
+  ],
+  [
+   "whole",
+   17.543
+  ],
+  [
+   "army",
+   17.867
+  ],
+  [
+   "of",
+   18.144
+  ],
+  [
+   "angels",
+   18.328
+  ],
+  [
+   "filled",
+   18.698
+  ],
+  [
+   "the",
+   19.068
+  ],
+  [
+   "night.",
+   19.368
+  ],
+  [
+   "They",
+   20.445
+  ],
+  [
+   "ran,",
+   20.834
+  ],
+  [
+   "and",
+   21.339
+  ],
+  [
+   "they",
+   21.552
+  ],
+  [
+   "found",
+   21.808
+  ],
+  [
+   "him.",
+   22.106
+  ],
+  [
+   "God",
+   22.871
+  ],
+  [
+   "still",
+   23.21
+  ],
+  [
+   "speaks",
+   23.683
+  ],
+  [
+   "to",
+   24.225
+  ],
+  [
+   "people",
+   24.495
+  ],
+  [
+   "who",
+   25.036
+  ],
+  [
+   "feel",
+   25.375
+  ],
+  [
+   "unseen.",
+   25.781
+  ],
+  [
+   "He",
+   27.086
+  ],
+  [
+   "sees",
+   27.4
+  ],
+  [
+   "you.",
+   27.87
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.176,
+  8.095,
+  12.092,
+  16.977,
+  20.295
+ ],
+ "fim": 29.291
+}

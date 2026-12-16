@@ -1,0 +1,482 @@
+{
+ "nome": "three-wise-men",
+ "titulo": [
+  "They were not",
+  "three."
+ ],
+ "legenda": "Most nativity sets get this wrong. Did you know? 👀 (Matthew 2)\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #wisemen #christmasstory #nativity",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "belem",
+   "ref": "Matthew 2:1",
+   "fala": "The Bible never says there were three wise men.",
+   "els": [
+    {
+     "t": "mago1",
+     "x": 270.0,
+     "e": 0.85,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "mago2",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "mago3",
+     "x": 810.0,
+     "e": 0.85,
+     "fl": [
+      "esq"
+     ]
+    },
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.8,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Matthew 2:1",
+   "fala": "It only says wise men came from the east.",
+   "els": [
+    {
+     "t": "camelo",
+     "x": 300.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "camelo",
+     "x": 720.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 2:11",
+   "fala": "We say three because of three gifts. Gold, frankincense, and myrrh.",
+   "els": [
+    {
+     "t": "presentes",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Matthew 2:11",
+   "fala": "And they did not find him in the manger. They came into a house.",
+   "els": [
+    {
+     "t": "porta",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "aberta"
+     ]
+    },
+    {
+     "t": "mago1",
+     "x": 190.0,
+     "e": 0.75,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "mago2",
+     "x": 890.0,
+     "e": 0.75,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 2:11",
+   "fala": "They saw the young child with Mary his mother, and they fell down and worshipped him.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 600.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "menino",
+     "x": 400.0,
+     "e": 1.0,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "mago1",
+     "x": 850.0,
+     "e": 0.8,
+     "fl": [
+      "esq",
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Matthew 2:10",
+   "fala": "They crossed a desert just to kneel. How far would you go to find him? Follow for more.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/three-wise-men.mp3",
+ "palavras": [
+  [
+   "The",
+   0.0
+  ],
+  [
+   "Bible",
+   0.203
+  ],
+  [
+   "never",
+   0.486
+  ],
+  [
+   "says",
+   0.77
+  ],
+  [
+   "there",
+   1.013
+  ],
+  [
+   "were",
+   1.297
+  ],
+  [
+   "three",
+   1.54
+  ],
+  [
+   "wise",
+   1.824
+  ],
+  [
+   "men.",
+   2.125
+  ],
+  [
+   "It",
+   3.161
+  ],
+  [
+   "only",
+   3.347
+  ],
+  [
+   "says",
+   3.625
+  ],
+  [
+   "wise",
+   3.904
+  ],
+  [
+   "men",
+   4.183
+  ],
+  [
+   "came",
+   4.415
+  ],
+  [
+   "from",
+   4.693
+  ],
+  [
+   "the",
+   4.972
+  ],
+  [
+   "east.",
+   5.286
+  ],
+  [
+   "We",
+   6.087
+  ],
+  [
+   "say",
+   6.297
+  ],
+  [
+   "three",
+   6.559
+  ],
+  [
+   "because",
+   6.927
+  ],
+  [
+   "of",
+   7.399
+  ],
+  [
+   "three",
+   7.609
+  ],
+  [
+   "gifts.",
+   7.977
+  ],
+  [
+   "Gold,",
+   8.722
+  ],
+  [
+   "frankincense,",
+   9.547
+  ],
+  [
+   "and",
+   10.685
+  ],
+  [
+   "myrrh.",
+   11.221
+  ],
+  [
+   "And",
+   12.513
+  ],
+  [
+   "they",
+   12.701
+  ],
+  [
+   "did",
+   12.927
+  ],
+  [
+   "not",
+   13.116
+  ],
+  [
+   "find",
+   13.304
+  ],
+  [
+   "him",
+   13.53
+  ],
+  [
+   "in",
+   13.718
+  ],
+  [
+   "the",
+   13.869
+  ],
+  [
+   "manger.",
+   14.104
+  ],
+  [
+   "They",
+   15.207
+  ],
+  [
+   "came",
+   15.543
+  ],
+  [
+   "into",
+   15.879
+  ],
+  [
+   "a",
+   16.216
+  ],
+  [
+   "house.",
+   16.384
+  ],
+  [
+   "They",
+   17.267
+  ],
+  [
+   "saw",
+   17.513
+  ],
+  [
+   "the",
+   17.718
+  ],
+  [
+   "young",
+   17.923
+  ],
+  [
+   "child",
+   18.21
+  ],
+  [
+   "with",
+   18.497
+  ],
+  [
+   "Mary",
+   18.743
+  ],
+  [
+   "his",
+   18.989
+  ],
+  [
+   "mother,",
+   19.252
+  ],
+  [
+   "and",
+   19.844
+  ],
+  [
+   "they",
+   20.084
+  ],
+  [
+   "fell",
+   20.372
+  ],
+  [
+   "down",
+   20.659
+  ],
+  [
+   "and",
+   20.947
+  ],
+  [
+   "worshipped",
+   21.187
+  ],
+  [
+   "him.",
+   21.762
+  ],
+  [
+   "They",
+   22.492
+  ],
+  [
+   "crossed",
+   22.82
+  ],
+  [
+   "a",
+   23.311
+  ],
+  [
+   "desert",
+   23.475
+  ],
+  [
+   "just",
+   23.912
+  ],
+  [
+   "to",
+   24.24
+  ],
+  [
+   "kneel.",
+   24.458
+  ],
+  [
+   "How",
+   25.847
+  ],
+  [
+   "far",
+   26.056
+  ],
+  [
+   "would",
+   26.264
+  ],
+  [
+   "you",
+   26.557
+  ],
+  [
+   "go",
+   26.765
+  ],
+  [
+   "to",
+   26.932
+  ],
+  [
+   "find",
+   27.099
+  ],
+  [
+   "him?",
+   27.35
+  ],
+  [
+   "Follow",
+   28.552
+  ],
+  [
+   "for",
+   29.044
+  ],
+  [
+   "more.",
+   29.352
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.011,
+  5.937,
+  12.363,
+  17.117,
+  22.342
+ ],
+ "fim": 30.766
+}

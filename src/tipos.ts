@@ -1,5 +1,5 @@
 export type Fundo = "noite" | "dia" | "tarde" | "aurora";
-export type Pose = "normal" | "aponta" | "ceu" | "funda" | "grita" | "ri";
+export type Pose = "normal" | "aponta" | "ceu" | "funda" | "grita" | "ri" | "reza" | "segura" | "abre";
 
 export type Ator = {
   tipo: "davi" | "golias" | "saul" | "pessoa" | "soldado" | "multidao";

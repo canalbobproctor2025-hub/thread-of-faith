@@ -1,0 +1,453 @@
+{
+ "nome": "angels-army-night",
+ "titulo": [
+  "That was not",
+  "a choir."
+ ],
+ "legenda": "Read Luke 2:13 again. 👀\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #heavenlyhost #angels #christmas",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:13",
+   "fala": "The angels on Christmas night were not a choir. They were an army.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "espada",
+     "x": 800.0,
+     "e": 0.7,
+     "fl": [],
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:13",
+   "fala": "The Bible says, a multitude of the heavenly host.",
+   "els": [
+    {
+     "t": "pergaminho",
+     "x": 540.0,
+     "e": 1.4,
+     "fl": [
+      "luz"
+     ],
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Luke 2:13",
+   "fala": "Host is an old word for an army.",
+   "els": [
+    {
+     "t": "soldado",
+     "x": 230.0,
+     "e": 0.95,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 850.0,
+     "e": 0.95,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 2:14",
+   "fala": "Imagine it. The armies of heaven, filling the sky, above a few scared shepherds.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 190.0,
+     "e": 0.42,
+     "fl": [
+      "voa"
+     ],
+     "y": 680.0
+    },
+    {
+     "t": "anjo",
+     "x": 890.0,
+     "e": 0.42,
+     "fl": [
+      "voa"
+     ],
+     "y": 680.0
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 0.42,
+     "fl": [
+      "voa"
+     ],
+     "y": 800.0
+    },
+    {
+     "t": "anjo",
+     "x": 250.0,
+     "e": 0.42,
+     "fl": [
+      "voa"
+     ],
+     "y": 1060.0
+    },
+    {
+     "t": "anjo",
+     "x": 830.0,
+     "e": 0.42,
+     "fl": [
+      "voa"
+     ],
+     "y": 1060.0
+    },
+    {
+     "t": "pastor",
+     "x": 540.0,
+     "e": 0.75,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 2:14",
+   "fala": "And what did the army announce? Not war. Peace.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.4,
+     "fl": [],
+     "y": 620.0,
+     "txt": "PEACE"
+    },
+    {
+     "t": "anjo",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:14",
+   "fala": "Because the battle would be won by a baby. Follow for more hidden details.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": []
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/angels-army-night.mp3",
+ "palavras": [
+  [
+   "The",
+   0.066
+  ],
+  [
+   "angels",
+   0.257
+  ],
+  [
+   "on",
+   0.562
+  ],
+  [
+   "Christmas",
+   0.715
+  ],
+  [
+   "night",
+   1.134
+  ],
+  [
+   "were",
+   1.401
+  ],
+  [
+   "not",
+   1.63
+  ],
+  [
+   "a",
+   1.821
+  ],
+  [
+   "choir.",
+   1.993
+  ],
+  [
+   "They",
+   2.864
+  ],
+  [
+   "were",
+   3.2
+  ],
+  [
+   "an",
+   3.536
+  ],
+  [
+   "army.",
+   3.76
+  ],
+  [
+   "The",
+   4.585
+  ],
+  [
+   "Bible",
+   4.857
+  ],
+  [
+   "says,",
+   5.238
+  ],
+  [
+   "a",
+   5.862
+  ],
+  [
+   "multitude",
+   6.045
+  ],
+  [
+   "of",
+   6.715
+  ],
+  [
+   "the",
+   6.959
+  ],
+  [
+   "heavenly",
+   7.264
+  ],
+  [
+   "host.",
+   7.873
+  ],
+  [
+   "Host",
+   8.739
+  ],
+  [
+   "is",
+   9.228
+  ],
+  [
+   "an",
+   9.555
+  ],
+  [
+   "old",
+   9.881
+  ],
+  [
+   "word",
+   10.289
+  ],
+  [
+   "for",
+   10.778
+  ],
+  [
+   "an",
+   11.186
+  ],
+  [
+   "army.",
+   11.512
+  ],
+  [
+   "Imagine",
+   12.501
+  ],
+  [
+   "it.",
+   13.195
+  ],
+  [
+   "The",
+   14.184
+  ],
+  [
+   "armies",
+   14.403
+  ],
+  [
+   "of",
+   14.753
+  ],
+  [
+   "heaven,",
+   14.928
+  ],
+  [
+   "filling",
+   15.369
+  ],
+  [
+   "the",
+   15.818
+  ],
+  [
+   "sky,",
+   16.068
+  ],
+  [
+   "above",
+   16.39
+  ],
+  [
+   "a",
+   16.848
+  ],
+  [
+   "few",
+   17.044
+  ],
+  [
+   "scared",
+   17.371
+  ],
+  [
+   "shepherds.",
+   17.894
+  ],
+  [
+   "And",
+   19.11
+  ],
+  [
+   "what",
+   19.313
+  ],
+  [
+   "did",
+   19.557
+  ],
+  [
+   "the",
+   19.76
+  ],
+  [
+   "army",
+   19.963
+  ],
+  [
+   "announce?",
+   20.207
+  ],
+  [
+   "Not",
+   20.863
+  ],
+  [
+   "war.",
+   21.249
+  ],
+  [
+   "Peace.",
+   21.989
+  ],
+  [
+   "Because",
+   23.264
+  ],
+  [
+   "the",
+   23.622
+  ],
+  [
+   "battle",
+   23.82
+  ],
+  [
+   "would",
+   24.138
+  ],
+  [
+   "be",
+   24.416
+  ],
+  [
+   "won",
+   24.575
+  ],
+  [
+   "by",
+   24.774
+  ],
+  [
+   "a",
+   24.933
+  ],
+  [
+   "baby.",
+   25.122
+  ],
+  [
+   "Follow",
+   25.969
+  ],
+  [
+   "for",
+   26.418
+  ],
+  [
+   "more",
+   26.699
+  ],
+  [
+   "hidden",
+   27.036
+  ],
+  [
+   "details.",
+   27.485
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.435,
+  8.589,
+  12.351,
+  18.96,
+  23.114
+ ],
+ "fim": 29.067
+}

@@ -1,0 +1,435 @@
+{
+ "nome": "born-to-die",
+ "titulo": [
+  "He was wrapped",
+  "like this twice."
+ ],
+ "legenda": "From the manger to the tomb. 🤍 Luke 2:12, Luke 23:53\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #jesus #swaddling #resurrection",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "Jesus was wrapped in cloth and laid down twice.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.6,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:7",
+   "fala": "The first time, by Mary, in a manger. He was a newborn.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 300.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "reza"
+     ]
+    },
+    {
+     "t": "manjedoura",
+     "x": 680.0,
+     "e": 1.3,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "caverna",
+   "ref": "Luke 23:53",
+   "fala": "The second time, in a tomb cut out of rock. He was about thirty three.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Luke 2:7",
+   "fala": "Both times, the place was borrowed.",
+   "els": [
+    {
+     "t": "porta",
+     "x": 300.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "tumulo",
+     "x": 800.0,
+     "e": 0.6,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 24:6",
+   "fala": "But on the third day, the cloth was empty. He is not here, but is risen.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "aberto",
+      "luz"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 200.0,
+     "e": 0.85,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 24:6",
+   "fala": "He borrowed a manger. He borrowed a grave. He only needed it for three days. He is alive.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/born-to-die.mp3",
+ "palavras": [
+  [
+   "Jesus",
+   0.099
+  ],
+  [
+   "was",
+   0.46
+  ],
+  [
+   "wrapped",
+   0.718
+  ],
+  [
+   "in",
+   1.183
+  ],
+  [
+   "cloth",
+   1.39
+  ],
+  [
+   "and",
+   1.751
+  ],
+  [
+   "laid",
+   2.01
+  ],
+  [
+   "down",
+   2.32
+  ],
+  [
+   "twice.",
+   2.676
+  ],
+  [
+   "The",
+   3.965
+  ],
+  [
+   "first",
+   4.2
+  ],
+  [
+   "time,",
+   4.529
+  ],
+  [
+   "by",
+   4.975
+  ],
+  [
+   "Mary,",
+   5.257
+  ],
+  [
+   "in",
+   5.869
+  ],
+  [
+   "a",
+   6.072
+  ],
+  [
+   "manger.",
+   6.224
+  ],
+  [
+   "He",
+   6.926
+  ],
+  [
+   "was",
+   7.181
+  ],
+  [
+   "a",
+   7.5
+  ],
+  [
+   "newborn.",
+   7.691
+  ],
+  [
+   "The",
+   8.772
+  ],
+  [
+   "second",
+   9.053
+  ],
+  [
+   "time,",
+   9.503
+  ],
+  [
+   "in",
+   10.014
+  ],
+  [
+   "a",
+   10.244
+  ],
+  [
+   "tomb",
+   10.417
+  ],
+  [
+   "cut",
+   10.764
+  ],
+  [
+   "out",
+   11.052
+  ],
+  [
+   "of",
+   11.341
+  ],
+  [
+   "rock.",
+   11.572
+  ],
+  [
+   "He",
+   12.185
+  ],
+  [
+   "was",
+   12.408
+  ],
+  [
+   "about",
+   12.687
+  ],
+  [
+   "thirty",
+   13.079
+  ],
+  [
+   "three.",
+   13.526
+  ],
+  [
+   "Both",
+   14.415
+  ],
+  [
+   "times,",
+   14.798
+  ],
+  [
+   "the",
+   15.344
+  ],
+  [
+   "place",
+   15.592
+  ],
+  [
+   "was",
+   15.941
+  ],
+  [
+   "borrowed.",
+   16.189
+  ],
+  [
+   "But",
+   17.158
+  ],
+  [
+   "on",
+   17.396
+  ],
+  [
+   "the",
+   17.587
+  ],
+  [
+   "third",
+   17.826
+  ],
+  [
+   "day,",
+   18.16
+  ],
+  [
+   "the",
+   18.563
+  ],
+  [
+   "cloth",
+   18.837
+  ],
+  [
+   "was",
+   19.22
+  ],
+  [
+   "empty.",
+   19.494
+  ],
+  [
+   "He",
+   21.047
+  ],
+  [
+   "is",
+   21.23
+  ],
+  [
+   "not",
+   21.414
+  ],
+  [
+   "here,",
+   21.643
+  ],
+  [
+   "but",
+   22.011
+  ],
+  [
+   "is",
+   22.331
+  ],
+  [
+   "risen.",
+   22.588
+  ],
+  [
+   "He",
+   23.532
+  ],
+  [
+   "borrowed",
+   23.758
+  ],
+  [
+   "a",
+   24.325
+  ],
+  [
+   "manger.",
+   24.495
+  ],
+  [
+   "He",
+   25.123
+  ],
+  [
+   "borrowed",
+   25.345
+  ],
+  [
+   "a",
+   25.903
+  ],
+  [
+   "grave.",
+   26.07
+  ],
+  [
+   "He",
+   26.667
+  ],
+  [
+   "only",
+   26.891
+  ],
+  [
+   "needed",
+   27.227
+  ],
+  [
+   "it",
+   27.675
+  ],
+  [
+   "for",
+   27.9
+  ],
+  [
+   "three",
+   28.18
+  ],
+  [
+   "days.",
+   28.572
+  ],
+  [
+   "He",
+   29.291
+  ],
+  [
+   "is",
+   29.685
+  ],
+  [
+   "alive.",
+   30.08
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.815,
+  8.622,
+  14.265,
+  17.008,
+  23.382
+ ],
+ "fim": 31.765
+}

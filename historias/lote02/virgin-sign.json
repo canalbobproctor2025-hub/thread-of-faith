@@ -1,0 +1,435 @@
+{
+ "nome": "virgin-sign",
+ "titulo": [
+  "What does Emmanuel",
+  "really mean?"
+ ],
+ "legenda": "Three words that change everything. 🤍 Matthew 1:23\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #emmanuel #isaiah #christmas",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Isaiah 7:14",
+   "fala": "One name explains the whole meaning of Christmas.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 880.0
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Isaiah 7:14",
+   "fala": "Centuries before, Isaiah wrote, a virgin shall conceive, and bear a son.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 340.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "pergaminho",
+     "x": 750.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 820.0
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 1:23",
+   "fala": "And they shall call his name Emmanuel.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.7,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Matthew 1:23",
+   "fala": "It means, God with us. Not God above us. Not God against us.",
+   "els": [
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [],
+     "y": 640.0,
+     "txt": "GOD WITH US"
+    },
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Matthew 1:23",
+   "fala": "With you in the hospital. With you in the empty house. With you at three in the morning.",
+   "els": [
+    {
+     "t": "pessoa",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "jesus",
+     "x": 700.0,
+     "e": 1.1,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Matthew 28:20",
+   "fala": "You were never meant to do this alone. Send this to someone who needs him close.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 400.0,
+     "e": 1.1,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "pessoa",
+     "x": 700.0,
+     "e": 1.05,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/virgin-sign.mp3",
+ "palavras": [
+  [
+   "One",
+   0.126
+  ],
+  [
+   "name",
+   0.366
+  ],
+  [
+   "explains",
+   0.655
+  ],
+  [
+   "the",
+   1.135
+  ],
+  [
+   "whole",
+   1.375
+  ],
+  [
+   "meaning",
+   1.711
+  ],
+  [
+   "of",
+   2.144
+  ],
+  [
+   "Christmas.",
+   2.336
+  ],
+  [
+   "Centuries",
+   3.339
+  ],
+  [
+   "before,",
+   3.984
+  ],
+  [
+   "Isaiah",
+   4.663
+  ],
+  [
+   "wrote,",
+   5.116
+  ],
+  [
+   "a",
+   5.742
+  ],
+  [
+   "virgin",
+   5.94
+  ],
+  [
+   "shall",
+   6.469
+  ],
+  [
+   "conceive,",
+   6.931
+  ],
+  [
+   "and",
+   7.774
+  ],
+  [
+   "bear",
+   8.221
+  ],
+  [
+   "a",
+   8.758
+  ],
+  [
+   "son.",
+   9.026
+  ],
+  [
+   "And",
+   10.0
+  ],
+  [
+   "they",
+   10.283
+  ],
+  [
+   "shall",
+   10.622
+  ],
+  [
+   "call",
+   11.018
+  ],
+  [
+   "his",
+   11.357
+  ],
+  [
+   "name",
+   11.64
+  ],
+  [
+   "Emmanuel.",
+   11.979
+  ],
+  [
+   "It",
+   13.03
+  ],
+  [
+   "means,",
+   13.239
+  ],
+  [
+   "God",
+   13.703
+  ],
+  [
+   "with",
+   14.026
+  ],
+  [
+   "us.",
+   14.414
+  ],
+  [
+   "Not",
+   14.853
+  ],
+  [
+   "God",
+   15.098
+  ],
+  [
+   "above",
+   15.344
+  ],
+  [
+   "us.",
+   15.687
+  ],
+  [
+   "Not",
+   15.991
+  ],
+  [
+   "God",
+   16.313
+  ],
+  [
+   "against",
+   16.635
+  ],
+  [
+   "us.",
+   17.214
+  ],
+  [
+   "With",
+   17.967
+  ],
+  [
+   "you",
+   18.244
+  ],
+  [
+   "in",
+   18.474
+  ],
+  [
+   "the",
+   18.658
+  ],
+  [
+   "hospital.",
+   18.889
+  ],
+  [
+   "With",
+   19.674
+  ],
+  [
+   "you",
+   19.947
+  ],
+  [
+   "in",
+   20.174
+  ],
+  [
+   "the",
+   20.356
+  ],
+  [
+   "empty",
+   20.583
+  ],
+  [
+   "house.",
+   20.901
+  ],
+  [
+   "With",
+   21.543
+  ],
+  [
+   "you",
+   21.869
+  ],
+  [
+   "at",
+   22.141
+  ],
+  [
+   "three",
+   22.359
+  ],
+  [
+   "in",
+   22.739
+  ],
+  [
+   "the",
+   22.957
+  ],
+  [
+   "morning.",
+   23.229
+  ],
+  [
+   "You",
+   24.21
+  ],
+  [
+   "were",
+   24.399
+  ],
+  [
+   "never",
+   24.626
+  ],
+  [
+   "meant",
+   24.89
+  ],
+  [
+   "to",
+   25.155
+  ],
+  [
+   "do",
+   25.306
+  ],
+  [
+   "this",
+   25.457
+  ],
+  [
+   "alone.",
+   25.684
+  ],
+  [
+   "Send",
+   26.369
+  ],
+  [
+   "this",
+   26.667
+  ],
+  [
+   "to",
+   26.966
+  ],
+  [
+   "someone",
+   27.164
+  ],
+  [
+   "who",
+   27.612
+  ],
+  [
+   "needs",
+   27.86
+  ],
+  [
+   "him",
+   28.208
+  ],
+  [
+   "close.",
+   28.457
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.189,
+  9.85,
+  12.88,
+  17.817,
+  24.06
+ ],
+ "fim": 29.851
+}

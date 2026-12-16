@@ -1,0 +1,464 @@
+{
+ "nome": "red-sea",
+ "titulo": [
+  "Trapped.",
+  "No way out."
+ ],
+ "legenda": "The sea in front. The army behind. 🌊 Exodus 14\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #redsea #moses #miracle",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "mar",
+   "ref": "Exodus 14:9",
+   "fala": "The sea was in front. The army was behind. There was no way out.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [],
+     "y": 1480.0
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 14:9",
+   "fala": "Pharaoh was coming with six hundred chariots.",
+   "els": [
+    {
+     "t": "farao",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "aponta",
+      "dir"
+     ]
+    },
+    {
+     "t": "soldado",
+     "x": 220.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "soldado",
+     "x": 860.0,
+     "e": 0.8,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Exodus 14:10",
+   "fala": "The people screamed. Did you bring us here to die?",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 260.0,
+     "e": 0.95,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "grita"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 820.0,
+     "e": 0.95,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "mar",
+   "ref": "Exodus 14:13",
+   "fala": "Moses said, fear ye not. Stand still, and see the salvation of the Lord.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "abre",
+      "luz"
+     ],
+     "y": 1480.0
+    }
+   ]
+  },
+  {
+   "fundo": "partido",
+   "ref": "Exodus 14:21",
+   "fala": "He stretched out his hand, and the sea split open.",
+   "els": [
+    {
+     "t": "moises",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "partido",
+   "ref": "Exodus 14:22",
+   "fala": "They walked through on dry ground. When there is no way, God makes one. Send this to someone who feels trapped.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 400.0,
+     "e": 0.6,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "mulher",
+     "x": 540.0,
+     "e": 0.6,
+     "fl": [
+      "anda"
+     ]
+    },
+    {
+     "t": "pastorzinho",
+     "x": 680.0,
+     "e": 0.65,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/red-sea.mp3",
+ "palavras": [
+  [
+   "The",
+   0.069
+  ],
+  [
+   "sea",
+   0.316
+  ],
+  [
+   "was",
+   0.563
+  ],
+  [
+   "in",
+   0.81
+  ],
+  [
+   "front.",
+   1.008
+  ],
+  [
+   "The",
+   1.485
+  ],
+  [
+   "army",
+   1.761
+  ],
+  [
+   "was",
+   2.093
+  ],
+  [
+   "behind.",
+   2.369
+  ],
+  [
+   "There",
+   2.983
+  ],
+  [
+   "was",
+   3.407
+  ],
+  [
+   "no",
+   3.71
+  ],
+  [
+   "way",
+   3.953
+  ],
+  [
+   "out.",
+   4.256
+  ],
+  [
+   "Pharaoh",
+   5.059
+  ],
+  [
+   "was",
+   5.603
+  ],
+  [
+   "coming",
+   5.905
+  ],
+  [
+   "with",
+   6.389
+  ],
+  [
+   "six",
+   6.751
+  ],
+  [
+   "hundred",
+   7.053
+  ],
+  [
+   "chariots.",
+   7.598
+  ],
+  [
+   "The",
+   8.69
+  ],
+  [
+   "people",
+   8.997
+  ],
+  [
+   "screamed.",
+   9.488
+  ],
+  [
+   "Did",
+   10.606
+  ],
+  [
+   "you",
+   10.88
+  ],
+  [
+   "bring",
+   11.154
+  ],
+  [
+   "us",
+   11.539
+  ],
+  [
+   "here",
+   11.758
+  ],
+  [
+   "to",
+   12.088
+  ],
+  [
+   "die?",
+   12.307
+  ],
+  [
+   "Moses",
+   13.079
+  ],
+  [
+   "said,",
+   13.549
+  ],
+  [
+   "fear",
+   14.228
+  ],
+  [
+   "ye",
+   14.672
+  ],
+  [
+   "not.",
+   14.968
+  ],
+  [
+   "Stand",
+   15.656
+  ],
+  [
+   "still,",
+   16.192
+  ],
+  [
+   "and",
+   16.957
+  ],
+  [
+   "see",
+   17.258
+  ],
+  [
+   "the",
+   17.559
+  ],
+  [
+   "salvation",
+   17.86
+  ],
+  [
+   "of",
+   18.523
+  ],
+  [
+   "the",
+   18.764
+  ],
+  [
+   "Lord.",
+   19.066
+  ],
+  [
+   "He",
+   19.923
+  ],
+  [
+   "stretched",
+   20.113
+  ],
+  [
+   "out",
+   20.636
+  ],
+  [
+   "his",
+   20.873
+  ],
+  [
+   "hand,",
+   21.111
+  ],
+  [
+   "and",
+   21.525
+  ],
+  [
+   "the",
+   21.849
+  ],
+  [
+   "sea",
+   22.173
+  ],
+  [
+   "split",
+   22.497
+  ],
+  [
+   "open.",
+   22.952
+  ],
+  [
+   "They",
+   23.842
+  ],
+  [
+   "walked",
+   24.096
+  ],
+  [
+   "through",
+   24.436
+  ],
+  [
+   "on",
+   24.818
+  ],
+  [
+   "dry",
+   24.988
+  ],
+  [
+   "ground.",
+   25.2
+  ],
+  [
+   "When",
+   25.734
+  ],
+  [
+   "there",
+   26.028
+  ],
+  [
+   "is",
+   26.371
+  ],
+  [
+   "no",
+   26.567
+  ],
+  [
+   "way,",
+   26.763
+  ],
+  [
+   "God",
+   27.302
+  ],
+  [
+   "makes",
+   27.679
+  ],
+  [
+   "one.",
+   28.207
+  ],
+  [
+   "Send",
+   28.985
+  ],
+  [
+   "this",
+   29.336
+  ],
+  [
+   "to",
+   29.687
+  ],
+  [
+   "someone",
+   29.921
+  ],
+  [
+   "who",
+   30.448
+  ],
+  [
+   "feels",
+   30.741
+  ],
+  [
+   "trapped.",
+   31.151
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.909,
+  8.54,
+  12.929,
+  19.773,
+  23.692
+ ],
+ "fim": 32.671
+}

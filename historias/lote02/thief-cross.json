@@ -1,0 +1,461 @@
+{
+ "nome": "thief-cross",
+ "titulo": [
+  "He had no time",
+  "to be good."
+ ],
+ "legenda": "The last minute miracle. Luke 23 ✝️\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #thiefonthecross #grace #jesus",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "tarde",
+   "ref": "Luke 23:43",
+   "fala": "The first man Jesus promised paradise to was a criminal.",
+   "els": [
+    {
+     "t": "cruz",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 250.0,
+     "e": 0.8,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Luke 23:33",
+   "fala": "Three crosses stood on a hill. Two guilty men, and one innocent.",
+   "els": [
+    {
+     "t": "cruz",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": []
+    },
+    {
+     "t": "cruz",
+     "x": 200.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "cruz",
+     "x": 880.0,
+     "e": 0.8,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Luke 23:41",
+   "fala": "One thief said, we deserve this. But this man hath done nothing amiss.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "Luke 23:42",
+   "fala": "Then he whispered, Lord, remember me when thou comest into thy kingdom.",
+   "els": [
+    {
+     "t": "homem2",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "cruz",
+     "x": 740.0,
+     "e": 1.1,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Luke 23:43",
+   "fala": "And Jesus said, to day shalt thou be with me in paradise.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 400.0,
+     "e": 1.15,
+     "fl": [
+      "dir",
+      "abre",
+      "luz"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 750.0,
+     "e": 1.0,
+     "fl": [
+      "esq",
+      "ceu"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 23:43",
+   "fala": "No good works. No second chance to fix it. Just one honest prayer. It is never too late.",
+   "els": [
+    {
+     "t": "pessoa",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "reza",
+      "luz"
+     ]
+    },
+    {
+     "t": "cruz",
+     "x": 850.0,
+     "e": 0.6,
+     "fl": []
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/thief-cross.mp3",
+ "palavras": [
+  [
+   "The",
+   0.077
+  ],
+  [
+   "first",
+   0.364
+  ],
+  [
+   "man",
+   0.765
+  ],
+  [
+   "Jesus",
+   1.052
+  ],
+  [
+   "promised",
+   1.454
+  ],
+  [
+   "paradise",
+   2.028
+  ],
+  [
+   "to",
+   2.602
+  ],
+  [
+   "was",
+   2.832
+  ],
+  [
+   "a",
+   3.165
+  ],
+  [
+   "criminal.",
+   3.359
+  ],
+  [
+   "Three",
+   4.492
+  ],
+  [
+   "crosses",
+   4.854
+  ],
+  [
+   "stood",
+   5.32
+  ],
+  [
+   "on",
+   5.683
+  ],
+  [
+   "a",
+   5.89
+  ],
+  [
+   "hill.",
+   6.045
+  ],
+  [
+   "Two",
+   7.011
+  ],
+  [
+   "guilty",
+   7.325
+  ],
+  [
+   "men,",
+   7.829
+  ],
+  [
+   "and",
+   8.277
+  ],
+  [
+   "one",
+   8.702
+  ],
+  [
+   "innocent.",
+   9.128
+  ],
+  [
+   "One",
+   10.5
+  ],
+  [
+   "thief",
+   10.808
+  ],
+  [
+   "said,",
+   11.24
+  ],
+  [
+   "we",
+   11.882
+  ],
+  [
+   "deserve",
+   12.165
+  ],
+  [
+   "this.",
+   12.802
+  ],
+  [
+   "But",
+   13.902
+  ],
+  [
+   "this",
+   14.231
+  ],
+  [
+   "man",
+   14.625
+  ],
+  [
+   "hath",
+   14.954
+  ],
+  [
+   "done",
+   15.349
+  ],
+  [
+   "nothing",
+   15.743
+  ],
+  [
+   "amiss.",
+   16.335
+  ],
+  [
+   "Then",
+   17.292
+  ],
+  [
+   "he",
+   17.586
+  ],
+  [
+   "whispered,",
+   17.783
+  ],
+  [
+   "Lord,",
+   19.068
+  ],
+  [
+   "remember",
+   20.253
+  ],
+  [
+   "me",
+   20.981
+  ],
+  [
+   "when",
+   21.272
+  ],
+  [
+   "thou",
+   21.709
+  ],
+  [
+   "comest",
+   22.146
+  ],
+  [
+   "into",
+   22.728
+  ],
+  [
+   "thy",
+   23.165
+  ],
+  [
+   "kingdom.",
+   23.529
+  ],
+  [
+   "And",
+   24.685
+  ],
+  [
+   "Jesus",
+   24.975
+  ],
+  [
+   "said,",
+   25.381
+  ],
+  [
+   "to",
+   26.113
+  ],
+  [
+   "day",
+   26.399
+  ],
+  [
+   "shalt",
+   26.758
+  ],
+  [
+   "thou",
+   27.26
+  ],
+  [
+   "be",
+   27.69
+  ],
+  [
+   "with",
+   27.977
+  ],
+  [
+   "me",
+   28.407
+  ],
+  [
+   "in",
+   28.694
+  ],
+  [
+   "paradise.",
+   29.132
+  ],
+  [
+   "No",
+   30.772
+  ],
+  [
+   "good",
+   30.999
+  ],
+  [
+   "works.",
+   31.339
+  ],
+  [
+   "No",
+   32.003
+  ],
+  [
+   "second",
+   32.201
+  ],
+  [
+   "chance",
+   32.597
+  ],
+  [
+   "to",
+   32.993
+  ],
+  [
+   "fix",
+   33.191
+  ],
+  [
+   "it.",
+   33.438
+  ],
+  [
+   "Just",
+   34.011
+  ],
+  [
+   "one",
+   34.389
+  ],
+  [
+   "honest",
+   34.704
+  ],
+  [
+   "prayer.",
+   35.208
+  ],
+  [
+   "It",
+   36.055
+  ],
+  [
+   "is",
+   36.29
+  ],
+  [
+   "never",
+   36.526
+  ],
+  [
+   "too",
+   36.938
+  ],
+  [
+   "late.",
+   37.232
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.342,
+  10.35,
+  17.142,
+  24.535,
+  30.622
+ ],
+ "fim": 38.617
+}

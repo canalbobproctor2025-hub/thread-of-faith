@@ -1,0 +1,461 @@
+{
+ "nome": "lost-sheep",
+ "titulo": [
+  "99 were safe.",
+  "He left anyway."
+ ],
+ "legenda": "You are the one. 🐑 Luke 15\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #lostsheep #goodshepherd #godslove",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "dia",
+   "ref": "Luke 15:4",
+   "fala": "A shepherd had a hundred sheep, and he lost one.",
+   "els": [
+    {
+     "t": "pastor",
+     "x": 320.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 600.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 790.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 940.0,
+     "e": 0.9,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Luke 15:4",
+   "fala": "Ninety nine were safe. Any business man would say, let it go.",
+   "els": [
+    {
+     "t": "ovelha",
+     "x": 200.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 420.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 640.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "ovelha",
+     "x": 860.0,
+     "e": 0.9,
+     "fl": []
+    },
+    {
+     "t": "txt",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "gde"
+     ],
+     "y": 660.0,
+     "txt": "99"
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 15:4",
+   "fala": "But he went out into the dark, calling its name.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "anda",
+      "dir",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Luke 15:4",
+   "fala": "Until he found it. Not until he was tired. Until he found it.",
+   "els": [
+    {
+     "t": "ovelha",
+     "x": 700.0,
+     "e": 1.3,
+     "fl": [
+      "treme"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 330.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 15:5",
+   "fala": "And he laid it on his shoulders, rejoicing.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "segura",
+      "luz"
+     ]
+    },
+    {
+     "t": "ovelha",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 1080.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 15:7",
+   "fala": "Maybe you feel like the one who wandered too far. He is already looking for you.",
+   "els": [
+    {
+     "t": "pessoa",
+     "x": 340.0,
+     "e": 1.05,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 720.0,
+     "e": 1.15,
+     "fl": [
+      "esq",
+      "abre",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/lost-sheep.mp3",
+ "palavras": [
+  [
+   "A",
+   0.126
+  ],
+  [
+   "shepherd",
+   0.273
+  ],
+  [
+   "had",
+   0.765
+  ],
+  [
+   "a",
+   1.011
+  ],
+  [
+   "hundred",
+   1.159
+  ],
+  [
+   "sheep,",
+   1.601
+  ],
+  [
+   "and",
+   2.03
+  ],
+  [
+   "he",
+   2.384
+  ],
+  [
+   "lost",
+   2.667
+  ],
+  [
+   "one.",
+   3.091
+  ],
+  [
+   "Ninety",
+   3.94
+  ],
+  [
+   "nine",
+   4.335
+  ],
+  [
+   "were",
+   4.632
+  ],
+  [
+   "safe.",
+   4.929
+  ],
+  [
+   "Any",
+   5.391
+  ],
+  [
+   "business",
+   5.609
+  ],
+  [
+   "man",
+   6.045
+  ],
+  [
+   "would",
+   6.264
+  ],
+  [
+   "say,",
+   6.569
+  ],
+  [
+   "let",
+   6.959
+  ],
+  [
+   "it",
+   7.307
+  ],
+  [
+   "go.",
+   7.586
+  ],
+  [
+   "But",
+   8.355
+  ],
+  [
+   "he",
+   8.575
+  ],
+  [
+   "went",
+   8.751
+  ],
+  [
+   "out",
+   9.015
+  ],
+  [
+   "into",
+   9.235
+  ],
+  [
+   "the",
+   9.499
+  ],
+  [
+   "dark,",
+   9.719
+  ],
+  [
+   "calling",
+   10.201
+  ],
+  [
+   "its",
+   10.723
+  ],
+  [
+   "name.",
+   11.014
+  ],
+  [
+   "Until",
+   11.856
+  ],
+  [
+   "he",
+   12.22
+  ],
+  [
+   "found",
+   12.428
+  ],
+  [
+   "it.",
+   12.792
+  ],
+  [
+   "Not",
+   13.656
+  ],
+  [
+   "until",
+   13.916
+  ],
+  [
+   "he",
+   14.28
+  ],
+  [
+   "was",
+   14.488
+  ],
+  [
+   "tired.",
+   14.749
+  ],
+  [
+   "Until",
+   15.49
+  ],
+  [
+   "he",
+   15.981
+  ],
+  [
+   "found",
+   16.262
+  ],
+  [
+   "it.",
+   16.753
+  ],
+  [
+   "And",
+   17.525
+  ],
+  [
+   "he",
+   17.732
+  ],
+  [
+   "laid",
+   17.898
+  ],
+  [
+   "it",
+   18.147
+  ],
+  [
+   "on",
+   18.313
+  ],
+  [
+   "his",
+   18.479
+  ],
+  [
+   "shoulders,",
+   18.687
+  ],
+  [
+   "rejoicing.",
+   19.394
+  ],
+  [
+   "Maybe",
+   20.869
+  ],
+  [
+   "you",
+   21.124
+  ],
+  [
+   "feel",
+   21.307
+  ],
+  [
+   "like",
+   21.526
+  ],
+  [
+   "the",
+   21.745
+  ],
+  [
+   "one",
+   21.927
+  ],
+  [
+   "who",
+   22.11
+  ],
+  [
+   "wandered",
+   22.292
+  ],
+  [
+   "too",
+   22.68
+  ],
+  [
+   "far.",
+   22.965
+  ],
+  [
+   "He",
+   23.69
+  ],
+  [
+   "is",
+   23.902
+  ],
+  [
+   "already",
+   24.114
+  ],
+  [
+   "looking",
+   24.591
+  ],
+  [
+   "for",
+   25.069
+  ],
+  [
+   "you.",
+   25.334
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.79,
+  8.205,
+  11.706,
+  17.375,
+  20.719
+ ],
+ "fim": 26.581
+}

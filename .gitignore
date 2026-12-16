@@ -6,3 +6,5 @@ postagem/fila/
 postagem/envio/
 *.bruto.mp4
 __pycache__/
+pesquisa/
+lote/

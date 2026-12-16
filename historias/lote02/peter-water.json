@@ -1,0 +1,455 @@
+{
+ "nome": "peter-water",
+ "titulo": [
+  "He walked,",
+  "then he looked down."
+ ],
+ "legenda": "Keep your eyes on him. 🌊 Matthew 14\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #peter #walkonwater #faith",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "mar",
+   "ref": "Matthew 14:29",
+   "fala": "Only one other man ever walked on water.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "abre"
+     ],
+     "y": 1430.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Matthew 14:25",
+   "fala": "In the middle of the night, the disciples saw someone walking on the sea.",
+   "els": [
+    {
+     "t": "barco",
+     "x": 230.0,
+     "e": 0.8,
+     "fl": [],
+     "y": 1360.0
+    },
+    {
+     "t": "jesus",
+     "x": 720.0,
+     "e": 0.9,
+     "fl": [
+      "luz"
+     ],
+     "y": 1400.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Matthew 14:28",
+   "fala": "Peter said, Lord, if it be thou, bid me come unto thee on the water.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 390.0,
+     "e": 0.65,
+     "fl": [
+      "abre"
+     ],
+     "y": 1370.0
+    },
+    {
+     "t": "barco",
+     "x": 540.0,
+     "e": 1.45,
+     "fl": [],
+     "y": 1385.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Matthew 14:29",
+   "fala": "Jesus said one word. Come. And Peter walked.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 760.0,
+     "e": 1.0,
+     "fl": [
+      "esq",
+      "abre",
+      "luz"
+     ],
+     "y": 1430.0
+    },
+    {
+     "t": "homem",
+     "x": 290.0,
+     "e": 0.95,
+     "fl": [
+      "dir"
+     ],
+     "y": 1430.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Matthew 14:30",
+   "fala": "Then he looked at the wind, and he began to sink. Lord, save me.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "ceu",
+      "grita"
+     ],
+     "y": 1680.0
+    },
+    {
+     "t": "chuva",
+     "x": 0.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "raio",
+     "x": 820.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 480.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Matthew 14:31",
+   "fala": "Immediately, Jesus caught him. Even when your faith sinks, his hand is faster.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 660.0,
+     "e": 1.15,
+     "fl": [
+      "esq",
+      "aponta",
+      "luz"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 290.0,
+     "e": 1.05,
+     "fl": [
+      "dir"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/peter-water.mp3",
+ "palavras": [
+  [
+   "Only",
+   0.121
+  ],
+  [
+   "one",
+   0.434
+  ],
+  [
+   "other",
+   0.694
+  ],
+  [
+   "man",
+   1.059
+  ],
+  [
+   "ever",
+   1.32
+  ],
+  [
+   "walked",
+   1.632
+  ],
+  [
+   "on",
+   2.049
+  ],
+  [
+   "water.",
+   2.258
+  ],
+  [
+   "In",
+   3.099
+  ],
+  [
+   "the",
+   3.216
+  ],
+  [
+   "middle",
+   3.363
+  ],
+  [
+   "of",
+   3.598
+  ],
+  [
+   "the",
+   3.715
+  ],
+  [
+   "night,",
+   3.862
+  ],
+  [
+   "the",
+   4.121
+  ],
+  [
+   "disciples",
+   4.375
+  ],
+  [
+   "saw",
+   4.933
+  ],
+  [
+   "someone",
+   5.186
+  ],
+  [
+   "walking",
+   5.643
+  ],
+  [
+   "on",
+   6.1
+  ],
+  [
+   "the",
+   6.303
+  ],
+  [
+   "sea.",
+   6.556
+  ],
+  [
+   "Peter",
+   7.279
+  ],
+  [
+   "said,",
+   7.679
+  ],
+  [
+   "Lord,",
+   8.254
+  ],
+  [
+   "if",
+   8.87
+  ],
+  [
+   "it",
+   9.139
+  ],
+  [
+   "be",
+   9.408
+  ],
+  [
+   "thou,",
+   9.676
+  ],
+  [
+   "bid",
+   10.588
+  ],
+  [
+   "me",
+   10.893
+  ],
+  [
+   "come",
+   11.136
+  ],
+  [
+   "unto",
+   11.502
+  ],
+  [
+   "thee",
+   11.868
+  ],
+  [
+   "on",
+   12.234
+  ],
+  [
+   "the",
+   12.477
+  ],
+  [
+   "water.",
+   12.782
+  ],
+  [
+   "Jesus",
+   13.705
+  ],
+  [
+   "said",
+   14.189
+  ],
+  [
+   "one",
+   14.604
+  ],
+  [
+   "word.",
+   14.95
+  ],
+  [
+   "Come.",
+   15.679
+  ],
+  [
+   "And",
+   16.677
+  ],
+  [
+   "Peter",
+   16.953
+  ],
+  [
+   "walked.",
+   17.34
+  ],
+  [
+   "Then",
+   18.277
+  ],
+  [
+   "he",
+   18.637
+  ],
+  [
+   "looked",
+   18.878
+  ],
+  [
+   "at",
+   19.358
+  ],
+  [
+   "the",
+   19.599
+  ],
+  [
+   "wind,",
+   19.899
+  ],
+  [
+   "and",
+   20.924
+  ],
+  [
+   "he",
+   21.195
+  ],
+  [
+   "began",
+   21.412
+  ],
+  [
+   "to",
+   21.791
+  ],
+  [
+   "sink.",
+   22.008
+  ],
+  [
+   "Lord,",
+   23.501
+  ],
+  [
+   "save",
+   25.127
+  ],
+  [
+   "me.",
+   25.849
+  ],
+  [
+   "Immediately,",
+   26.871
+  ],
+  [
+   "Jesus",
+   27.765
+  ],
+  [
+   "caught",
+   28.086
+  ],
+  [
+   "him.",
+   28.453
+  ],
+  [
+   "Even",
+   29.007
+  ],
+  [
+   "when",
+   29.309
+  ],
+  [
+   "your",
+   29.611
+  ],
+  [
+   "faith",
+   29.912
+  ],
+  [
+   "sinks,",
+   30.264
+  ],
+  [
+   "his",
+   30.702
+  ],
+  [
+   "hand",
+   31.036
+  ],
+  [
+   "is",
+   31.436
+  ],
+  [
+   "faster.",
+   31.703
+  ]
+ ],
+ "inicios": [
+  0.0,
+  2.949,
+  7.129,
+  13.555,
+  18.127,
+  26.721
+ ],
+ "fim": 33.266
+}

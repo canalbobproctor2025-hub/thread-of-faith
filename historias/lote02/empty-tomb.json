@@ -1,0 +1,420 @@
+{
+ "nome": "empty-tomb",
+ "titulo": [
+  "She thought he was",
+  "the gardener."
+ ],
+ "legenda": "He called her by her name. 😭 John 20\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #marymagdalene #resurrection #heisrisen",
+ "musica": "musica/trilha-02.mp3",
+ "cenas": [
+  {
+   "fundo": "aurora",
+   "ref": "John 20:15",
+   "fala": "She was crying so hard she did not recognise him.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 400.0,
+     "e": 1.15,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 760.0,
+     "e": 1.0,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 20:1",
+   "fala": "Mary Magdalene came to the tomb while it was still dark.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 260.0,
+     "e": 1.0,
+     "fl": [
+      "dir",
+      "anda"
+     ]
+    },
+    {
+     "t": "tumulo",
+     "x": 680.0,
+     "e": 0.95,
+     "fl": [
+      "aberto"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 20:2",
+   "fala": "The stone was gone. The body was gone. Her hope was gone.",
+   "els": [
+    {
+     "t": "tumulo",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "aberto"
+     ]
+    },
+    {
+     "t": "mulher",
+     "x": 220.0,
+     "e": 0.8,
+     "fl": [
+      "grita"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 20:15",
+   "fala": "A man asked, woman, why weepest thou? She thought he was the gardener.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 320.0,
+     "e": 1.05,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 730.0,
+     "e": 1.1,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "John 20:16",
+   "fala": "Then he said one word. Mary.",
+   "els": [
+    {
+     "t": "jesus",
+     "x": 540.0,
+     "e": 1.35,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "John 20:16",
+   "fala": "And she knew. He knows your name too, and he has never forgotten it.",
+   "els": [
+    {
+     "t": "mulher",
+     "x": 360.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "abre"
+     ]
+    },
+    {
+     "t": "jesus",
+     "x": 710.0,
+     "e": 1.15,
+     "fl": [
+      "esq",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/empty-tomb.mp3",
+ "palavras": [
+  [
+   "She",
+   0.104
+  ],
+  [
+   "was",
+   0.312
+  ],
+  [
+   "crying",
+   0.52
+  ],
+  [
+   "so",
+   0.852
+  ],
+  [
+   "hard",
+   1.019
+  ],
+  [
+   "she",
+   1.268
+  ],
+  [
+   "did",
+   1.476
+  ],
+  [
+   "not",
+   1.684
+  ],
+  [
+   "recognise",
+   1.962
+  ],
+  [
+   "him.",
+   2.683
+  ],
+  [
+   "Mary",
+   3.5
+  ],
+  [
+   "Magdalene",
+   3.774
+  ],
+  [
+   "came",
+   4.277
+  ],
+  [
+   "to",
+   4.552
+  ],
+  [
+   "the",
+   4.735
+  ],
+  [
+   "tomb",
+   4.963
+  ],
+  [
+   "while",
+   5.238
+  ],
+  [
+   "it",
+   5.558
+  ],
+  [
+   "was",
+   5.776
+  ],
+  [
+   "still",
+   6.093
+  ],
+  [
+   "dark.",
+   6.538
+  ],
+  [
+   "The",
+   7.419
+  ],
+  [
+   "stone",
+   7.697
+  ],
+  [
+   "was",
+   8.086
+  ],
+  [
+   "gone.",
+   8.364
+  ],
+  [
+   "The",
+   9.137
+  ],
+  [
+   "body",
+   9.414
+  ],
+  [
+   "was",
+   9.748
+  ],
+  [
+   "gone.",
+   10.025
+  ],
+  [
+   "Her",
+   10.589
+  ],
+  [
+   "hope",
+   10.919
+  ],
+  [
+   "was",
+   11.316
+  ],
+  [
+   "gone.",
+   11.646
+  ],
+  [
+   "A",
+   12.539
+  ],
+  [
+   "man",
+   12.711
+  ],
+  [
+   "asked,",
+   12.997
+  ],
+  [
+   "woman,",
+   13.7
+  ],
+  [
+   "why",
+   14.455
+  ],
+  [
+   "weepest",
+   14.778
+  ],
+  [
+   "thou?",
+   15.36
+  ],
+  [
+   "She",
+   16.928
+  ],
+  [
+   "thought",
+   17.163
+  ],
+  [
+   "he",
+   17.586
+  ],
+  [
+   "was",
+   17.774
+  ],
+  [
+   "the",
+   18.009
+  ],
+  [
+   "gardener.",
+   18.245
+  ],
+  [
+   "Then",
+   19.2
+  ],
+  [
+   "he",
+   19.476
+  ],
+  [
+   "said",
+   19.66
+  ],
+  [
+   "one",
+   19.936
+  ],
+  [
+   "word.",
+   20.167
+  ],
+  [
+   "Mary.",
+   21.0
+  ],
+  [
+   "And",
+   22.23
+  ],
+  [
+   "she",
+   22.52
+  ],
+  [
+   "knew.",
+   22.81
+  ],
+  [
+   "He",
+   23.658
+  ],
+  [
+   "knows",
+   23.896
+  ],
+  [
+   "your",
+   24.314
+  ],
+  [
+   "name",
+   24.672
+  ],
+  [
+   "too,",
+   25.03
+  ],
+  [
+   "and",
+   25.992
+  ],
+  [
+   "he",
+   26.299
+  ],
+  [
+   "has",
+   26.545
+  ],
+  [
+   "never",
+   26.853
+  ],
+  [
+   "forgotten",
+   27.283
+  ],
+  [
+   "it.",
+   27.959
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.35,
+  7.269,
+  12.389,
+  19.05,
+  22.08
+ ],
+ "fim": 29.231
+}

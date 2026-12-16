@@ -1,0 +1,455 @@
+{
+ "nome": "zacharias",
+ "titulo": [
+  "An angel took",
+  "his voice."
+ ],
+ "legenda": "He doubted the answer to his own prayer. Luke 1 🤫\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #zacharias #elizabeth #christmasstory",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:20",
+   "fala": "This man went silent for nine months.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:7",
+   "fala": "Zacharias and Elisabeth had prayed for a child for years. Now they were old.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 370.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "velha",
+     "x": 710.0,
+     "e": 1.05,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:13",
+   "fala": "Then Gabriel appeared. Thy prayer is heard. You will have a son.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 620.0,
+     "e": 1.1,
+     "fl": [
+      "abre",
+      "luz",
+      "voa"
+     ]
+    },
+    {
+     "t": "velho",
+     "x": 250.0,
+     "e": 0.85,
+     "fl": [
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:18",
+   "fala": "But he answered, how can I be sure? I am an old man.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "abre"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 1:20",
+   "fala": "So the angel said, you will not speak until it happens.",
+   "els": [
+    {
+     "t": "anjo",
+     "x": 350.0,
+     "e": 1.1,
+     "fl": [
+      "dir",
+      "aponta",
+      "luz"
+     ]
+    },
+    {
+     "t": "velho",
+     "x": 800.0,
+     "e": 0.95,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Luke 1:64",
+   "fala": "When his son John was born, his mouth opened, and his first words were praise. Your prayer was heard.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 360.0,
+     "e": 1.05,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "velha",
+     "x": 690.0,
+     "e": 1.0,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "berco",
+     "x": 870.0,
+     "e": 1.0,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/zacharias.mp3",
+ "palavras": [
+  [
+   "This",
+   0.064
+  ],
+  [
+   "man",
+   0.393
+  ],
+  [
+   "went",
+   0.666
+  ],
+  [
+   "silent",
+   0.994
+  ],
+  [
+   "for",
+   1.432
+  ],
+  [
+   "nine",
+   1.705
+  ],
+  [
+   "months.",
+   2.033
+  ],
+  [
+   "Zacharias",
+   2.964
+  ],
+  [
+   "and",
+   3.51
+  ],
+  [
+   "Elisabeth",
+   3.758
+  ],
+  [
+   "had",
+   4.304
+  ],
+  [
+   "prayed",
+   4.552
+  ],
+  [
+   "for",
+   4.948
+  ],
+  [
+   "a",
+   5.196
+  ],
+  [
+   "child",
+   5.345
+  ],
+  [
+   "for",
+   5.762
+  ],
+  [
+   "years.",
+   6.044
+  ],
+  [
+   "Now",
+   6.819
+  ],
+  [
+   "they",
+   7.092
+  ],
+  [
+   "were",
+   7.419
+  ],
+  [
+   "old.",
+   7.746
+  ],
+  [
+   "Then",
+   8.502
+  ],
+  [
+   "Gabriel",
+   8.819
+  ],
+  [
+   "appeared.",
+   9.293
+  ],
+  [
+   "Thy",
+   10.313
+  ],
+  [
+   "prayer",
+   10.587
+  ],
+  [
+   "is",
+   11.026
+  ],
+  [
+   "heard.",
+   11.245
+  ],
+  [
+   "You",
+   11.927
+  ],
+  [
+   "will",
+   12.367
+  ],
+  [
+   "have",
+   12.895
+  ],
+  [
+   "a",
+   13.423
+  ],
+  [
+   "son.",
+   13.687
+  ],
+  [
+   "But",
+   14.641
+  ],
+  [
+   "he",
+   14.894
+  ],
+  [
+   "answered,",
+   15.096
+  ],
+  [
+   "how",
+   15.825
+  ],
+  [
+   "can",
+   16.099
+  ],
+  [
+   "I",
+   16.372
+  ],
+  [
+   "be",
+   16.536
+  ],
+  [
+   "sure?",
+   16.755
+  ],
+  [
+   "I",
+   17.462
+  ],
+  [
+   "am",
+   17.698
+  ],
+  [
+   "an",
+   18.013
+  ],
+  [
+   "old",
+   18.327
+  ],
+  [
+   "man.",
+   18.721
+  ],
+  [
+   "So",
+   19.631
+  ],
+  [
+   "the",
+   19.831
+  ],
+  [
+   "angel",
+   20.081
+  ],
+  [
+   "said,",
+   20.431
+  ],
+  [
+   "you",
+   20.931
+  ],
+  [
+   "will",
+   21.232
+  ],
+  [
+   "not",
+   21.593
+  ],
+  [
+   "speak",
+   21.894
+  ],
+  [
+   "until",
+   22.315
+  ],
+  [
+   "it",
+   22.736
+  ],
+  [
+   "happens.",
+   22.977
+  ],
+  [
+   "When",
+   24.02
+  ],
+  [
+   "his",
+   24.483
+  ],
+  [
+   "son",
+   24.869
+  ],
+  [
+   "John",
+   25.255
+  ],
+  [
+   "was",
+   25.718
+  ],
+  [
+   "born,",
+   26.104
+  ],
+  [
+   "his",
+   26.76
+  ],
+  [
+   "mouth",
+   27.004
+  ],
+  [
+   "opened,",
+   27.344
+  ],
+  [
+   "and",
+   27.851
+  ],
+  [
+   "his",
+   28.091
+  ],
+  [
+   "first",
+   28.331
+  ],
+  [
+   "words",
+   28.666
+  ],
+  [
+   "were",
+   29.002
+  ],
+  [
+   "praise.",
+   29.289
+  ],
+  [
+   "Your",
+   29.929
+  ],
+  [
+   "prayer",
+   30.515
+  ],
+  [
+   "was",
+   31.296
+  ],
+  [
+   "heard.",
+   31.784
+  ]
+ ],
+ "inicios": [
+  0.0,
+  2.814,
+  8.352,
+  14.491,
+  19.481,
+  23.87
+ ],
+ "fim": 33.622
+}

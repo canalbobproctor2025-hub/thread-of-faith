@@ -1,0 +1,452 @@
+{
+ "nome": "ezekiel-wheels",
+ "titulo": [
+  "Wheels covered",
+  "in eyes."
+ ],
+ "legenda": "The strangest vision in the Bible. 👁️ Ezekiel 1\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #ezekiel #angels #biblemysteries",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "noite",
+   "ref": "Ezekiel 1:18",
+   "fala": "He looked up and saw wheels covered in eyes.",
+   "els": [
+    {
+     "t": "roda",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 960.0
+    }
+   ]
+  },
+  {
+   "fundo": "tempestade",
+   "ref": "Ezekiel 1:4",
+   "fala": "It came out of a whirlwind, with fire and lightning.",
+   "els": [
+    {
+     "t": "nuvem",
+     "x": 300.0,
+     "e": 1.5,
+     "fl": [],
+     "y": 600.0
+    },
+    {
+     "t": "raio",
+     "x": 620.0,
+     "e": 1.3,
+     "fl": [],
+     "y": 700.0
+    },
+    {
+     "t": "roda",
+     "x": 540.0,
+     "e": 0.7,
+     "fl": [
+      "surge"
+     ],
+     "y": 900.0
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Ezekiel 1:16",
+   "fala": "A wheel inside of a wheel, moving in every direction without turning.",
+   "els": [
+    {
+     "t": "roda",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [],
+     "y": 820.0
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Ezekiel 1:18",
+   "fala": "The rings were full of eyes round about them.",
+   "els": [
+    {
+     "t": "roda",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": [
+      "cresce"
+     ],
+     "y": 820.0
+    }
+   ]
+  },
+  {
+   "fundo": "ceu",
+   "ref": "Ezekiel 1:28",
+   "fala": "Above them was a throne, and a glory like a rainbow. Ezekiel fell on his face.",
+   "els": [
+    {
+     "t": "arcoiris",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [
+      "fixo"
+     ],
+     "y": 950.0
+    },
+    {
+     "t": "coroa",
+     "x": 540.0,
+     "e": 0.9,
+     "fl": [],
+     "y": 760.0
+    },
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 0.8,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Ezekiel 1:28",
+   "fala": "He was an exile, far from home, where God felt far away. But God's throne has wheels. He comes to you.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/ezekiel-wheels.mp3",
+ "palavras": [
+  [
+   "He",
+   0.053
+  ],
+  [
+   "looked",
+   0.23
+  ],
+  [
+   "up",
+   0.584
+  ],
+  [
+   "and",
+   0.761
+  ],
+  [
+   "saw",
+   0.982
+  ],
+  [
+   "wheels",
+   1.203
+  ],
+  [
+   "covered",
+   1.556
+  ],
+  [
+   "in",
+   1.954
+  ],
+  [
+   "eyes.",
+   2.212
+  ],
+  [
+   "It",
+   3.397
+  ],
+  [
+   "came",
+   3.579
+  ],
+  [
+   "out",
+   3.851
+  ],
+  [
+   "of",
+   4.078
+  ],
+  [
+   "a",
+   4.26
+  ],
+  [
+   "whirlwind,",
+   4.396
+  ],
+  [
+   "with",
+   4.976
+  ],
+  [
+   "fire",
+   5.312
+  ],
+  [
+   "and",
+   5.649
+  ],
+  [
+   "lightning.",
+   5.929
+  ],
+  [
+   "A",
+   7.028
+  ],
+  [
+   "wheel",
+   7.206
+  ],
+  [
+   "inside",
+   7.619
+  ],
+  [
+   "of",
+   8.092
+  ],
+  [
+   "a",
+   8.328
+  ],
+  [
+   "wheel,",
+   8.506
+  ],
+  [
+   "moving",
+   9.489
+  ],
+  [
+   "in",
+   9.929
+  ],
+  [
+   "every",
+   10.149
+  ],
+  [
+   "direction",
+   10.534
+  ],
+  [
+   "without",
+   11.139
+  ],
+  [
+   "turning.",
+   11.633
+  ],
+  [
+   "The",
+   12.618
+  ],
+  [
+   "rings",
+   12.841
+  ],
+  [
+   "were",
+   13.152
+  ],
+  [
+   "full",
+   13.419
+  ],
+  [
+   "of",
+   13.686
+  ],
+  [
+   "eyes",
+   13.864
+  ],
+  [
+   "round",
+   14.131
+  ],
+  [
+   "about",
+   14.443
+  ],
+  [
+   "them.",
+   14.801
+  ],
+  [
+   "Above",
+   15.753
+  ],
+  [
+   "them",
+   16.084
+  ],
+  [
+   "was",
+   16.367
+  ],
+  [
+   "a",
+   16.603
+  ],
+  [
+   "throne,",
+   16.744
+  ],
+  [
+   "and",
+   17.286
+  ],
+  [
+   "a",
+   17.576
+  ],
+  [
+   "glory",
+   17.75
+  ],
+  [
+   "like",
+   18.157
+  ],
+  [
+   "a",
+   18.505
+  ],
+  [
+   "rainbow.",
+   18.679
+  ],
+  [
+   "Ezekiel",
+   19.468
+  ],
+  [
+   "fell",
+   20.102
+  ],
+  [
+   "on",
+   20.525
+  ],
+  [
+   "his",
+   20.806
+  ],
+  [
+   "face.",
+   21.158
+  ],
+  [
+   "He",
+   22.075
+  ],
+  [
+   "was",
+   22.305
+  ],
+  [
+   "an",
+   22.593
+  ],
+  [
+   "exile,",
+   22.822
+  ],
+  [
+   "far",
+   23.399
+  ],
+  [
+   "from",
+   23.696
+  ],
+  [
+   "home,",
+   24.052
+  ],
+  [
+   "where",
+   24.56
+  ],
+  [
+   "God",
+   25.11
+  ],
+  [
+   "felt",
+   25.503
+  ],
+  [
+   "far",
+   25.974
+  ],
+  [
+   "away.",
+   26.367
+  ],
+  [
+   "But",
+   27.613
+  ],
+  [
+   "God's",
+   27.922
+  ],
+  [
+   "throne",
+   28.355
+  ],
+  [
+   "has",
+   28.849
+  ],
+  [
+   "wheels.",
+   29.158
+  ],
+  [
+   "He",
+   29.958
+  ],
+  [
+   "comes",
+   30.217
+  ],
+  [
+   "to",
+   30.67
+  ],
+  [
+   "you.",
+   30.929
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.247,
+  6.878,
+  12.468,
+  15.603,
+  21.925
+ ],
+ "fim": 32.2
+}

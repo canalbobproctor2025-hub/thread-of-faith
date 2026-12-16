@@ -1,0 +1,515 @@
+{
+ "nome": "furnace-fourth",
+ "titulo": [
+  "Three went in.",
+  "Four were seen."
+ ],
+ "legenda": "Who was the fourth man in the fire? 🔥 Daniel 3\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #shadrach #furnace #faith",
+ "musica": "musica/trilha-04.mp3",
+ "cenas": [
+  {
+   "fundo": "fornalha",
+   "ref": "Daniel 3:25",
+   "fala": "Three men were thrown into the fire. But the king counted four.",
+   "els": [
+    {
+     "t": "fogo",
+     "x": 540.0,
+     "e": 2.9,
+     "fl": [],
+     "y": 1500.0
+    },
+    {
+     "t": "jovem",
+     "x": 190.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "homem",
+     "x": 420.0,
+     "e": 0.85,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 640.0,
+     "e": 0.8,
+     "fl": []
+    },
+    {
+     "t": "anjo",
+     "x": 870.0,
+     "e": 0.85,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 3:6",
+   "fala": "Bow to my golden statue, he had said, or burn.",
+   "els": [
+    {
+     "t": "rei",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "aponta",
+      "dir",
+      "bravo"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Daniel 3:17",
+   "fala": "They answered, our God is able to deliver us. But if not, we still will not bow.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 250.0,
+     "e": 1.0,
+     "fl": []
+    },
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": []
+    },
+    {
+     "t": "homem2",
+     "x": 830.0,
+     "e": 1.0,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Daniel 3:19",
+   "fala": "So he made the furnace seven times hotter.",
+   "els": [
+    {
+     "t": "fogo",
+     "x": 200.0,
+     "e": 3.0,
+     "fl": [],
+     "y": 1920.0
+    },
+    {
+     "t": "fogo",
+     "x": 880.0,
+     "e": 3.0,
+     "fl": [],
+     "y": 1920.0
+    },
+    {
+     "t": "fogo",
+     "x": 540.0,
+     "e": 4.0,
+     "fl": [],
+     "y": 1920.0
+    }
+   ]
+  },
+  {
+   "fundo": "fornalha",
+   "ref": "Daniel 3:25",
+   "fala": "Then he jumped up. I see four men, walking in the fire, and they have no hurt.",
+   "els": [
+    {
+     "t": "fogo",
+     "x": 780.0,
+     "e": 2.4,
+     "fl": []
+    },
+    {
+     "t": "rei",
+     "x": 260.0,
+     "e": 1.05,
+     "fl": [
+      "dir",
+      "aponta"
+     ]
+    },
+    {
+     "t": "anjo",
+     "x": 790.0,
+     "e": 0.85,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Daniel 3:27",
+   "fala": "They came out without even the smell of smoke. You are never alone in the fire.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 250.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 540.0,
+     "e": 1.05,
+     "fl": [
+      "ceu",
+      "luz"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 830.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/furnace-fourth.mp3",
+ "palavras": [
+  [
+   "Three",
+   0.086
+  ],
+  [
+   "men",
+   0.433
+  ],
+  [
+   "were",
+   0.681
+  ],
+  [
+   "thrown",
+   0.979
+  ],
+  [
+   "into",
+   1.376
+  ],
+  [
+   "the",
+   1.674
+  ],
+  [
+   "fire.",
+   1.922
+  ],
+  [
+   "But",
+   2.965
+  ],
+  [
+   "the",
+   3.291
+  ],
+  [
+   "king",
+   3.618
+  ],
+  [
+   "counted",
+   4.01
+  ],
+  [
+   "four.",
+   4.598
+  ],
+  [
+   "Bow",
+   5.494
+  ],
+  [
+   "to",
+   5.771
+  ],
+  [
+   "my",
+   5.992
+  ],
+  [
+   "golden",
+   6.213
+  ],
+  [
+   "statue,",
+   6.656
+  ],
+  [
+   "he",
+   7.27
+  ],
+  [
+   "had",
+   7.432
+  ],
+  [
+   "said,",
+   7.636
+  ],
+  [
+   "or",
+   7.99
+  ],
+  [
+   "burn.",
+   8.366
+  ],
+  [
+   "They",
+   9.465
+  ],
+  [
+   "answered,",
+   9.723
+  ],
+  [
+   "our",
+   10.371
+  ],
+  [
+   "God",
+   10.716
+  ],
+  [
+   "is",
+   11.061
+  ],
+  [
+   "able",
+   11.337
+  ],
+  [
+   "to",
+   11.751
+  ],
+  [
+   "deliver",
+   12.028
+  ],
+  [
+   "us.",
+   12.649
+  ],
+  [
+   "But",
+   13.691
+  ],
+  [
+   "if",
+   13.97
+  ],
+  [
+   "not,",
+   14.193
+  ],
+  [
+   "we",
+   14.852
+  ],
+  [
+   "still",
+   15.131
+  ],
+  [
+   "will",
+   15.618
+  ],
+  [
+   "not",
+   16.036
+  ],
+  [
+   "bow.",
+   16.385
+  ],
+  [
+   "So",
+   17.224
+  ],
+  [
+   "he",
+   17.432
+  ],
+  [
+   "made",
+   17.639
+  ],
+  [
+   "the",
+   17.951
+  ],
+  [
+   "furnace",
+   18.21
+  ],
+  [
+   "seven",
+   18.677
+  ],
+  [
+   "times",
+   19.04
+  ],
+  [
+   "hotter.",
+   19.404
+  ],
+  [
+   "Then",
+   20.307
+  ],
+  [
+   "he",
+   20.598
+  ],
+  [
+   "jumped",
+   20.792
+  ],
+  [
+   "up.",
+   21.18
+  ],
+  [
+   "I",
+   21.863
+  ],
+  [
+   "see",
+   22.034
+  ],
+  [
+   "four",
+   22.318
+  ],
+  [
+   "men,",
+   22.66
+  ],
+  [
+   "walking",
+   23.117
+  ],
+  [
+   "in",
+   23.543
+  ],
+  [
+   "the",
+   23.733
+  ],
+  [
+   "fire,",
+   23.969
+  ],
+  [
+   "and",
+   24.382
+  ],
+  [
+   "they",
+   24.641
+  ],
+  [
+   "have",
+   24.952
+  ],
+  [
+   "no",
+   25.263
+  ],
+  [
+   "hurt.",
+   25.47
+  ],
+  [
+   "They",
+   26.263
+  ],
+  [
+   "came",
+   26.47
+  ],
+  [
+   "out",
+   26.678
+  ],
+  [
+   "without",
+   26.851
+  ],
+  [
+   "even",
+   27.162
+  ],
+  [
+   "the",
+   27.37
+  ],
+  [
+   "smell",
+   27.542
+  ],
+  [
+   "of",
+   27.785
+  ],
+  [
+   "smoke.",
+   27.993
+  ],
+  [
+   "You",
+   28.957
+  ],
+  [
+   "are",
+   29.241
+  ],
+  [
+   "never",
+   29.526
+  ],
+  [
+   "alone",
+   29.924
+  ],
+  [
+   "in",
+   30.322
+  ],
+  [
+   "the",
+   30.549
+  ],
+  [
+   "fire.",
+   30.834
+  ]
+ ],
+ "inicios": [
+  0.0,
+  5.344,
+  9.315,
+  17.074,
+  20.157,
+  26.113
+ ],
+ "fim": 32.2
+}

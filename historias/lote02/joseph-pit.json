@@ -1,0 +1,471 @@
+{
+ "nome": "joseph-pit",
+ "titulo": [
+  "Sold by his",
+  "own brothers."
+ ],
+ "legenda": "From the pit to the palace. 🧥 Genesis 37-50\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #josephthedreamer #forgiveness #genesis",
+ "musica": "musica/trilha-03.mp3",
+ "cenas": [
+  {
+   "fundo": "deserto",
+   "ref": "Genesis 37:28",
+   "fala": "His own brothers sold him for twenty pieces of silver.",
+   "els": [
+    {
+     "t": "homem",
+     "x": 230.0,
+     "e": 0.95,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "moedas",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 820.0
+    },
+    {
+     "t": "homem2",
+     "x": 850.0,
+     "e": 0.95,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "dia",
+   "ref": "Genesis 37:3",
+   "fala": "Joseph was the favourite son, with a coat of many colours.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 340.0,
+     "e": 1.1,
+     "fl": []
+    },
+    {
+     "t": "tunica",
+     "x": 740.0,
+     "e": 1.1,
+     "fl": [],
+     "y": 950.0
+    }
+   ]
+  },
+  {
+   "fundo": "caverna",
+   "ref": "Genesis 37:24",
+   "fala": "They hated him, and threw him into a pit.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.0,
+     "fl": [
+      "ceu"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 200.0,
+     "e": 0.55,
+     "fl": [],
+     "y": 800.0
+    },
+    {
+     "t": "homem2",
+     "x": 880.0,
+     "e": 0.55,
+     "fl": [],
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Genesis 39:20",
+   "fala": "He became a slave. Then a prisoner, for something he did not do.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Genesis 41:41",
+   "fala": "But God lifted him up to rule over all Egypt.",
+   "els": [
+    {
+     "t": "farao",
+     "x": 290.0,
+     "e": 0.95,
+     "fl": [
+      "dir"
+     ]
+    },
+    {
+     "t": "jovem",
+     "x": 700.0,
+     "e": 1.15,
+     "fl": [
+      "luz"
+     ]
+    },
+    {
+     "t": "coroa",
+     "x": 700.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 600.0
+    }
+   ]
+  },
+  {
+   "fundo": "aurora",
+   "ref": "Genesis 50:20",
+   "fala": "Years later his brothers begged for food. He said, ye thought evil against me, but God meant it unto good.",
+   "els": [
+    {
+     "t": "jovem",
+     "x": 540.0,
+     "e": 1.1,
+     "fl": [
+      "abre",
+      "luz"
+     ]
+    },
+    {
+     "t": "homem",
+     "x": 220.0,
+     "e": 0.8,
+     "fl": [
+      "reza"
+     ]
+    },
+    {
+     "t": "homem2",
+     "x": 860.0,
+     "e": 0.8,
+     "fl": [
+      "reza"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/joseph-pit.mp3",
+ "palavras": [
+  [
+   "His",
+   0.06
+  ],
+  [
+   "own",
+   0.284
+  ],
+  [
+   "brothers",
+   0.507
+  ],
+  [
+   "sold",
+   0.953
+  ],
+  [
+   "him",
+   1.221
+  ],
+  [
+   "for",
+   1.445
+  ],
+  [
+   "twenty",
+   1.668
+  ],
+  [
+   "pieces",
+   2.025
+  ],
+  [
+   "of",
+   2.44
+  ],
+  [
+   "silver.",
+   2.722
+  ],
+  [
+   "Joseph",
+   3.796
+  ],
+  [
+   "was",
+   4.205
+  ],
+  [
+   "the",
+   4.46
+  ],
+  [
+   "favourite",
+   4.716
+  ],
+  [
+   "son,",
+   5.278
+  ],
+  [
+   "with",
+   5.619
+  ],
+  [
+   "a",
+   5.936
+  ],
+  [
+   "coat",
+   6.094
+  ],
+  [
+   "of",
+   6.41
+  ],
+  [
+   "many",
+   6.621
+  ],
+  [
+   "colours.",
+   6.938
+  ],
+  [
+   "They",
+   7.897
+  ],
+  [
+   "hated",
+   8.191
+  ],
+  [
+   "him,",
+   8.533
+  ],
+  [
+   "and",
+   8.977
+  ],
+  [
+   "threw",
+   9.244
+  ],
+  [
+   "him",
+   9.617
+  ],
+  [
+   "into",
+   9.884
+  ],
+  [
+   "a",
+   10.204
+  ],
+  [
+   "pit.",
+   10.363
+  ],
+  [
+   "He",
+   11.11
+  ],
+  [
+   "became",
+   11.345
+  ],
+  [
+   "a",
+   11.813
+  ],
+  [
+   "slave.",
+   11.989
+  ],
+  [
+   "Then",
+   12.735
+  ],
+  [
+   "a",
+   13.021
+  ],
+  [
+   "prisoner,",
+   13.164
+  ],
+  [
+   "for",
+   13.804
+  ],
+  [
+   "something",
+   14.063
+  ],
+  [
+   "he",
+   14.632
+  ],
+  [
+   "did",
+   14.839
+  ],
+  [
+   "not",
+   15.098
+  ],
+  [
+   "do.",
+   15.357
+  ],
+  [
+   "But",
+   16.047
+  ],
+  [
+   "God",
+   16.271
+  ],
+  [
+   "lifted",
+   16.495
+  ],
+  [
+   "him",
+   16.854
+  ],
+  [
+   "up",
+   17.078
+  ],
+  [
+   "to",
+   17.257
+  ],
+  [
+   "rule",
+   17.437
+  ],
+  [
+   "over",
+   17.705
+  ],
+  [
+   "all",
+   18.044
+  ],
+  [
+   "Egypt.",
+   18.455
+  ],
+  [
+   "Years",
+   19.548
+  ],
+  [
+   "later",
+   19.898
+  ],
+  [
+   "his",
+   20.248
+  ],
+  [
+   "brothers",
+   20.498
+  ],
+  [
+   "begged",
+   20.998
+  ],
+  [
+   "for",
+   21.398
+  ],
+  [
+   "food.",
+   21.648
+  ],
+  [
+   "He",
+   22.172
+  ],
+  [
+   "said,",
+   22.388
+  ],
+  [
+   "ye",
+   23.008
+  ],
+  [
+   "thought",
+   23.194
+  ],
+  [
+   "evil",
+   23.612
+  ],
+  [
+   "against",
+   23.89
+  ],
+  [
+   "me,",
+   24.308
+  ],
+  [
+   "but",
+   24.656
+  ],
+  [
+   "God",
+   24.943
+  ],
+  [
+   "meant",
+   25.23
+  ],
+  [
+   "it",
+   25.632
+  ],
+  [
+   "unto",
+   25.861
+  ],
+  [
+   "good.",
+   26.206
+  ]
+ ],
+ "inicios": [
+  0.0,
+  3.646,
+  7.747,
+  10.96,
+  15.897,
+  19.398
+ ],
+ "fim": 27.544
+}

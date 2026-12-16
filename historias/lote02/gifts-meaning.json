@@ -1,0 +1,406 @@
+{
+ "nome": "gifts-meaning",
+ "titulo": [
+  "The gifts were",
+  "a secret message."
+ ],
+ "legenda": "Each gift told his whole life story. 🎁 Matthew 2:11\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #gold #frankincense #myrrh",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 2:11",
+   "fala": "The three gifts told the whole life of Jesus before he could speak.",
+   "els": [
+    {
+     "t": "presentes",
+     "x": 540.0,
+     "e": 1.9,
+     "fl": [
+      "luz"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:11",
+   "fala": "Gold. A gift for a king.",
+   "els": [
+    {
+     "t": "mago1",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": [
+      "segura",
+      "dir"
+     ]
+    },
+    {
+     "t": "coroa",
+     "x": 760.0,
+     "e": 1.0,
+     "fl": [],
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Matthew 2:11",
+   "fala": "Frankincense. Burned by priests in the temple of God.",
+   "els": [
+    {
+     "t": "mago2",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": [
+      "segura",
+      "dir"
+     ]
+    },
+    {
+     "t": "altar",
+     "x": 780.0,
+     "e": 1.2,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "John 19:39",
+   "fala": "And myrrh. A perfume used to bury the dead.",
+   "els": [
+    {
+     "t": "mago3",
+     "x": 400.0,
+     "e": 1.05,
+     "fl": [
+      "segura",
+      "dir"
+     ]
+    },
+    {
+     "t": "tumulo",
+     "x": 800.0,
+     "e": 0.6,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "tarde",
+   "ref": "John 19:39",
+   "fala": "Imagine Mary, holding a baby, and a gift for a burial.",
+   "els": [
+    {
+     "t": "maria",
+     "x": 540.0,
+     "e": 1.25,
+     "fl": [
+      "segura"
+     ]
+    },
+    {
+     "t": "cruz",
+     "x": 850.0,
+     "e": 0.7,
+     "fl": []
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Matthew 2:11",
+   "fala": "King. Priest. Saviour. He was born to die, so that you could live. Share this before Christmas.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.6,
+     "fl": []
+    },
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.5,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/gifts-meaning.mp3",
+ "palavras": [
+  [
+   "The",
+   0.056
+  ],
+  [
+   "three",
+   0.259
+  ],
+  [
+   "gifts",
+   0.542
+  ],
+  [
+   "told",
+   0.826
+  ],
+  [
+   "the",
+   1.069
+  ],
+  [
+   "whole",
+   1.272
+  ],
+  [
+   "life",
+   1.555
+  ],
+  [
+   "of",
+   1.798
+  ],
+  [
+   "Jesus",
+   2.053
+  ],
+  [
+   "before",
+   2.483
+  ],
+  [
+   "he",
+   2.975
+  ],
+  [
+   "could",
+   3.221
+  ],
+  [
+   "speak.",
+   3.651
+  ],
+  [
+   "Gold.",
+   4.575
+  ],
+  [
+   "A",
+   5.388
+  ],
+  [
+   "gift",
+   5.583
+  ],
+  [
+   "for",
+   5.971
+  ],
+  [
+   "a",
+   6.295
+  ],
+  [
+   "king.",
+   6.49
+  ],
+  [
+   "Frankincense.",
+   7.37
+  ],
+  [
+   "Burned",
+   8.879
+  ],
+  [
+   "by",
+   9.324
+  ],
+  [
+   "priests",
+   9.547
+  ],
+  [
+   "in",
+   10.048
+  ],
+  [
+   "the",
+   10.27
+  ],
+  [
+   "temple",
+   10.549
+  ],
+  [
+   "of",
+   10.994
+  ],
+  [
+   "God.",
+   11.216
+  ],
+  [
+   "And",
+   11.968
+  ],
+  [
+   "myrrh.",
+   12.294
+  ],
+  [
+   "A",
+   13.257
+  ],
+  [
+   "perfume",
+   13.464
+  ],
+  [
+   "used",
+   14.082
+  ],
+  [
+   "to",
+   14.495
+  ],
+  [
+   "bury",
+   14.77
+  ],
+  [
+   "the",
+   15.183
+  ],
+  [
+   "dead.",
+   15.527
+  ],
+  [
+   "Imagine",
+   16.435
+  ],
+  [
+   "Mary,",
+   16.99
+  ],
+  [
+   "holding",
+   17.445
+  ],
+  [
+   "a",
+   17.814
+  ],
+  [
+   "baby,",
+   17.937
+  ],
+  [
+   "and",
+   18.246
+  ],
+  [
+   "a",
+   18.508
+  ],
+  [
+   "gift",
+   18.666
+  ],
+  [
+   "for",
+   18.981
+  ],
+  [
+   "a",
+   19.243
+  ],
+  [
+   "burial.",
+   19.4
+  ],
+  [
+   "King.",
+   20.301
+  ],
+  [
+   "Priest.",
+   21.044
+  ],
+  [
+   "Saviour.",
+   21.717
+  ],
+  [
+   "He",
+   22.96
+  ],
+  [
+   "was",
+   23.189
+  ],
+  [
+   "born",
+   23.474
+  ],
+  [
+   "to",
+   23.816
+  ],
+  [
+   "die,",
+   24.045
+  ],
+  [
+   "so",
+   24.481
+  ],
+  [
+   "that",
+   24.681
+  ],
+  [
+   "you",
+   24.982
+  ],
+  [
+   "could",
+   25.232
+  ],
+  [
+   "live.",
+   25.582
+  ],
+  [
+   "Share",
+   26.884
+  ],
+  [
+   "this",
+   27.428
+  ],
+  [
+   "before",
+   27.895
+  ],
+  [
+   "Christmas.",
+   28.517
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.425,
+  7.22,
+  11.818,
+  16.285,
+  20.151
+ ],
+ "fim": 30.544
+}

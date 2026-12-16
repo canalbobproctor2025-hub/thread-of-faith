@@ -1,0 +1,476 @@
+{
+ "nome": "micah-prophecy",
+ "titulo": [
+  "Written 700 years",
+  "before Christmas."
+ ],
+ "legenda": "The address was given centuries before he came. 📜 Micah 5:2\n\nFollow @threadoffaith_79 for a new Bible story every day.\n\n#bible #jesus #christian #faith #biblestories #prophecy #bethlehem #jesus",
+ "musica": "musica/trilha-01.mp3",
+ "cenas": [
+  {
+   "fundo": "belem",
+   "ref": "Micah 5:2",
+   "fala": "Seven hundred years before Jesus was born, someone wrote down the town.",
+   "els": [
+    {
+     "t": "pergaminho",
+     "x": 540.0,
+     "e": 1.4,
+     "fl": [
+      "luz"
+     ],
+     "y": 910.0
+    }
+   ]
+  },
+  {
+   "fundo": "noite",
+   "ref": "Micah 5:2",
+   "fala": "His name was Micah, and he named a tiny village. Bethlehem.",
+   "els": [
+    {
+     "t": "velho",
+     "x": 540.0,
+     "e": 1.15,
+     "fl": []
+    },
+    {
+     "t": "pergaminho",
+     "x": 800.0,
+     "e": 0.6,
+     "fl": [],
+     "y": 620.0
+    }
+   ]
+  },
+  {
+   "fundo": "belem",
+   "ref": "Micah 5:2",
+   "fala": "Too small to matter, he said. But out of thee shall he come forth, that is to be ruler in Israel.",
+   "els": [
+    {
+     "t": "estrela",
+     "x": 540.0,
+     "e": 0.7,
+     "fl": [],
+     "y": 560.0
+    }
+   ]
+  },
+  {
+   "fundo": "palacio",
+   "ref": "Luke 2:1",
+   "fala": "Centuries later, a Roman emperor ordered everyone to be counted.",
+   "els": [
+    {
+     "t": "rei",
+     "x": 540.0,
+     "e": 1.2,
+     "fl": [
+      "aponta",
+      "dir"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "deserto",
+   "ref": "Luke 2:4",
+   "fala": "So a carpenter and his wife had to travel. To Bethlehem.",
+   "els": [
+    {
+     "t": "jose",
+     "x": 290.0,
+     "e": 0.95,
+     "fl": [
+      "dir",
+      "anda"
+     ]
+    },
+    {
+     "t": "maria",
+     "x": 600.0,
+     "e": 0.62,
+     "fl": [
+      "anda"
+     ],
+     "y": 1400.0
+    },
+    {
+     "t": "jumento",
+     "x": 620.0,
+     "e": 1.2,
+     "fl": [
+      "anda"
+     ]
+    }
+   ]
+  },
+  {
+   "fundo": "estabulo",
+   "ref": "Luke 2:6",
+   "fala": "The emperor thought he was in control. God was keeping a promise. He keeps yours too.",
+   "els": [
+    {
+     "t": "manjedoura",
+     "x": 540.0,
+     "e": 1.5,
+     "fl": []
+    },
+    {
+     "t": "maria",
+     "x": 250.0,
+     "e": 0.85,
+     "fl": [
+      "dir",
+      "reza"
+     ]
+    },
+    {
+     "t": "jose",
+     "x": 840.0,
+     "e": 0.9,
+     "fl": [
+      "esq"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": "audio/lote02/micah-prophecy.mp3",
+ "palavras": [
+  [
+   "Seven",
+   0.115
+  ],
+  [
+   "hundred",
+   0.442
+  ],
+  [
+   "years",
+   0.862
+  ],
+  [
+   "before",
+   1.189
+  ],
+  [
+   "Jesus",
+   1.562
+  ],
+  [
+   "was",
+   1.889
+  ],
+  [
+   "born,",
+   2.123
+  ],
+  [
+   "someone",
+   2.507
+  ],
+  [
+   "wrote",
+   2.968
+  ],
+  [
+   "down",
+   3.327
+  ],
+  [
+   "the",
+   3.634
+  ],
+  [
+   "town.",
+   3.89
+  ],
+  [
+   "His",
+   4.687
+  ],
+  [
+   "name",
+   4.941
+  ],
+  [
+   "was",
+   5.246
+  ],
+  [
+   "Micah,",
+   5.5
+  ],
+  [
+   "and",
+   6.057
+  ],
+  [
+   "he",
+   6.305
+  ],
+  [
+   "named",
+   6.502
+  ],
+  [
+   "a",
+   6.848
+  ],
+  [
+   "tiny",
+   6.997
+  ],
+  [
+   "village.",
+   7.293
+  ],
+  [
+   "Bethlehem.",
+   8.112
+  ],
+  [
+   "Too",
+   9.677
+  ],
+  [
+   "small",
+   9.958
+  ],
+  [
+   "to",
+   10.352
+  ],
+  [
+   "matter,",
+   10.577
+  ],
+  [
+   "he",
+   11.198
+  ],
+  [
+   "said.",
+   11.409
+  ],
+  [
+   "But",
+   12.22
+  ],
+  [
+   "out",
+   12.438
+  ],
+  [
+   "of",
+   12.656
+  ],
+  [
+   "thee",
+   12.831
+  ],
+  [
+   "shall",
+   13.092
+  ],
+  [
+   "he",
+   13.398
+  ],
+  [
+   "come",
+   13.572
+  ],
+  [
+   "forth,",
+   13.834
+  ],
+  [
+   "that",
+   14.623
+  ],
+  [
+   "is",
+   15.016
+  ],
+  [
+   "to",
+   15.277
+  ],
+  [
+   "be",
+   15.539
+  ],
+  [
+   "ruler",
+   15.8
+  ],
+  [
+   "in",
+   16.258
+  ],
+  [
+   "Israel.",
+   16.519
+  ],
+  [
+   "Centuries",
+   17.54
+  ],
+  [
+   "later,",
+   18.065
+  ],
+  [
+   "a",
+   18.48
+  ],
+  [
+   "Roman",
+   18.624
+  ],
+  [
+   "emperor",
+   18.959
+  ],
+  [
+   "ordered",
+   19.39
+  ],
+  [
+   "everyone",
+   19.821
+  ],
+  [
+   "to",
+   20.3
+  ],
+  [
+   "be",
+   20.492
+  ],
+  [
+   "counted.",
+   20.683
+  ],
+  [
+   "So",
+   21.589
+  ],
+  [
+   "a",
+   21.747
+  ],
+  [
+   "carpenter",
+   21.865
+  ],
+  [
+   "and",
+   22.299
+  ],
+  [
+   "his",
+   22.496
+  ],
+  [
+   "wife",
+   22.693
+  ],
+  [
+   "had",
+   22.93
+  ],
+  [
+   "to",
+   23.127
+  ],
+  [
+   "travel.",
+   23.33
+  ],
+  [
+   "To",
+   24.12
+  ],
+  [
+   "Bethlehem.",
+   24.405
+  ],
+  [
+   "The",
+   25.69
+  ],
+  [
+   "emperor",
+   25.904
+  ],
+  [
+   "thought",
+   26.288
+  ],
+  [
+   "he",
+   26.671
+  ],
+  [
+   "was",
+   26.842
+  ],
+  [
+   "in",
+   27.055
+  ],
+  [
+   "control.",
+   27.226
+  ],
+  [
+   "God",
+   27.931
+  ],
+  [
+   "was",
+   28.194
+  ],
+  [
+   "keeping",
+   28.457
+  ],
+  [
+   "a",
+   28.931
+  ],
+  [
+   "promise.",
+   29.088
+  ],
+  [
+   "He",
+   29.858
+  ],
+  [
+   "keeps",
+   30.108
+  ],
+  [
+   "yours",
+   30.545
+  ],
+  [
+   "too.",
+   30.982
+  ]
+ ],
+ "inicios": [
+  0.0,
+  4.537,
+  9.527,
+  17.39,
+  21.439,
+  25.54
+ ],
+ "fim": 32.61
+}
